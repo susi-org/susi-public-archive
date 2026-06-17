@@ -56,3 +56,7 @@ Zoznam určite nie je kompletný.
 ## Pravidlá minulých ročníkov SuŠi
 
 TODO
+
+## Použitie
+
+Šifry sú dostupné pod licenciou [CC-BY-NC 4.0](https://en.wikipedia.org/wiki/Creative_Commons_NonCommercial_license), ale môžu obsahovať obrázky stiahnuté z internetu, ktoré takto dostupné nie sú.

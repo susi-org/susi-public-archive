@@ -5,7 +5,6 @@
   <h1><span class="label">{{ .Params.label }}</span> {{ .Title | .RenderString }}</h1>
   <div hidden data-pagefind-ignore>
     <span data-pagefind-filter="Ročník">{{ .Params.year }}</span>
-    <span data-pagefind-filter="Časť">{{ .Params.part }}</span>
     <span data-pagefind-filter="Kolo">{{ .Params.kind }}</span>
     {{ range .Params.types }}<span data-pagefind-filter="Typ">{{ . }}</span>{{ end }}
     <span data-pagefind-filter="Obtiažnosť">{{ .Params.difficultyLabel }}</span>

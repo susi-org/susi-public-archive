@@ -17,11 +17,10 @@
 <script type="module">
   const pf = await import("{{ "pagefind/pagefind.js" | relURL }}");
   await pf.options({ excerptLength: 28, baseUrl: "{{ site.Home.RelPermalink }}" });
-  const ORDER = ["Ročník", "Časť", "Kolo", "Typ", "Obtiažnosť", "Autor"];
+  const ORDER = ["Ročník", "Kolo", "Typ", "Obtiažnosť", "Autor"];
   const KOLO = ["Bežné kolo", "Objavné kolo"];
   // groups the user collapsed (the filters are re-rendered after every search)
   const closed = new Set(matchMedia("(max-width: 900px)").matches ? ORDER : []);
-  const CAST = ["Zimná časť", "Letná časť"];
   const $ = (id) => document.getElementById(id);
   const params = new URLSearchParams(location.search);
   const selected = Object.fromEntries(ORDER.map((k) => [k, new Set(params.getAll(k))]));
@@ -32,7 +31,6 @@
   function sortValues(key, vals) {
     if (key === "Ročník") return vals.sort((a, b) => b.localeCompare(a));
     if (key === "Kolo") return vals.sort((a, b) => KOLO.indexOf(a) - KOLO.indexOf(b));
-    if (key === "Časť") return vals.sort((a, b) => CAST.indexOf(a) - CAST.indexOf(b));
     // 1–8 in normal rounds, then O1–O5 in objavné kolá
     if (key === "Obtiažnosť") return vals.sort((a, b) => (a[0] === "O") - (b[0] === "O") || parseInt(a.replace("O", "")) - parseInt(b.replace("O", "")));
     if (key === "Autor") return vals.sort((a, b) => (all[key][b] - all[key][a]) || a.localeCompare(b, "sk"));

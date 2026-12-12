@@ -1,0 +1,63 @@
+\documentclass[a4paper, 12pt]{article}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+
+\usepackage[slovak]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{titling}
+\usepackage{xcolor}
+\usepackage{fontspec}
+\usepackage{titlesec}
+\usepackage{etoolbox}
+
+\title{$name$}
+\author{Suši, Trojsten}
+$if(date)$
+    \date{$date$}
+$endif$
+
+% Set fonts
+% \setmainfont{Source Serif 4}
+% \setsansfont{Source Sans 3}
+% \setmonofont{Source Code Pro}
+
+\geometry{
+    a4paper,
+    left=0.5cm,
+    right=6cm,
+    top=3cm,
+    bottom=2.5cm,
+    headheight=3.5cm,
+    footskip=1cm
+}
+
+\definecolor{linkcolor}{rgb}{0,0.5,0}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkcolor,
+    urlcolor=linkcolor,
+}
+
+% Header and Footer
+\pagestyle{fancy}
+
+% Set the header title using the stored title
+\fancyhead[L]{\includegraphics[height=8mm]{$logo-path$/logo-susi.pdf}}
+\fancyhead[C]{{\fontsize{6mm}{7mm}\selectfont $round$. kolo $year$, šifra $number$ --- $name$}}
+\fancyhead[R]{\includegraphics[height=8mm]{$logo-path$/logo-trojsten.pdf}}
+\renewcommand{\headrulewidth}{1pt}
+
+\fancyfoot[L]{\href{mailto:susi@trojsten.sk}{susi@trojsten.sk}}
+% \fancyfoot[C]{}
+\fancyfoot[R]{\href{https://susi.trojsten.sk}{susi.trojsten.sk}}
+\renewcommand{\footrulewidth}{1pt}
+
+\begin{document}
+\newgeometry{top=3cm}
+
+$body$
+\end{document}

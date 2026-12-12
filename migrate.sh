@@ -1,4 +1,6 @@
 #!/bin/bash
+# Historical: created the year folders from the old repositories 01..05.
+# Do not run again, it deletes the year folders including all later fixes.
 
 set -ueo pipefail
 

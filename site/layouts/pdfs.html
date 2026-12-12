@@ -1,0 +1,27 @@
+{{ define "main" }}
+<article class="text wide">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+  <p class="filterline">
+    <select id="fy" aria-label="Ročník"><option value="">všetky ročníky</option>{{ range (where site.Sections "Params.year" "!=" nil).ByWeight.Reverse }}<option>{{ .Params.year }}</option>{{ end }}</select>
+    <select id="fp" aria-label="Časť"><option value="">obe časti</option><option>Zimná časť</option><option>Letná časť</option></select>
+    <select id="fr" aria-label="Kolo"><option value="">všetky kolá</option><option>1. kolo</option><option>2. kolo</option><option>3. kolo</option><option>Objavné kolo</option></select>
+  </p>
+  <table class="pdfs">
+    <thead><tr><th>Ročník</th><th>Časť</th><th>Kolo</th><th>Zadania</th><th>Riešenia</th></tr></thead>
+    <tbody>
+    {{ range sort hugo.Data.rounds "order" "desc" }}
+      <tr data-y="{{ .year }}" data-p="{{ .part }}" data-r="{{ .round }}"><td>{{ .year }}</td><td>{{ .part }}</td>
+        <td><a href="{{ .url | relURL }}">{{ .round }}</a>{{ with .theme }} <span class="muted">– {{ . }}</span>{{ end }}</td>
+        <td><a href="{{ .pdfProblems | relURL }}">PDF</a></td><td><a href="{{ .pdfSolutions | relURL }}">PDF</a></td></tr>
+    {{ end }}
+    </tbody>
+  </table>
+</article>
+<script>
+  const sel = ["fy", "fp", "fr"].map((i) => document.getElementById(i)), keys = ["y", "p", "r"];
+  function upd() { document.querySelectorAll(".pdfs tbody tr").forEach((tr) =>
+    tr.hidden = !sel.every((s, i) => !s.value || tr.dataset[keys[i]] === s.value)); }
+  sel.forEach((s) => s.addEventListener("change", upd));
+</script>
+{{ end }}

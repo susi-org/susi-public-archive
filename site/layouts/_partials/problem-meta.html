@@ -1,0 +1,10 @@
+{{- $s := "hladat/" | relURL -}}
+<dl class="meta" data-pagefind-ignore>
+  <div><dt>Ročník</dt><dd><a href="{{ printf "rocniky/#%s" .Params.yearSlug | relURL }}">{{ .Params.year }}</a></dd></div>
+  <div><dt>Kolo</dt><dd><a href="{{ .Parent.RelPermalink }}">{{ .Params.roundTitle }}</a>{{ with .Params.theme }} – téma <i>{{ . }}</i>{{ end }}</dd></div>
+  {{ with .Params.difficulty }}<div><dt>Obtiažnosť</dt><dd><span class="dots" title="{{ . }}. šifra z {{ $.Params.difficultyMax }}{{ if eq $.Params.kind "Objavné kolo" }} v objavnom kole{{ end }}">{{ range seq $.Params.difficultyMax }}<i{{ if le . $.Params.difficulty }} class="on"{{ end }}></i>{{ end }}</span> <a href="{{ $s }}?Obtiažnosť={{ $.Params.difficultyLabel }}">{{ $.Params.difficultyLabel }}</a>/{{ if eq $.Params.kind "Objavné kolo" }}O{{ end }}{{ $.Params.difficultyMax }}</dd></div>{{ end }}
+  {{ with .Params.categories }}<div><dt>Kategórie</dt><dd>{{ delimit . ", " }}</dd></div>{{ end }}
+  <div><dt>Typ</dt><dd>{{ range $i, $t := .Params.types }}{{ if $i }} {{ end }}<a class="tag" href="{{ $s }}?Typ={{ $t }}">{{ $t }}</a>{{ end }}</dd></div>
+  <div><dt>{{ if gt (len .Params.authors) 1 }}Autori{{ else }}Autor{{ end }}</dt><dd>{{ range $i, $a := .Params.authors }}{{ if $i }}, {{ end }}<a href="{{ $s }}?Autor={{ $a }}">{{ $a }}</a>{{ else }}<span class="muted">neznámy</span>{{ end }}</dd></div>
+  <div><dt>PDF kola</dt><dd><a href="{{ .Params.pdfProblems | relURL }}">zadania</a> · <a href="{{ .Params.pdfSolutions | relURL }}">riešenia</a></dd></div>
+</dl>

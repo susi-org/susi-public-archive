@@ -1,0 +1,48 @@
+{{ define "main" }}
+<h1>{{ site.Title }}</h1>
+<div class="intro">{{ .Content }}</div>
+<form class="quicksearch" action="{{ "hladat/" | relURL }}"><input type="search" name="q" placeholder="Hľadať v šifrách…" aria-label="Hľadať"><button class="button">Hľadať</button></form>
+
+{{- /* overview of what the archive contains and what is missing (data/overview.json from tools/build_site.py) */ -}}
+{{ $o := hugo.Data.overview }}
+<h2 id="prehlad">Prehľad a chýbajúce časti</h2>
+<p>Počet šifier v kole a pod ním počet šifier, pri ktorých sú v archíve všetky nápovedy. Nápovedy sa z mnohých
+kôl nezachovali; ak ich máte, pošlite ich prosím na <a href="mailto:susi@trojsten.sk">susi@trojsten.sk</a>
+alebo cez <a href="{{ site.Params.github }}">GitHub</a>.</p>
+<div class="tablewrap">
+<table class="overview">
+<thead>
+<tr><th rowspan="2">Ročník</th>
+  {{- $parts := slice }}{{ range $o.columns }}{{ if not (in $parts .part) }}{{ $parts = $parts | append .part }}{{ end }}{{ end }}
+  {{- range $parts }}{{ $p := . }}<th colspan="{{ len (where $o.columns "part" $p) }}" class="group">{{ $p }}</th>{{ end }}
+  <th rowspan="2" class="iss">Chýbajúce časti a iné problémy</th></tr>
+<tr>{{ range $i, $c := $o.columns }}<th{{ if or (eq $i 0) (ne $c.part (index $o.columns (sub $i 1)).part) }} class="group"{{ end }}>{{ if eq $c.round "Objavné kolo" }}obj.{{ else }}{{ replace $c.round " kolo" "" }}{{ end }}</th>{{ end }}</tr>
+</thead>
+<tbody>
+{{- range $o.years }}
+{{- $y := . }}
+<tr><td><a href="{{ .url | relURL }}">{{ .year }}</a></td>
+  {{- range $i, $c := $o.columns }}
+  {{- $grp := or (eq $i 0) (ne $c.part (index $o.columns (sub $i 1)).part) }}
+  {{- with index $y.cells $c.key }}
+  {{- $full := sub (sub .problems .noHints) .partHints }}
+  <td class="n{{ if $grp }} group{{ end }}{{ if lt $full .problems }} warn{{ end }}"><a href="{{ .url | relURL }}">{{ .problems }}</a><small title="šifry so všetkými nápovedami">náp. {{ $full }}/{{ .problems }}</small></td>
+  {{- else }}
+  <td class="n{{ if $grp }} group{{ end }}">–</td>
+  {{- end }}
+  {{- end }}
+  <td>{{ if or .issues .roundIssues }}<ul class="issues">
+    {{- range .roundIssues }}<li><a href="{{ .url | relURL }}">{{ .where }}</a>: {{ .issue }}</li>{{ end }}
+    {{- range .issues }}<li><a href="{{ .url | relURL }}">{{ .where }} {{ .title }}</a>: {{ delimit .issues " " }}</li>{{ end }}
+  </ul>{{ else }}<span class="muted">–</span>{{ end }}</td></tr>
+{{- end }}
+</tbody></table>
+</div>
+<p class="muted"><small>Zoznam chýbajúcich nápovied pre doplnenie je v súbore <a href="{{ site.Params.github }}/blob/master/docs/missing-hints.md">docs/missing-hints.md</a>.</small></p>
+
+<h2 id="organizatori">Organizátori</h2>
+<div class="organizers">{{ hugo.Data.readme.organizers | safeHTML }}</div>
+
+<h2 id="licencia">Použitie a licencia</h2>
+{{ hugo.Data.readme.license | safeHTML }}
+{{ end }}

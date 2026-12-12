@@ -1,0 +1,139 @@
+{{ define "main" }}
+{{- /* List of all problems and search, on the Pagefind JS API: without a search term all problems that match
+       the filters are listed, newest first; the filter groups are collapsible. */ -}}
+<h1>{{ .Title }}</h1>
+<div class="search">
+  <div class="filterbox">
+    <h2 class="fhead">Filtre</h2>
+    <aside id="filters" aria-label="Filtre"><p class="muted">Načítavam filtre…</p></aside>
+  </div>
+  <section>
+    <input id="q" type="search" placeholder="Hľadať v zadaniach, nápovedách a riešeniach…" aria-label="Hľadať" autocomplete="off">
+    <p id="status" class="muted"></p>
+    <ol id="results" class="results"></ol>
+    <button id="more" class="button secondary" hidden>Ďalšie výsledky</button>
+  </section>
+</div>
+<noscript>Zoznam a vyhľadávanie potrebujú JavaScript. Všetky šifry nájdete aj na stránke <a href="{{ "rocniky/" | relURL }}">Ročníky</a>.</noscript>
+<script type="module">
+  const pf = await import("{{ "pagefind/pagefind.js" | relURL }}");
+  await pf.options({ excerptLength: 28, baseUrl: "{{ site.Home.RelPermalink }}" });
+  const ORDER = ["Ročník", "Časť", "Kolo", "Typ", "Obtiažnosť", "Autor"];
+  const KOLO = ["Bežné kolo", "Objavné kolo"];
+  // groups the user collapsed (the filters are re-rendered after every search)
+  const closed = new Set(matchMedia("(max-width: 900px)").matches ? ORDER : []);
+  const CAST = ["Zimná časť", "Letná časť"];
+  const $ = (id) => document.getElementById(id);
+  const params = new URLSearchParams(location.search);
+  const selected = Object.fromEntries(ORDER.map((k) => [k, new Set(params.getAll(k))]));
+  $("q").value = params.get("q") || "";
+  const all = await pf.filters();
+  let results = [], shown = 0, token = 0;
+
+  function sortValues(key, vals) {
+    if (key === "Ročník") return vals.sort((a, b) => b.localeCompare(a));
+    if (key === "Kolo") return vals.sort((a, b) => KOLO.indexOf(a) - KOLO.indexOf(b));
+    if (key === "Časť") return vals.sort((a, b) => CAST.indexOf(a) - CAST.indexOf(b));
+    // 1–8 in normal rounds, then O1–O5 in objavné kolá
+    if (key === "Obtiažnosť") return vals.sort((a, b) => (a[0] === "O") - (b[0] === "O") || parseInt(a.replace("O", "")) - parseInt(b.replace("O", "")));
+    if (key === "Autor") return vals.sort((a, b) => (all[key][b] - all[key][a]) || a.localeCompare(b, "sk"));
+    return vals.sort((a, b) => a.localeCompare(b, "sk"));
+  }
+
+  function renderFilters(counts) {
+    const box = $("filters");
+    box.innerHTML = "";
+    for (const key of ORDER) {
+      if (!all[key]) continue;
+      // a div, not a <fieldset>: Chromium does not let fieldset content shrink in a flex column
+      // (the long lists then overlap the next groups instead of scrolling)
+      const fs = document.createElement("details");
+      fs.className = "fgroup " + (Object.keys(all[key]).length > 14 ? "long" : "short");
+      fs.open = !closed.has(key);
+      fs.addEventListener("toggle", () => fs.open ? closed.delete(key) : closed.add(key));
+      fs.innerHTML = `<summary class="legend"></summary><div class="opts" role="group"></div>`;
+      fs.querySelector("summary").textContent = key + (selected[key].size ? ` (${selected[key].size})` : "");
+      fs.querySelector(".opts").setAttribute("aria-label", key);
+      const opts = fs.querySelector(".opts");
+      for (const v of sortValues(key, Object.keys(all[key]))) {
+        const n = counts?.[key]?.[v] ?? 0;
+        const id = `f-${key}-${v}`;
+        const lab = document.createElement("label");
+        lab.className = n || selected[key].has(v) ? "" : "empty";
+        lab.innerHTML = `<input type="checkbox" id="${CSS.escape(id)}"> <span></span> <small>${n}</small>`;
+        lab.querySelector("span").textContent = v;
+        const cb = lab.querySelector("input");
+        cb.checked = selected[key].has(v);
+        cb.addEventListener("change", () => { cb.checked ? selected[key].add(v) : selected[key].delete(v); run(); });
+        opts.append(lab);
+      }
+      box.append(fs);
+    }
+    if (ORDER.some((k) => selected[k].size)) {
+      const clear = document.createElement("button");
+      clear.className = "button secondary"; clear.textContent = "Zrušiť filtre";
+      clear.onclick = () => { ORDER.forEach((k) => selected[k].clear()); run(); };
+      box.append(clear);
+    }
+  }
+
+  async function run() {
+    const t = ++token;
+    const term = $("q").value.trim();
+    const filters = {};
+    for (const k of ORDER) if (selected[k].size) filters[k] = { any: [...selected[k]] };
+    const opts = { filters };
+    if (!term) opts.sort = { poradie: "asc" };
+    const r = await pf.search(term || null, opts);
+    if (t !== token) return;
+    results = r?.results ?? []; shown = 0;
+    $("results").innerHTML = "";
+    $("status").textContent = `${results.length} ${results.length === 1 ? "šifra" : results.length >= 2 && results.length <= 4 ? "šifry" : "šifier"}` +
+      (term ? ` pre „${term}“` : "");
+    renderFilters(r?.filters ?? {});
+    await more();
+    const p = new URLSearchParams();
+    if (term) p.set("q", term);
+    for (const k of ORDER) for (const v of selected[k]) p.append(k, v);
+    history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
+  }
+
+  async function more() {
+    const t = token;
+    const batch = results.slice(shown, shown + 20);
+    const data = await Promise.all(batch.map((x) => x.data()));
+    if (t !== token) return;
+    shown += batch.length;
+    const term = $("q").value.trim();
+    for (const d of data) {
+      const li = document.createElement("li");
+      const m = d.meta;
+      li.innerHTML = `<div class="rtitle"><a class="pname" href="${d.url}"></a> <span class="tags"></span></div>
+        <div class="rmeta"><span class="where"></span> · <a class="rround"></a><span class="theme"></span>
+          · obtiažnosť <span class="diff"></span> · <span class="auth"></span></div>` +
+        (term ? `<p class="excerpt" title="Úryvok môže prezradiť riešenie – kliknutím ho zobrazíš">${d.excerpt}</p>` : "");
+      const q = (s) => li.querySelector(s);
+      q(".pname").textContent = m.title;
+      q(".where").textContent = m.year || "";
+      q(".rround").textContent = m.round || "";
+      if (m.roundUrl) q(".rround").href = m.roundUrl;
+      q(".theme").textContent = m.theme ? ` – ${m.theme}` : "";
+      q(".diff").textContent = m.difficulty || "–";
+      q(".auth").textContent = m.authors ? (m.authors.includes(",") ? "autori " : "autor ") + m.authors : "autor neznámy";
+      for (const ty of (m.types || "").split(", ").filter(Boolean)) {
+        const s = document.createElement("span"); s.className = "tag small"; s.textContent = ty; q(".tags").append(s);
+      }
+      if (m.hints) { const s = document.createElement("span"); s.className = "tag small nohint"; s.textContent = m.hints; q(".tags").append(s); }
+      if (m.issues && m.issues.replace("Autor riešenia nie je známy.", "").trim()) { const s = document.createElement("span"); s.className = "tag small issue"; s.textContent = "chýbajúce časti"; s.title = m.issues; q(".tags").append(s); }
+      $("results").append(li);
+    }
+    $("more").hidden = shown >= results.length;
+  }
+
+  let timer;
+  $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(run, 250); });
+  $("more").addEventListener("click", more);
+  $("results").addEventListener("click", (e) => { const x = e.target.closest(".excerpt"); if (x) x.classList.add("shown"); });
+  run();
+</script>
+{{ end }}

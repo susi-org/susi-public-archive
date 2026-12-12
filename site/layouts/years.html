@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{- /* all years on one page, each collapsible (the newest one and the one in the URL #fragment are open) */ -}}
+<article class="text wide">
+  <h1>{{ .Title }}</h1>
+  {{ range $i, $y := (where site.Sections "Params.year" "!=" nil).ByWeight.Reverse }}
+  {{ $n := 0 }}{{ range .Pages }}{{ $n = add $n (len .Pages) }}{{ end }}
+  <details class="year" id="{{ replace .Params.year "/" "-" }}"{{ if eq $i 0 }} open{{ end }}>
+    <summary>{{ .Params.year }} <small>{{ .Params.ordinal }}. ročník · {{ $n }} šifier</small></summary>
+    {{ range .Pages.ByWeight }}
+    <section class="round">
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.theme }} <small class="muted">– {{ . }}</small>{{ end }}
+        <small class="pdflinks"><a href="{{ .Params.pdfProblems | relURL }}">zadania PDF</a> · <a href="{{ .Params.pdfSolutions | relURL }}">riešenia PDF</a>{{ with .Params.results }} · <a href="{{ . | relURL }}">výsledky</a>{{ end }}</small></h3>
+      <ol class="problems">{{ range .Pages.ByWeight }}{{ partial "problem-item.html" . }}{{ end }}</ol>
+    </section>
+    {{ end }}
+  </details>
+  {{ end }}
+</article>
+<script>
+  function openHash() { const d = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
+  addEventListener("hashchange", openHash); openHash();
+</script>
+{{ end }}

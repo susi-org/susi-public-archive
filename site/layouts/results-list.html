@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="text">
+  <h1>{{ .Title }}</h1>
+  <p>Výsledkové listiny jednotlivých kôl, ako boli zverejnené na stránke súťaže. Dáta sú aj v CSV v priečinku <a href="{{ site.Params.github }}/tree/master/results">results</a>.</p>
+  {{ range (where site.Sections "Params.year" "!=" nil).ByWeight.Reverse }}
+    {{ $y := .Params.year }}
+    <h2>{{ $y }}</h2>
+    <ul>{{ range .Pages.ByWeight }}{{ $t := .Title }}{{ with .Params.results }}<li><a href="{{ . | relURL }}">{{ $t }}</a></li>{{ end }}{{ end }}</ul>
+  {{ end }}
+</article>
+{{ end }}

@@ -3,3 +3,14 @@
 03
 04
 05
+
+# generated website (tools/build_site.py, hugo, pagefind)
+site/content/
+site/data/
+site/public/
+site/resources/
+site/.hugo_build.lock
+__pycache__/
+
+# local build state (Makefile)
+.cache/

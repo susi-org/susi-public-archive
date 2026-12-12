@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article class="text">
+  <h1>{{ .Title }}</h1>
+  <h2>Pravidlá a súbory</h2>
+  <ul class="files">
+  {{ range .Params.files }}
+    <li><a href="{{ .url | relURL }}">{{ .name }}</a>{{ if not .page }} <span class="muted">({{ lang.FormatNumber 0 (div (float .size) 1024) }} kB)</span>{{ end }}{{ with .description }}<br><span class="muted">{{ . }}</span>{{ end }}</li>
+  {{ end }}
+  </ul>
+  {{ .Content }}
+</article>
+{{ end }}

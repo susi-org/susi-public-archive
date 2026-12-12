@@ -1,0 +1,44 @@
+{{ define "main" }}
+{{ if .Params.number }}
+<nav class="crumbs"><a href="{{ site.Home.RelPermalink }}">Archív</a> › <a href="{{ printf "rocniky/#%s" .Params.yearSlug | relURL }}">{{ .Params.year }}</a> › <a href="{{ .Parent.RelPermalink }}">{{ .Params.roundTitle }}</a></nav>
+<article class="problem" data-pagefind-body data-pagefind-sort="poradie:{{ .Params.listOrder }}">
+  <h1><span class="label">{{ .Params.label }}</span> {{ .Title | .RenderString }}</h1>
+  <div hidden data-pagefind-ignore>
+    <span data-pagefind-filter="Ročník">{{ .Params.year }}</span>
+    <span data-pagefind-filter="Časť">{{ .Params.part }}</span>
+    <span data-pagefind-filter="Kolo">{{ .Params.kind }}</span>
+    {{ range .Params.types }}<span data-pagefind-filter="Typ">{{ . }}</span>{{ end }}
+    <span data-pagefind-filter="Obtiažnosť">{{ .Params.difficultyLabel }}</span>
+    {{ range .Params.authors }}<span data-pagefind-filter="Autor">{{ . }}</span>{{ end }}
+    {{- /* shown in the result list of the search page */}}
+    <span data-pagefind-meta="title">{{ .Params.label }} {{ .Title }}</span>
+    <span data-pagefind-meta="year">{{ .Params.year }}</span>
+    <span data-pagefind-meta="round">{{ .Params.roundTitle }}</span>
+    <span data-pagefind-meta="roundUrl">{{ .Parent.RelPermalink }}</span>
+    {{ with .Params.theme }}<span data-pagefind-meta="theme">{{ . }}</span>{{ end }}
+    <span data-pagefind-meta="types">{{ delimit .Params.types ", " }}</span>
+    <span data-pagefind-meta="difficulty">{{ .Params.difficultyLabel }}/{{ if eq .Params.kind "Objavné kolo" }}O{{ end }}{{ .Params.difficultyMax }}</span>
+    <span data-pagefind-meta="authors">{{ delimit .Params.authors ", " }}</span>
+    <span data-pagefind-meta="hints">{{ if not .Params.hasHints }}bez nápoved{{ else if not .Params.hintsComplete }}neúplné nápovedy{{ end }}</span>
+    {{ with .Params.issues }}<span data-pagefind-meta="issues">{{ delimit . " " }}</span>{{ end }}
+  </div>
+  {{ partial "problem-meta.html" . }}
+  {{ partial "math.html" (dict "content" .Content "page" .) }}
+</article>
+<nav class="prevnext">
+  {{- /* PrevInSection/NextInSection follow the reversed weight order */ -}}
+  {{ with .NextInSection }}<a href="{{ .RelPermalink }}">← {{ .Params.label }} {{ .Title }}</a>{{ else }}<span></span>{{ end }}
+  {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">{{ .Params.label }} {{ .Title }} →</a>{{ end }}
+</nav>
+{{ else if .Params.round }}
+<nav class="crumbs"><a href="{{ site.Home.RelPermalink }}">Archív</a> › <a href="{{ .Parent.RelPermalink }}">Výsledky</a></nav>
+<article class="text wide"><h1>{{ .Title }}</h1>
+  <p>Kolo: <a href="{{ .Params.round.url | relURL }}">{{ .Params.round.title }}</a> ·
+     <a href="{{ .Params.csv | relURL }}">stiahnuť CSV</a></p>
+  <p class="muted">Stĺpce: poradie, meno, ročník a škola (ako boli uvedené na stránke súťaže), body pred kolom, body za jednotlivé šifry, body za kolo, body spolu po kole.</p>
+  <div class="tablewrap">{{ .Content }}</div>
+</article>
+{{ else }}
+<article class="text"><h1>{{ .Title }}</h1>{{ partial "math.html" (dict "content" .Content "page" .) }}</article>
+{{ end }}
+{{ end }}

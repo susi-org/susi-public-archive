@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+  <link rel="icon" type="image/png" href="{{ "img/favicon.png" | relURL }}">
+  <meta name="theme-color" content="#cd3c37">
+  <link rel="preload" href="{{ "fonts/SourceSans3-VF.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ "katex/katex.min.css" | relURL }}">
+  {{ with resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+  <style>
+    @font-face { font-family: "Source Sans 3"; font-weight: 200 900; font-style: normal; font-display: swap;
+      src: url({{ "fonts/SourceSans3-VF.woff2" | relURL }}) format("woff2"); }
+    @font-face { font-family: "Source Sans 3"; font-weight: 200 900; font-style: italic; font-display: swap;
+      src: url({{ "fonts/SourceSans3-Italic-VF.woff2" | relURL }}) format("woff2"); }
+    body { background-image: url({{ "subory/susi_background.webp" | relURL }}); }
+  </style>
+</head>
+<body>
+  {{- /* layout after the old susi.trojsten.sk: red top bar with the sites, dark patterned background,
+         menu with the logo on the left, the page on a white card with a thin red frame */ -}}
+  <header class="topbar">
+    <a class="brand" href="{{ site.Home.RelPermalink }}">Archív SuŠi</a>
+    <a href="{{ site.Params.susi }}" rel="external">SuŠi</a>
+    <a href="{{ site.Params.trojsten }}" rel="external">Trojsten</a>
+    <span class="sep"></span>
+    <a href="{{ site.Params.github }}" rel="external">GitHub</a>
+  </header>
+  <div class="layout">
+    <aside class="side">
+      <a class="logo" href="{{ site.Home.RelPermalink }}"><img src="{{ "img/logo-susi.svg" | relURL }}" alt="SuŠi – Súťaž v šifrovaní" width="160" height="128"></a>
+      <details class="menu" open>
+        <summary>Menu</summary>
+        <nav>
+          {{- $cur := .RelPermalink }}
+          {{- $home := site.Home.RelPermalink }}
+          {{- $inYears := or (hasPrefix $cur ("rocniky/" | relURL)) (isset .Params "yearslug") }}
+          <a href="{{ $home }}"{{ if eq $cur $home }} class="active"{{ end }}>Domov</a>
+          <a href="{{ "rocniky/" | relURL }}"{{ if $inYears }} class="active"{{ end }}>Ročníky</a>
+          {{- range slice (slice "hladat/" "Šifry") (slice "pdf/" "PDF") (slice "vysledky/" "Výsledky") (slice "subory/" "Pravidlá a súbory") }}
+          {{- $u := index . 0 | relURL }}
+          <a href="{{ $u }}"{{ if hasPrefix $cur $u }} class="active"{{ end }}>{{ index . 1 }}</a>
+          {{- end }}
+        </nav>
+      </details>
+      <script>if (matchMedia("(max-width: 900px)").matches) document.querySelector(".menu").open = false;</script>
+    </aside>
+    <main class="card">{{ block "main" . }}{{ end }}</main>
+  </div>
+</body>
+</html>

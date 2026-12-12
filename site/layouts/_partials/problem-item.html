@@ -1,0 +1,3 @@
+<li><a href="{{ .RelPermalink }}"><span class="label">{{ .Params.label }}</span> {{ .Title | .RenderString }}</a>
+  <span class="muted">{{ delimit (.Params.authors | default (slice "autor neznámy")) ", " }}</span>
+  {{ range .Params.types }}<span class="tag small">{{ . }}</span>{{ end }}{{ if not .Params.hasHints }}<span class="tag small nohint" title="Nápovedy chýbajú">bez nápovedy</span>{{ end }}</li>

@@ -1,0 +1,81 @@
+# Builds the website from the year folders and publishes it on GitHub Pages.
+# Nothing is compiled to PDF here: the round PDFs in problems/ and solutions/ are committed.
+name: Build and deploy
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  HUGO_VERSION: 0.170.0
+  PAGEFIND_VERSION: 1.6.0
+  PANDOC_VERSION: "3.11"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cache tools
+        id: tools
+        uses: actions/cache@v4
+        with:
+          path: ~/bin
+          key: tools-hugo${{ env.HUGO_VERSION }}-pagefind${{ env.PAGEFIND_VERSION }}-pandoc${{ env.PANDOC_VERSION }}
+
+      - name: Install Hugo, Pagefind and pandoc
+        if: steps.tools.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p "$HOME/bin"
+          curl -sSL "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-amd64.tar.gz" | tar xz -C "$HOME/bin" hugo
+          curl -sSL "https://github.com/Pagefind/pagefind/releases/download/v${PAGEFIND_VERSION}/pagefind-v${PAGEFIND_VERSION}-x86_64-unknown-linux-musl.tar.gz" | tar xz -C "$HOME/bin" pagefind
+          curl -sSL "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz" | tar xz -C "$HOME/bin" --strip-components=2 "pandoc-${PANDOC_VERSION}/bin/pandoc"
+
+      - run: echo "$HOME/bin" >> "$GITHUB_PATH"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install pyyaml
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Generate content
+        run: python3 tools/build_site.py
+
+      - name: Build site
+        run: hugo --source site --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+
+      - name: Search index
+        run: pagefind --site site/public
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

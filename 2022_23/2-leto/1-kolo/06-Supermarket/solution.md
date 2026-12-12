@@ -41,11 +41,11 @@ Prekvapivo ho nájdeme úplne na začiatku - na ceste cez bludisko sa potraviny 
 čo sa tam každá vyskytne práve raz. Prvej potravine v riadku teda priradíme prvé písmeno riadku,
 a tak ďalej. Vznikne pyramída ako na obrázku:
 
-![](pyramida-s1.png){style="width:70mm}
-![](pyramida-s2.png){style="width:70mm}
+![Potravinová pyramída](pyramida-s1.png){width="115mm"}
+![Priradené písmená abecedy](pyramida-s2.png){width="114mm"}
 
 Keď máme každej potravine priradené písmeno, môžeme pomocou nich prečítať slepé uličky, ktoré sme
 doteraz nepoužili. Dostaneme postupne (v poradí, ako sa odpájajú od cesty) slová
 OSTIEPOK, PARADAJKA, HADIKY, KURACIE MASO, MELON, ROZOK PIVEC.
 Všetky tieto potraviny sú v pyramíde a majú svoje písmená, takže stačí zopakovať predošlý krok
-a dostaneme heslo **HLADOS** (hladoš).
+a dostaneme heslo **HLADOS** (hladoš). 

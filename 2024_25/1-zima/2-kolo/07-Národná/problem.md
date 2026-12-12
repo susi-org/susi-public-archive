@@ -1,1 +1,1 @@
-![](narodna.png){style="width:175mm}
+![](narodna.png){width="61mm"}

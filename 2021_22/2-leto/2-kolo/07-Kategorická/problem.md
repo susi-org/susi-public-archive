@@ -1,2 +1,2 @@
-![](priruckafin1.svg){style="width:145mm}
-![](priruckafin2.svg){style="width:130mm}
+![](priruckafin1.svg){width="177mm"}
+![](priruckafin2-pdf.svg){width="186mm"}

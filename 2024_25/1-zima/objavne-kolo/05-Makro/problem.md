@@ -1,1 +1,1 @@
-![](5.svg){style="width:120mm}
+![](5.svg){width="120mm"}

@@ -1,1 +1,1 @@
-![](kolkovezmes.svg){style="width:30mm}
+![](kolkovezmes.svg){width="185mm"}

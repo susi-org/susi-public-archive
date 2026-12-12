@@ -1,5 +1,8 @@
  _Pri riešení tejto šifry si treba domyslieť niekde mäkčeň._
 
+> V PDF verzii zadaní znel tento úvodný riadok takto: _Pri riešení tejto šifry si treba domyslieť niekde mäkčeň._
+
+
 Nedávno som sa ocitla na zaujímavom mieste.
 Dalo sa tam dočítať o Myške Hryzke a jej dobrodružnej ceste, ktorú si starostlivo zapisovala.
 Aj ja som sa po jej vzore rozhodla vydať na takú cestu a vždy som si značila názov miesta, kde sa nachádzam, aby som sa nestratila.

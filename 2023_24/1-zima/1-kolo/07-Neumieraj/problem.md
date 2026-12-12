@@ -1,1 +1,1 @@
-![](neumieraj.jpg){style="width:160mm}
+![](neumieraj.jpg){width="187mm"}

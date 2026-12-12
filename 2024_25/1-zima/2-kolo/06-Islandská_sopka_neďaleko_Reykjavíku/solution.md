@@ -67,7 +67,7 @@ ak by sme na polovicu preložili reťazec abecedy:
 
 ```
 ABCDEFGHIJKLM...
-|      |   |
+ |      |   |
 ZYXWVUTSRQPON...
 ```
 

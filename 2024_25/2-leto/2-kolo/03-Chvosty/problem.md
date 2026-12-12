@@ -1,1 +1,1 @@
-![](chvosty.svg){style="width:50mm}
+![](chvosty-pdf.svg){width="43mm"}

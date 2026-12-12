@@ -35,7 +35,7 @@ Je ich 26, sú to vrcholy (8), stredy hrán (12) a stredy strán (6).
 Teraz nám už stačí priradiť k bodom písmená.
 Pri dopĺňaní nám vie pomôcť to, že čiary, ktoré idú vnútrom kocky sú v šifre prerušované.
 
-![](vzorak-vsetko.svg){style="width:70mm}
+![](vzorak-vsetko.svg){width="66mm"}
 
 Máme už vyplnenú kocku, ale čo s ňou?
 Na to použijeme hlavu dieťaťa.
@@ -48,4 +48,4 @@ Dieťa sa na kocky nepozerá tak ako my, ale pozerá sa priamo na predné steny 
 Pozrime sa teda aj my na prednú stenu kocky.
 Z tohto uhla pospájané písmená tvoria štyri písmená a môžeme prečítať heslo **LEGO**.
 
-![](vzorak-riesenie.svg){style="width:70mm}
+![](vzorak-riesenie.svg){width="145mm"}

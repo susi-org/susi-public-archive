@@ -1,1 +1,1 @@
-![](zabludenci.svg){style="width:130mm}
+![](zabludenci.svg){width="187mm"}

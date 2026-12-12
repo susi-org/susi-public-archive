@@ -1,1 +1,1 @@
-![](supermarket.png){style="width:150mm}
+![](supermarket.png){width="164mm"}

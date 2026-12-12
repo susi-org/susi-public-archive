@@ -9,7 +9,7 @@ do hesla na pozíciu určenú číslom na domčeku.
 Políčka s domčekmi sú teda naše ciele, a tak sa pozrieme, od ktorých vchodov sa dá
 ku ktorému domčeku dostať:
 
-![](05-solution.png){style="width:80mm}
+![](05-solution.png){width="58mm"}
 
 Môžeme si všimnúť, že pri každom domčeku máme rôzne čísla vchodov
 a je to vždy postupnosť začínajúca $1$, takže vchody vieme zoradiť

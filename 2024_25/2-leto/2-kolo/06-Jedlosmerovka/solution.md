@@ -1,6 +1,6 @@
 Autori: Danko, Roman
 
-Základom šifry je tabuľka s obrázkami jedla.
+Základom šifry je tabuľka s obrázkami jedla. 
 Keď vidíme múku, ryžu, kečup a podobne, vyzerá, že sú to skôr ingrediencie.
 Pod tabuľkou je miesto na niekoľkoslovné pomenovania, ktoré chceme doplniť.
 Nič o nich nevieme, okrem jedného čísla v zátvorke a smerov, ktoré sú pri nich.

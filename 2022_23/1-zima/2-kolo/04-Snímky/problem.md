@@ -1,1 +1,1 @@
-![](snimky.png){style="width:150mm}
+![](snimky.png){width="90mm"}

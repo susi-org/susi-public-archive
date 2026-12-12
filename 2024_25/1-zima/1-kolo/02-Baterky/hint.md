@@ -1,6 +1,6 @@
 ### malý
 
-![](baterky-hint.svg){style="width:95mm}
+![](baterky-hint.svg){width="95mm"}
 Na získanie písmen budeš potrebovať pomôcku.
 
 ### veľký

@@ -6,12 +6,12 @@ no nie úplne dávajú zmysel. Môžeme sa chvíľu zamyslieť,
 keďže ak by sme sa pozerali na stĺpce, mali by sme nepravidelný text s medzerami.
 Tiež si môžeme všimnúť, že keď zoberieme jednotlivo dolné alebo horné polovice znakov,
 vedeli by sme ich doplniť na zmysluplné písmená.
-Ponúka sa nám preto samostatne posúvať horné a dolné časti písmen v riadku.
-
+Ponúka sa nám preto samostatne posúvať horné a dolné časti písmen v riadku. 
+ 
 Máme dve možnosti, ako znaky posúvať -- buď posunieme vrchy ku spodkom,
 alebo spodky k vrchom. Nezáležiac na tom, ktorú možnosť si vyberieme,
 môžeme vidieť, že vieme v každom riadku jednoznačne napasovať horné
-a dolné polovice znakov tak, aby sme dostali všade zmysluplné písmená.
+a dolné polovice znakov tak, aby sme dostali všade zmysluplné písmená. 
 
 Ostáva nám vymyslieť, čo s týmito "slovami" ďalej.
 V samotnej šifre nám už nezostáva veľa informácií,
@@ -29,7 +29,7 @@ Nakoľko je prvé slovo krátke, skúsiť obe možnosti nezaberie veľa času.
 
 Ako príklad môžeme použiť prvé slovo. Môžeme si premyslieť,
 že jediný spôsob, ako vieme časti poposúvať a dostať všade písmenká, je,
-že spojíme tretí vrch s prvým spodkom, prvý vrch s druhým spodkom a druhý vrch s tretím spodkom.
+že spojíme tretí vrch s prvým spodkom, prvý vrch s druhým spodkom a druhý vrch s tretím spodkom. 
 
 Ak posúvame horné časti k spodným, dostaneme písmená `MNU`.
 Posun znaku doľava by mohol znamenať posun písmena dozadu
@@ -38,7 +38,7 @@ Keďže vrch písmena `M` sme posunuli o dva doľava,
 posunieme písmeno `M` v abecede o dve dozadu na `K`.
 Podobne posunieme `N` a `U` o jedno dopredu a dostaneme slovo `KOV`.
 Ak by sme posúvali spodné časti k horným, dostali by sme písmená `NUM`.
-Ak aj tu použijeme rovnaký princíp posúvania, dostaneme "slovo" `OMT`.
+Ak aj tu použijeme rovnaký princíp posúvania, dostaneme "slovo" `OMT`. 
 
 V prvom prípade, keď sme posúvali horné časti k dolným,
 sme dostali zmysluplné slovo. Tento postup vyzerá nádejne,

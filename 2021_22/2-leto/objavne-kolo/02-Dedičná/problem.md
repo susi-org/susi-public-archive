@@ -1,4 +1,4 @@
-![](tabulka.svg){style="width:50mm}
+![](tabulka.svg){width="154mm"}
 
 Jaskyňa (12)
 

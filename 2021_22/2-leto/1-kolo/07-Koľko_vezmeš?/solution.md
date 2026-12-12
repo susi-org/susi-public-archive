@@ -6,7 +6,7 @@ akurát sú v ňom niektoré písmená poprehadzované, niektoré zdvojené a me
 
 S trochou úsilia sa nám podarí obnoviť pôvodný text:
 
-**VEZMI DVA DVA TRI TRI JEDEN TRI ŠTYRI TRI TRI¸**
+**VEZMI DVA DVA TRI TRI JEDEN TRI ŠTYRI TRI TRI**
 
 Dostali sme síce odpoveď na otázku v názve, ale zatiaľ nevieme, čoho máme vziať tieto počty.
 
@@ -21,7 +21,7 @@ Každé písmeno textu šifry napojíme na jedno písmeno dekódovaného textu,
 ale jedno písmeno dekódovaného textu môže byť napojené na viac písmen šifry,
 pretože niektoré písmená sú v šifre zdvojené.
 
-![](AAAAAA.svg){style="width:25mm}
+![](AAAAAA.svg){width="139mm"}
 
 Spojnice zodpovedajúcich písmen graficky vytvárajú rímske číslice.
 Vieme ich rozdeliť na skupiny, kde je buď jedna neprekrížená spojnica (I),

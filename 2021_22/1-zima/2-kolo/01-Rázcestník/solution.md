@@ -16,7 +16,7 @@ V každom slove vieme nájsť hor, prav, dol alebo lav. Čo sa výrazne podobá 
 vpravo, dole a vľavo. Teda každé slovo nám takto šifruje smer.
 
 Teraz teda máme vety, v ktorých máme niekoľko smerov. Ale čo s nimi?
-Vydáme sa ich smerom. Ale ako?
+Vydáme sa ich smerom. Ale ako? 
 
 Môžeme si všimnúť, že občas máme krátke vety a občas dlhšie.
 Teda jedna veta by mohla byť jedno písmeno. Riešenie potom bude mať 5 písmen.

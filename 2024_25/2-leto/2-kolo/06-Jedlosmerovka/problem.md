@@ -1,3 +1,3 @@
-![](jedlosmerovka.png){style="width:130mm}
+![](jedlosmerovka.png){width="130mm"}
 
-![](legenda.svg){style="width:65mm}
+![](legenda.svg){width="172mm"}

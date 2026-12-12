@@ -63,6 +63,7 @@ Dostaneme teda rozumné slová:
 - VODO|JEM + PSO|VOD = VODOVOD
 
 A dvojice pôvodných slov, z ktorých vzniká rovnaké zmysluplné slovo:
+
 - ATRALOBUCH + PARLAMOKRACIA
 - KONŠTEKTÚRA + DESTIŠPONDENT
 - DEFENESTTIČKA + AGLOMEALÓGIA

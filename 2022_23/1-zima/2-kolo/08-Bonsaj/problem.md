@@ -1,1 +1,1 @@
-![](bonsaj.png){style="width:170mm}
+![](bonsaj.png){width="177mm"}

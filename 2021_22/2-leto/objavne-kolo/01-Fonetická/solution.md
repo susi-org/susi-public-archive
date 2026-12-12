@@ -10,4 +10,4 @@ hradu alebo zrúcanine. Keď názvy dešifrujeme, zistíme kde na
 mape sa dané mesto nachádza a podľa legendy pospájame s bodkou na mape.
 Keď máme pospájané, môžeme vidieť písmenká a už stačí len po farbách dúhy prečítať heslo -- **STROJOPIS**.
 
-![](hrady-vzorak.svg){style="width:80mm}
+![](hrady-vzorak.svg){width="147mm"}

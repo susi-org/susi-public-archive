@@ -1,1 +1,1 @@
-![](diera-do-sveta.svg){style="width:100mm}
+![](diera-do-sveta.svg){width="172mm"}

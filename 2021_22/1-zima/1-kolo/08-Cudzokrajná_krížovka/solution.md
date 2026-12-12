@@ -22,7 +22,7 @@ a čo je dôležité, tieto písmená sú vždy zoradené abecedne. Napovedá n�
 že kľúčové nebudú významy slov, ale dôležité bude, ktoré písmenká sú v slovách obsiahnuté.
 To sedí aj s tým, že vidíme prázdnu množinu, teda tá nám hovorí, že v danom políčku nie sú žiadne písmená,
 ale aj to je informácia. Teda ostatné, celkom prázdne políčka, asi nebudú niesť žiadnu informáciu,
-ani nie je podstatné, že sú prázdne.
+ani nie je podstatné, že sú prázdne. 
 
 Teraz teda treba vymyslieť, čo nám hovoria slová a ako budeme tabuľku vypĺňať,
 čo je asi najťažšia myšlienka šifry. Preto sa ešte nad pár vecami skúsme zamyslieť.
@@ -44,13 +44,13 @@ Tu už by mohol inštinktívny pravidelný náhľad do šifrovacej pomôcky prez
 Jediné miesto v pomôcke, kde sa Ch nachádza, je v POĽSKOM KRÍŽI. Ten je skrytý aj v názve šifry.
 A skutočne vyzerá, že nám do šifry pasuje, pretože je nám objasnený zvláštny vzor výskytu písmen.
 Sú v slovách rozložené tak, že každé je v niektorom inom políčku $3 \times 3$ tabuľky.
-Tabuľky, ktorá má pomer strán podobný ako naša tabuľka.
+Tabuľky, ktorá má pomer strán podobný ako naša tabuľka. 
 
 Môžeme si skúsiť rozpísať tieto písmenká do políčok podľa pozície v poľskom kríži,
 vždy so stredom v políčku, kde bolo pôvodné slovo, prípadne aj s ich pozíciou v danom polícku.
 Dostávame niečo takéto:
 
-![](rozlozene.svg){style="width:47mm}
+![](rozlozene.svg){width="178mm"}
 
 Aj bez toho si však vieme uvedomiť, že nie každú pozíciu vieme jednoducho obsiahnuť v slove,
 keď by sme potrebovali Q alebo podobne. Už len poskladať slová z konkrétnych sekcií poľského kríža by bolo náročné,
@@ -60,8 +60,11 @@ konkrétnejšie, ak je v nejakom políčku písmenko, sú tam písmenká zo vše
 To by nám už mohlo naznačiť, ak sme to prirodzene už nevyskúšali,
 že pozície písmenok v slove ukazujú na všetky vopred dané okolité políčka,
 môžeme si ich napríklad vyfarbiť. Teda napríklad (ako je to v nápovede) slovíčko CEChOVÝ
-má C naľavo hore od stredu, E je v strede hore poľského kríža, a tak ďalej:
+má C naľavo hore od stredu, E je v strede hore poľského kríža, a tak ďalej: 
 
-![](vyciernene.svg){style="width:57mm}
+![](cuzdokrajnaH1.svg){width="100mm"}
 
 A teda po kompletnom vyfarbení dostávame nasledovný obrázok, z ktorého je odpoveď ženského rodu **HELIKOPTÉRA**.
+
+![](vyciernene.svg){width="181mm"}
+

@@ -1,1 +1,1 @@
-![](smerovnik.svg){style="width:160mm}
+![](smerovnik.svg){width="111mm"}

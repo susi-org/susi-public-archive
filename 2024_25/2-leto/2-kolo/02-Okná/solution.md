@@ -46,6 +46,7 @@ dostaneme **PA**RA**DA**J**K**A.
 To je nové slovo, ktoré má 9 písmen.
 Z neho by sme vedeli vybrať ôsme písmeno tak, ako je napísané pod padákom.
 Po chvíli skúšania a dopĺňania dopravných prostriedkov dostaneme nové slová:
+
 - **KON**CINA
 - DE**L**T**O**I**D**
 - **VLA**D**K**YNA
@@ -59,6 +60,7 @@ Pôjdeme teda postupne po dopravných prostriedkoch
 (keďže riadky sú zoradené abecedne podľa obrázkov)
 a podľa čísla vezmeme toľké písmeno z nového slova.
 Dostaneme:
+
 - KOLO**T**OC (5)
 - VL**A**DKYNA (3)
 - KONCI**N**A (6)

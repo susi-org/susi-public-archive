@@ -22,16 +22,16 @@
      id="layer1"
      transform="translate(-83.658626,-90.994084)">
     <text
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.15008px;font-family:'Minion Pro';-inkscape-font-specification:'Minion Pro Bold';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.15008px;font-family:Minion Pro, Times New Roman, Times, Liberation Serif, serif;-inkscape-font-specification:'Minion Pro Bold';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
        id="text112"
        x="83.596375"
        y="93.911591"><tspan
          x="83.596375 86.161125 88.381416 90.676414 92.817848 94.461281 96.623474 98.598907 100.94785 102.76144"
          y="93.911591"
          id="tspan110"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Minion Pro';-inkscape-font-specification:'Minion Pro Bold';stroke-width:0.352778">Vodorovne:</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Minion Pro, Times New Roman, Times, Liberation Serif, serif;-inkscape-font-specification:'Minion Pro Bold';stroke-width:0.352778">Vodorovne:</tspan></text>
     <text
-       style="font-variant:normal;font-size:4.23333px;font-family:'Minion Pro';-inkscape-font-specification:MinionPro-Regular-Identity-H;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+       style="font-variant:normal;font-size:4.23333px;font-family:Minion Pro, Times New Roman, Times, Liberation Serif, serif;-inkscape-font-specification:MinionPro-Regular-Identity-H;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
        id="text154"
        x="83.596375"
        y="100.80925"><tspan
@@ -116,16 +116,16 @@
          style="font-size:4.23333px;stroke-width:0.352778"
          id="tspan83874">20 - PSBF</tspan></text>
     <text
-       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.15008px;font-family:'Minion Pro';-inkscape-font-specification:'Minion Pro Bold';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.15008px;font-family:Minion Pro, Times New Roman, Times, Liberation Serif, serif;-inkscape-font-specification:'Minion Pro Bold';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
        id="text158"
        x="126.25251"
        y="93.911591"><tspan
          x="126.25251 128.68439 130.65984 131.88409 133.46526 134.63969 136.81844"
          y="93.911591"
          id="tspan156"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Minion Pro';-inkscape-font-specification:'Minion Pro Bold';stroke-width:0.352778">Zvislo:</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:Minion Pro, Times New Roman, Times, Liberation Serif, serif;-inkscape-font-specification:'Minion Pro Bold';stroke-width:0.352778">Zvislo:</tspan></text>
     <text
-       style="font-variant:normal;font-size:4.23333px;font-family:'Minion Pro';-inkscape-font-specification:MinionPro-Regular-Identity-H;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+       style="font-variant:normal;font-size:4.23333px;font-family:Minion Pro, Times New Roman, Times, Liberation Serif, serif;-inkscape-font-specification:MinionPro-Regular-Identity-H;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
        id="text196"
        x="126.25251"
        y="100.74574"><tspan
@@ -213,6 +213,6 @@
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,83.658626,90.994084)"
        id="text81439"
-       style="font-size:16px;line-height:1.25;font-family:'Minion Pro';-inkscape-font-specification:'Minion Pro, Normal';letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;white-space:pre;shape-inside:url(#rect81441)" />
+       style="font-size:16px;line-height:1.25;font-family:Minion Pro, Times New Roman, Times, Liberation Serif, serif;-inkscape-font-specification:'Minion Pro, Normal';letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;white-space:pre;shape-inside:url(#rect81441)" />
   </g>
 </svg>

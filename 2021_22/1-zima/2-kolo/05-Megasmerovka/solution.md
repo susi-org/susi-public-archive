@@ -35,7 +35,7 @@ $2 \times 5$ častí oddelených voľnými riadkami/stĺpcami,
 kde každá časť je zložená z $3 \times 2$ takýchto štvorcov.
 To už navádza na Brailla -- pozrieme sa, ktoré štvorce $3 \times 3$ obsahujú mená a získavame `KRAJSKEECV`.
 
-![](braille.svg){style="width:60mm}
+![](braille.svg){width="108mm"}
 
 Krajské EČV (evidenčné čísla vozidiel) na Slovensku sú `BA`, `BL`, `TT`, `NR`, `TN`, `ZA`, `BB`, `KE` a `PO`.
 Najnovšie k nim patrí aj `BT`, pričom jeho započítanie/nezapočítanie
@@ -44,4 +44,4 @@ nemá významný vplyv na riešenie šifry.
 Tieto dvojice vyhľadáme v tabuľke (ako v klasickej osemsmerovke), vyznačíme všetky ich výskyty
 a graficky nám vykreslia riešenie **SALVÁDOR**.
 
-![](grafika.svg){style="width:60mm}
+![](grafika.svg){width="108mm"}

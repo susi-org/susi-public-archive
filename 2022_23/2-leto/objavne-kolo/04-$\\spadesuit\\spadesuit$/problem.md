@@ -1,1 +1,1 @@
-![](pika.svg){style="width:175mm}
+![](pika.svg){width="175mm"}

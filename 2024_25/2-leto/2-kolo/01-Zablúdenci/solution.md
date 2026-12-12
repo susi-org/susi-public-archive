@@ -15,7 +15,7 @@ Pavúk potom musí začať svoju cestu smerom nahor, potom ísť doprava dole, a
 Slimák tak bude musieť ísť nie najkratšou cestou, ale obchádzkou.
 
 Celkovo dostaneme takéto trasy.
-![](zabludenci-riesenie.svg){style="width:70mm}
+![](zabludenci-riesenie.svg){width="99mm"}
 
 Čo ďalej?
 Vďaka zvieratkám a ich domčekom máme nakreslené jednoznačné cesty.

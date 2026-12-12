@@ -1,1 +1,1 @@
-![](Food.svg){style="width:80mm}
+![](Food.svg){width="74mm"}

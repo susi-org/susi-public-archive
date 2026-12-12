@@ -1,1 +1,1 @@
-![](stickmani.svg){style="width:31mm}
+![](stickmani.svg){width="179mm"}

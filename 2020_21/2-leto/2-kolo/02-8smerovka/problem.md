@@ -1,1 +1,1 @@
-![](problem.svg){style="width:70mm}
+![](problem.svg){width="73mm"}

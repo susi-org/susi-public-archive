@@ -1,3 +1,3 @@
-![](rande1.svg){style="width:100mm}
+![](rande1.svg){width="143mm"}
 <br>
-![](rande2.jpg){style="width:70mm}
+![](rande2.jpg){width="178mm"}

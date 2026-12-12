@@ -1,1 +1,1 @@
-![](utrzky.svg){style="width:125mm}
+![](utrzky.svg){width="185mm"}

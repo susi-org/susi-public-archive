@@ -1,1 +1,1 @@
-![](diagramy.svg){style="width:150mm}
+![](diagramy.svg){width="123mm"}

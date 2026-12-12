@@ -1,1 +1,1 @@
-![](pismenkova.svg){style="width:82mm}
+![](pismenkova-pdf.svg){width="79mm"}

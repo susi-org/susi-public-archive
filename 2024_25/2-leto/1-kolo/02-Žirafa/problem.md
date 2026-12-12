@@ -1,1 +1,1 @@
-![](zirafy.png){style="width:80mm}
+![](zirafy.png){width="78mm"}

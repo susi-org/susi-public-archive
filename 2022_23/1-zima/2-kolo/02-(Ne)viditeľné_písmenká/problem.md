@@ -1,1 +1,1 @@
-![](neviditelne-pismenka.svg){style="width:25mm}
+![](neviditelne-pismenka.svg){width="174mm"}

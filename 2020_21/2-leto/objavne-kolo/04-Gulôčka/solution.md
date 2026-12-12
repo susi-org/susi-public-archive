@@ -8,4 +8,4 @@ Keď správne lokalizujeme tehličky (čo je asi najťažšia časť úlohy), ti
 
 Na videu nižšie môžete vidieť priebeh hry s tehličkami.
 
-https://www.youtube.com/watch?v=pDdh1ZLPryM
+<https://www.youtube.com/watch?v=pDdh1ZLPryM>

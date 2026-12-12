@@ -45,4 +45,4 @@ ktoré sú oddelené jednak riadkami, a jednak kilometrami.
 Mestá spojené pomlčkou spojíme aj na mape. Každý riadok nám tak dá jedno písmeno, tvorené jednou alebo dvoma čiarami.
 Keď si to nakreslíme na mapu, tak dostaneme heslo „klavír“:
 
-![](klavir.png){style="width:95mm}
+![](klavir.png){width="134mm"}

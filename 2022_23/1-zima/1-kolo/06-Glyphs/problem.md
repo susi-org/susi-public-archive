@@ -1,1 +1,1 @@
-![](glyphs.svg){style="width:40mm}
+![](glyphs.svg){width="122mm"}

@@ -12,16 +12,16 @@ sa väčšinou využíva angličtina. Preložíme,
 teda jednotlivé vety -- čo najvernejšie -- do angličtiny.
 Dostávame:
 
-As(/How) I am.
-You, Ann.
-Pea owe we.
-Bee sea.
-As (I) am ass.
-Ell(bow), (I) owe ell(bow).
-You as bee.
-Are eye pea?
-You are ell(bow).
-Eye as ass.
+As(/How) I am.  
+You, Ann.  
+Pea owe we.  
+Bee sea.  
+As (I) am ass.  
+Ell(bow), (I) owe ell(bow).  
+You as bee.  
+Are eye pea?  
+You are ell(bow).  
+Eye as ass.  
 
 Môžeme si všimnúť, že jednotlivé vety moc na zmysluplnosti nepribrali.
 Otázkou teda znie ako sme ich mali inak preložiť?
@@ -40,6 +40,6 @@ Akoby sme podčiarkovali nejaké iné slovo. Keď sa pozrieme
 na význam jednotlivých skratiek, zistíme, že ich slová zodpovedajú podčiarknutiu.
 Ponecháme formátovanie šifry a nahradíme slová prekladu slovami zo skratiek.
 
-![](chyba-prekladu-vzorak.svg){style="width:50mm}
+![](chyba-prekladu-vzorak.svg){width="51mm"}
 
 Vo výsledku už len prečítame zvýraznené písmená a dostaneme heslo **DINOSAURUS**.

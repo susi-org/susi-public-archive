@@ -31,7 +31,7 @@ Na cestu sme si zabalili pečivo s arašidovým maslom a droždie.
 Po návšteve Nivelles, Charleroi, Phillipeville a Couvin sme v Charleville-Mézières
 stretli zmrzlinára s ovocnou drťou, pridal sa k nám a pokračovali sme
 cez Saulces-Monclin a Rethel až do mesta Reims. Po ceste sme si zamaškrtili
-na mrazených dezertoch s mletým kokosom a sirupom.
+na mrazených dezertoch s mletým kokosom a sirupom. 
 
 Na záver sme si prešli cestu cez mestá Krakow, Katowice, Tychy, Bielsko-Biala,
 Český Těšín, Frýdek-Místek, kde sa pridal opitý papiernik, s ktorým sme pokračovali cez Příbor,

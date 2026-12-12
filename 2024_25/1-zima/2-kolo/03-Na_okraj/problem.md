@@ -1,1 +1,1 @@
-![](na_okraj.svg){style="width:95mm}
+![](na_okraj-pdf.svg){width="112mm"}

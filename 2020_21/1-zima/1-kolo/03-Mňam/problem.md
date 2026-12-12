@@ -1,1 +1,1 @@
-![](mnam.svg){style="width:82mm}
+![](mnam.svg){width="173mm"}

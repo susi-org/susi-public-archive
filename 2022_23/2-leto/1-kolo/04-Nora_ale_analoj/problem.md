@@ -1,1 +1,1 @@
-![](tajnicka.svg){style="width:110mm}
+![](tajnicka.svg){width="160mm"}

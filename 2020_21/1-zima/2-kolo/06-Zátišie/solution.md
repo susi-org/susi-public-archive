@@ -7,6 +7,7 @@ Pre každý riadok určíme, aký palindróm predstavuje a na veľkom symetricko
 akým písmenom je označený objekt, ktorý do palindrómu chýba a toto písmeno vezmeme do tajničky.
 
 Jednotlivé palindrómy sú:
+
 - Ráno kuchár hodí do hrachu _konár_.
 - Jeleňovi _pivo_ nelej.
 - _Kobyla_ má malý bok.

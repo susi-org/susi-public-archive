@@ -1,1 +1,1 @@
-![](Orientalna.svg){style="width:50mm}
+![](Orientalna.svg){width="176mm"}

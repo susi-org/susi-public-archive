@@ -1,1 +1,1 @@
-![](mnozinova.svg){style="width:100mm}
+![](mnozinova.svg){width="178mm"}

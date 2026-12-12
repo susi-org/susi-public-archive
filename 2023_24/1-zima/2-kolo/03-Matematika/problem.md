@@ -1,1 +1,1 @@
-![](matematika.svg){style="width:68mm}
+![](matematika-pdf.svg){width="187mm"}

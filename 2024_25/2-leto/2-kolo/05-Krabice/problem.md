@@ -1,1 +1,1 @@
-![](krabice.svg){style="width:200mm}
+![](krabice.svg){width="141mm"}

@@ -4,13 +4,9 @@
 <svg
    version="1.1"
    id="svg2"
-   width="794.66669"
-   height="1122.6667"
-   viewBox="0 0 794.66669 1122.6667"
-   sodipodi:docname="kolekcie.svg"
-   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   width="132.9123"
+   height="658.69165"
+   viewBox="-4 -4 132.9123 658.69162"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
@@ -552,50 +548,21 @@
          id="path912" />
     </clipPath>
   </defs>
-  <sodipodi:namedview
-     id="namedview4"
-     pagecolor="#ffffff"
-     bordercolor="#999999"
-     borderopacity="1"
-     inkscape:showpageshadow="0"
-     inkscape:pageopacity="0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     showgrid="false"
-     inkscape:zoom="3.3075066"
-     inkscape:cx="139.83343"
-     inkscape:cy="785.63714"
-     inkscape:window-width="1366"
-     inkscape:window-height="726"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="g10">
-    <inkscape:page
-       x="0"
-       y="0"
-       id="page8"
-       width="794.66669"
-       height="1122.6667" />
-  </sodipodi:namedview>
   <g
      id="g10"
-     inkscape:groupmode="layer"
-     inkscape:label="Page 1"
-     transform="matrix(1.3333333,0,0,1.3333333,0,6.14e-5)">
+     transform="matrix(1.3333333,0,0,1.3333333,-98.441088,-122.47501)">
     <text
        xml:space="preserve"
        transform="matrix(0.72760688,0,-0.18190172,0.72760688,149.25,99.146266)"
-       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text42"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan40">ti</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.72760688,0,-0.18190172,0.72760688,74.25,121.43926)"
-       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text56"><tspan
          x="0"
          y="0"
@@ -678,11 +645,10 @@
     <text
        xml:space="preserve"
        transform="matrix(0.75000002,0,0,0.75000002,149.25,120.52626)"
-       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#00ff00;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#00ff00;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text70"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan68">ke</tspan></text>
     <text
        xml:space="preserve"
@@ -707,12 +673,11 @@
        id="text112"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan110">tot</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.75000002,0,0,0.75000002,149.25,161.29313)"
-       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#00ff00;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#00ff00;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text126"><tspan
          x="0"
          y="0"
@@ -724,7 +689,6 @@
        id="text140"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan138">ka</tspan></text>
     <text
        xml:space="preserve"
@@ -733,7 +697,6 @@
        id="text154"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan152">rty</tspan></text>
     <text
        xml:space="preserve"
@@ -742,7 +705,6 @@
        id="text168"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan166">ne</tspan></text>
     <text
        xml:space="preserve"
@@ -759,7 +721,6 @@
        id="text196"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan194">su</tspan></text>
     <text
        xml:space="preserve"
@@ -768,16 +729,14 @@
        id="text210"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan208">si</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.75000002,0,0,0.75000002,74.25,238.61471)"
-       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text224"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan222">hes</tspan></text>
     <text
        xml:space="preserve"
@@ -790,7 +749,7 @@
     <text
        xml:space="preserve"
        transform="matrix(0.75000002,0,0,0.75000002,74.25,260.90771)"
-       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#00ff00;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#00ff00;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text252"><tspan
          x="0"
          y="0"
@@ -806,11 +765,10 @@
     <text
        xml:space="preserve"
        transform="matrix(0.75000002,0,0,0.75000002,74.25,283.20069)"
-       style="font-variant:normal;font-weight:bold;font-size:13.3333px;font-family:Oswald;-inkscape-font-specification:Oswald-Bold;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:bold;font-size:13.3333px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Bold;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text280"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan278">mo</tspan></text>
     <text
        xml:space="preserve"
@@ -819,7 +777,6 @@
        id="text294"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan292">kra</tspan></text>
     <text
        xml:space="preserve"
@@ -828,7 +785,6 @@
        id="text308"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan306">onk</tspan></text>
     <text
        xml:space="preserve"
@@ -837,16 +793,14 @@
        id="text322"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan320">vo</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.75000002,0,0,0.75000002,74.25,323.9676)"
-       style="font-variant:normal;font-weight:bold;font-size:13.3333px;font-family:Oswald;-inkscape-font-specification:Oswald-Bold;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:bold;font-size:13.3333px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Bold;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text336"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan334">ybo</tspan></text>
     <text
        xml:space="preserve"
@@ -855,7 +809,6 @@
        id="text350"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan348">va</tspan></text>
     <text
        xml:space="preserve"
@@ -864,16 +817,14 @@
        id="text364"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan362">nie</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.72760688,0,-0.18190172,0.72760688,149.25,343.93057)"
-       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#00ff00;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#00ff00;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text378"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan376">upe</tspan></text>
     <text
        xml:space="preserve"
@@ -890,7 +841,6 @@
        id="text406"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan404">kra</tspan></text>
     <text
        xml:space="preserve"
@@ -899,21 +849,19 @@
        transform="matrix(0.75000002,0,0,0.75000002,74.25,381.81045)"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan418">vo</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.72760688,0,-0.18190172,0.72760688,149.25,381.45446)"
-       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text434"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan432">zis</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.72760688,0,-0.18190172,0.72760688,74.25,400.50445)"
-       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#00ff00;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#00ff00;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text448"><tspan
          x="0"
          y="0"
@@ -933,7 +881,6 @@
        id="text476"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan474">sn</tspan></text>
     <text
        xml:space="preserve"
@@ -942,7 +889,6 @@
        id="text490"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan488">elt</tspan></text>
     <text
        xml:space="preserve"
@@ -963,11 +909,10 @@
     <text
        xml:space="preserve"
        transform="matrix(0.75000002,0,0,0.75000002,74.25,458.83222)"
-       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text532"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan530">rie</tspan></text>
     <text
        xml:space="preserve"
@@ -984,34 +929,30 @@
        id="text560"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan558">on</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.72760688,0,-0.18190172,0.72760688,149.25,478.79522)"
-       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text574"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan572">str</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.72760688,0,-0.18190172,0.72760688,74.25,501.08822)"
-       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text588"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan586">ba</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.75000002,0,0,0.75000002,149.25,500.17518)"
-       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.3333px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text602"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan600">rie</tspan></text>
     <text
        xml:space="preserve"
@@ -1020,7 +961,6 @@
        id="text616"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan614">ch</tspan></text>
     <text
        xml:space="preserve"
@@ -1037,7 +977,6 @@
        id="text644"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan642">kra</tspan></text>
     <text
        xml:space="preserve"
@@ -1046,12 +985,11 @@
        id="text658"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan656">ch</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.75000002,0,0,0.75000002,74.25,559.41596)"
-       style="font-variant:normal;font-weight:bold;font-size:13.3333px;font-family:Oswald;-inkscape-font-specification:Oswald-Bold;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:bold;font-size:13.3333px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Bold;writing-mode:lr-tb;fill:#ff0000;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text672"><tspan
          x="0"
          y="0"
@@ -1059,7 +997,7 @@
     <text
        xml:space="preserve"
        transform="matrix(0.72760688,0,-0.18190172,0.72760688,149.25,560.329)"
-       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text686"><tspan
          x="0"
          y="0"
@@ -1071,7 +1009,6 @@
        id="text700"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan698">nie</tspan></text>
     <text
        xml:space="preserve"
@@ -1080,16 +1017,14 @@
        id="text714"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan712">zu</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.72760688,0,-0.18190172,0.72760688,74.25,99.146266)"
-       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       style="font-variant:normal;font-weight:300;font-size:13.7437px;font-family:Oswald, 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', sans-serif;-inkscape-font-specification:Oswald-Light;writing-mode:lr-tb;fill:#4a86e8;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text28"><tspan
          x="0"
          y="0"
-         sodipodi:role="line"
          id="tspan26">zis</tspan></text>
   </g>
 </svg>

@@ -4,6 +4,6 @@ Niektoré tehly majú zospodu dva kusy malty. Čo by sa dalo z týchto počtov t
 
 ### veľký
 
-![](velky-tehly-hint.png){style="width:15mm}
+![](velky-tehly-hint.png){width="157mm"}
 
 Pamätajte, že $1 + 1 = 2$.

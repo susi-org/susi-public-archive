@@ -36,6 +36,7 @@ budeme naďalej aplikovať rovnaký postup ako doteraz a zapisovať si názvy st
 Na stránku šifry 2. [Tabuľka](https://susi.trojsten.sk/ulohy/zadania/1956/) sa Kika dostane až v čase 3:00, keď to Hryzku prestalo baviť, čiže túto stránku už zapísanú nemá.
 
 Keď si vezmeme prvé písmená nadpisov prejdených stránok, dostaneme:
+
 - **N**ástenka,
 - **A**rchív,
 - **D**omčeky,

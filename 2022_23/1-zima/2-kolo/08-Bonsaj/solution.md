@@ -22,12 +22,12 @@ Ministerstvá a k nim prislúchajúce objekty sú tieto:
 |Ministerstvo hospodárstva Slovenskej republiky|továreň|
 |Ministerstvo financií Slovenskej republiky|euro|J&T banka, Dvořákovo nábrežie 8|Unicredit bank, Šancová 1A|I|
 |Ministerstvo dopravy a výstavby Slovenskej republiky|auto|výjazd z D1/E75 na most SNP|križovatka s E58 s D1|A|
-|Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky|obilie|
+|Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky|obilie|				
 |Ministerstvo vnútra Slovenskej republiky|šípka do obdĺžnika|Okresné riaditeľstvo policajného zboru Bratislava I, Tomášikova 46|Okresné riaditeľstvo policajného zboru Bratislava V, Záporožská 8|L|
 |Ministerstvo obrany Slovenskej republiky|tank|
 |Ministerstvo spravodlivosti Slovenskej republiky|váhy|Okresný súd Bratislava II, Drieňová 5|Okresný súd Bratislava I, Záhradnícka 10|G|
 |Ministerstvo zahraničných vecí a európskych záležitostí Slovenskej republiky|vlajka|
-|Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky|pracovník s lopatou|
+|Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky|pracovník s lopatou|		
 |Ministerstvo životného prostredia Slovenskej republiky|strom|Horský park|Sad Janka Kráľa|C|
 |Ministerstvo školstva, vedy, výskumu a športu Slovenskej republiky|baretka|Základná škola Dubová 1|Spojená škola internátna, Hrdličkova 17|O|
 |Ministerstvo kultúry Slovenskej republiky|historická budova|Múzeum Jana Cikkera, Fialkové údolie 2|Slovenské narodné divadlo, Gorkého 2|B|

@@ -28,4 +28,4 @@ Takto postupným dopĺňaním informácii striedavo z riadkov
 a stĺpcov sa vieme dostať k jednoznačnému riešeniu maľovanej krížovky,
 aké vidíme na obrázku. Heslo je teda **SPOLOK**.
 
-![](2-8V.svg){style="width:160mm}
+![](2-8V.svg){width="165mm"}

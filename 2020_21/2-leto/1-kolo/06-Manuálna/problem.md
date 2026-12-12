@@ -1,1 +1,1 @@
-![](manualna.svg){style="width:6mm}
+![](manualna-pdf.svg){width="157mm"}

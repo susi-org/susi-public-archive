@@ -9,7 +9,7 @@ pre zvyšné dva druhy symbolov.
 Rozloženie prvých 5 prevodov a neutrálu na prevodovke je vcelku štandardizované,
 a to síce v tvare:
 
-![](prevodovka1.svg){style="width:30mm}
+![](prevodovka1.svg){width="14mm"}
 
 Aby sme dostali riešenie budeme radiť podľa čísel a N-iek v šifre, pričom
 si budeme "kresliť" kade išla radiaca páka, a podľa smeru šípky sa na toto
@@ -18,13 +18,13 @@ nakreslené písmenko budeme pozerať.
 Začneme v neutrále. Na prvé písmenko sa máme pozerať zhora a máme radiť v poradí
 5 3 1. Z toho dostaneme nasledovnú trasu:
 
-![](prevodovka2.svg){style="width:24mm}
+![](prevodovka2.svg){width="13mm"}
 
 Keď sa na ňu pozrieme zhora, vyzerá ako písmenko M, čiže prvé písmenko je **M**.
 Pokračujeme tam kde sme skončili, čiže na 1, a máme preradiť na 2 a potom naspäť
 na 1, čiže dostaneme tvar
 
-![](prevodovka3.svg){style="width:30mm}
+![](prevodovka3.svg){width="14mm"}
 
 Z ktorého si domyslíme písmenko **I**.
 

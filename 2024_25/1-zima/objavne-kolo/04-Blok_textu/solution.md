@@ -48,9 +48,9 @@ Každé jedno slovné spojenie má toľko slov, ako má výsledné číslo cifie
 Keď si teda spravíme tabuľku zo slov, vieme každému (z tých, ktoré sú súčasťou niektorého spojenia), priradiť práve jednu cifru.
 Dostaneme tak zadanie sudoku, ktoré môžeme vyriešiť.
 
-![](24-ZO-4-sudoku-zadanie.png){style="width:75mm}
+![](24-ZO-4-sudoku-zadanie.png){width="76mm"}
 
-![](24-ZO-4-sudoku-riesenie.png){style="width:75mm}
+![](24-ZO-4-sudoku-riesenie.png){width="76mm"}
 
 Ako však z tabuľky čísel dostaneme heslo?
 Zostáva nám už len jedna zvláštnosť zo zadania, ktorú sme zatiaľ nepoužili -- krstné mená.

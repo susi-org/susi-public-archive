@@ -1,1 +1,1 @@
-![](anicka.svg){style="width:79mm}
+![](anicka.svg){width="189mm"}

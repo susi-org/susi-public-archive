@@ -31,4 +31,4 @@ To, o ktorú polovicu abecedy ide, nám hovorí reťazec $< 1/2$ alebo $> 1/2$ p
 Napríklad prvý obrázok znázorňuje spln a telofázu.
 Splny sú v poradí na pozíciách $5$ až $8$ a telofáza je posledná fáza,
 takže tento obrázok reprezentuje $8.$ písmeno v prvej polovici abecedy, čiže `H`.
-Dekódovaním všetkých obrázkov dostaneme HESLO JE **ZÁMOČNÍK**.
+Dekódovaním všetkých obrázkov dostaneme HESLO JE **ZÁMOČNÍK**. 

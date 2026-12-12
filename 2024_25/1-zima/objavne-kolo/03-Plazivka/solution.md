@@ -28,7 +28,7 @@ navyše to sedí s rozdelením obrázkov prerušovanými čiarami
 (úseky majú správnu dĺžku 1 alebo 2 políčka).
 Čísla teda vpíšeme do mriežky a v tomto momente už vieme vyriešiť logickú úlohu:
 
-![](slitherlink.png){style="width:80mm}
+![](slitherlink.png){width="90mm"}
 
 Ostáva nám využiť farebné políčka. Do nich vieme vpísať čísla podľa princípu úlohy,
 teda do každého napíšeme počet hrán lomenej čiary, s ktorými susedí.

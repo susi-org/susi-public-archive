@@ -1,6 +1,6 @@
-![](trojslovna1.svg){style="width:60mm}
+![](trojslovna1.svg){width="157mm"}
 <br>
-![](trojslovna2.jpg){style="width:120mm}
+![](trojslovna2.jpg){width="180mm"}
 <br>
 
 plynule poradňa nadácia objemné uistiť pútko nadácia tymián natáčka

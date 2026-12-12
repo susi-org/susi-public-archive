@@ -1,1 +1,1 @@
-![](kruzky.png){style="width:215mm}
+![](kruzky.svg){width="143mm"}

@@ -1,1 +1,1 @@
-![](mobil.png){style="width:210mm}
+![](mobil.png){width="116mm"}

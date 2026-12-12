@@ -1,6 +1,6 @@
 Autori: Danko, Michal S.
 
-V zdanlivo náhodnom zhluku písmen sa predsa len objavujú zmysluplné vzory.
+V zdanlivo náhodnom zhluku písmen sa predsa len objavujú zmysluplné vzory. 
 Rozloženie medzier a riadkov by mohlo sedieť so slovami vo vetách, teda chceme len písmenká nejak pozamieňať, aby sme čítali zmysluplný text.
 Niektoré slová už vieme čítať rovno teraz, s pár zamenenými písmenkami prečítame 3., 6., 8. a 10. riadok.
 Z tohto by sme mohli uhádnuť, ako menenie písmeniek funguje. Začnime tým, že si zapíšeme, aké zmeny sa dejú:
@@ -21,10 +21,10 @@ Q -- Z
 
 X -- B
 
-Po takejto rýchlej analýze si všimneme, že väčšina písmen sa nemení nikdy a tie, čo sa menia, sa vždy zmenia na rovnaké písmeno, po dvojiciach.
+Po takejto rýchlej analýze si všimneme, že väčšina písmen sa nemení nikdy a tie, čo sa menia, sa vždy zmenia na rovnaké písmeno, po dvojiciach. 
 Keď sa ale snažíme tieto zmeny aplikovať na iné riadky, nevedie to k ničomu zmysluplnému.
 Niečo nám teda ešte chýba k pochopeniu šifry.
-Máme však rozlúštené niektoré vety a znejú ako krížovkové nápovedy, pomerne priamočiare odpovede sú Hrad, Nota, Wifi a Káva.
+Máme však rozlúštené niektoré vety a znejú ako krížovkové nápovedy, pomerne priamočiare odpovede sú Hrad, Nota, Wifi a Káva. 
 Trochu odvážnou hypotézou, ktorá môže pomôcť, je pozorovanie, že všetky majú 4 písmená. Niektorým sa možno podarí aj všimnúť si asociácie slov s istými výrazmi na pomôcke.
 Ak aj nie, stačí sa pozrieť, ako sa môžu meniť/líšiť tieto písmenká.
 Väčšina sa nemení a tie, čo sa menia, majú spoločné to, že majú 4 znaky v morzeovke. Navyše, dvojica písmen, ktoré sa vymieňajú, sa líši v poslednom znaku.

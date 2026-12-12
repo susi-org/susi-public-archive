@@ -1,4 +1,4 @@
-![](dedicna.png){style="width:57mm}
+![](dedicna.png){width="183mm"}
 
 1. $\SI{7.8125}{\percent}$
 2. $\SI{25}{\percent}$

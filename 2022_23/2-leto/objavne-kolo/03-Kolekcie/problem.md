@@ -1,1 +1,1 @@
-![](kolekcie.svg){style="width:210mm}
+![](kolekcie.svg){width="42mm"}

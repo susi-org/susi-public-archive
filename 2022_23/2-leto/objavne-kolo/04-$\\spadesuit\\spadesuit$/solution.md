@@ -27,14 +27,14 @@ resistance a
 retreat cost.
 Databázu nájdeme napríklad na [oficiálnej stránke](https://www.pokemon.com/us/pokemon-tcg/pokemon-cards/).
 Tam dokážeme dohľadať každého z nich:
-![](pokemoni.png){style="width:115mm}
+![](pokemoni.png){width="92mm"}
 
 Čo s nimi teraz?
 Ikonická vlastnosť pokémonov je,
 že sa vyvýjajú.
 Niektoré druhy pokémonov sa vyvýjajú z iného.
 Spojme ich teda:
-![](evolucie.png){style="width:115mm}
+![](evolucie.png){width="92mm"}
 
 Dostávame šesť trojíc,
 z ktorých každá nám usporiadaním ukazuje písmenko v semaforovej abecede.

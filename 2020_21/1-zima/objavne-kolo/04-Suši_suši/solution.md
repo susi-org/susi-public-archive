@@ -27,9 +27,9 @@ Malo by to znieť podozrivo, a mali by sme chcieť toto slovo nejak využiť.
 Najjednoduchšia (a správna) vec, čo vieme spraviť je zobrať si prvé písmeno slova - **H**.
 
 3:20 -- Počas krájania ryby je veľmi nápadne na doske uložená paprika.
-V paprike je zašifrované písmeno z poľského kríža.
+V paprike je zašifrované písmeno z poľského kríža. 
 
-![](polsky-kriz.png){style="width:50mm}
+![Poľský kríž](polsky-kriz.png){width="153mm"}
 
 Konkrétne dva paprikové pásiky určujú ľavý horný roh,
 a papriková bodka určuje ľavé písmeno daného rohu - **A**.
@@ -37,6 +37,6 @@ a papriková bodka určuje ľavé písmeno daného rohu - **A**.
 6:02 -- Na ľavom tanieri je nezvyčajne uložené suši,
 ktoré reprezentuje písmeno vyskladané zo semaforových vlajok.
 Keď sa pozrieme na šifrovacie pomôcky, takémuto uloženiu zodpovedá písmeno **R**.
-![](semafor.svg){style="width:30mm}
+![Semaforové vlajky](semafor.svg){width="190mm"}
 
 Keď dôjdeme na koniec videa, máme dokopy riešenie **POHAR** a veľmi dobré, chutné suši.

@@ -16,8 +16,8 @@ inak si zapíšeme nulu. Keď začneme od vrchu pizze a postupujeme v smere hodi
 
 |Paradajka|Feferónka|Kukurica|Olivy|Niva|Binárka|Písmeno|
 |-|-|-|-|-|-|-|
-|1|0|0|1|1|10011|S|
-|0|1|0|1|1|01011|K|
+|1|0|0|1|1|10011|S|  
+|0|1|0|1|1|01011|K| 
 |0|1|1|1|1|01111|O|
 |1|0|0|1|0|10010|R|
 |1|0|0|0|0|10000|P|

@@ -1,1 +1,1 @@
-![](chyby2fixed.png){style="width:105mm}
+![](chyby2fixed.png){width="112mm"}

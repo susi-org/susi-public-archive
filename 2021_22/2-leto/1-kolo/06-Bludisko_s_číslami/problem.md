@@ -1,1 +1,1 @@
-![](bludisko.svg){style="width:140mm}
+![](bludisko.svg){width="179mm"}

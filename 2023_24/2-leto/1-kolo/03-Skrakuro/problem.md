@@ -1,4 +1,4 @@
-![](skrakuro.svg){style="width:67mm}
+![](skrakuro.svg){width="115mm"}
 
 ### VODOROVNE:
 

@@ -33,7 +33,7 @@ V niektorých prípadoch bude treba ignorovať diakritiku. Zhora to sú:
 **kat**ovice, **par**íž, **mních**ov, **koš**ice, **muka**čevo, **brest**,
 **buda**pešť, **tur**ín, **buk**urešť, **mars**eille, **por**to, **bar**celona, **lisa**bon,
 a napokon **dub**rovník, čím sa núka doplniť za otáznik **ROVNÍK**,
-čo je slovenské slovo a aj riešenie tejto šifry.
+čo je slovenské slovo a aj riešenie tejto šifry. 
 
 Za zmienku ešte určite stojí aj malá nápoveda, ktorá je nezvyčajne formou obrázku.
 Ak sa vám šifra páčila, a ešte ste nápovedu nevideli, odporúčame si ju skúsiť vyriešiť.

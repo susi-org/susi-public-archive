@@ -27,7 +27,7 @@ pričom sa snažíme v prvom rade posúvať karty na príslušné miesta na vrch
 Pri hre si môžeme všimnúť, že občas máme na výber dve karty, ktoré vieme posunúť.
 Pri opakovanom hraní prídeme na to, že nech si vyberieme ktorúkoľvek, dostaneme sa k rovnakému výsledku.
 
-![](trpezlivost-vzorak.png){style="width:110mm}
+![](trpezlivost-vzorak.png){width="165mm"}
 
 Odkiaľ teda prečítame heslo? Keďže poradie jednotlivých ťahov je nejednoznačné,
 musíme si vystačiť s finálnou pozíciou. Na začiatku sme čítali karty na vrchu každej kôpky.

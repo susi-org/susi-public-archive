@@ -1,5 +1,8 @@
  _Táto šifra sa dá vyriešiť aj v tejto podobe, ale na <https://meta.susi.sk/3> existuje aj plná (takmer) jej verzia._
 
+> V PDF verzii zadaní znel tento úvodný riadok takto: _Táto šifra sa dá vyriešiť aj v tejto podobe, ale na <https://meta.susi.sk/3> existuje aj jej plná verzia (takmer)._
+
+
 
  <ol>
  <li>Odhodláme sa triezvo analyzovať šifru.</li>

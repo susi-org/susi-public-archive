@@ -1,3 +1,3 @@
 *Riešenie má 10 písmen.*
 
-![](stvorceky.svg){style="width:30mm}
+![](stvorceky.svg){width="104mm"}

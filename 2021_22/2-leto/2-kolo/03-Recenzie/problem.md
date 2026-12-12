@@ -1,1 +1,1 @@
-![](hviezdicky.svg){style="width:215mm}
+![](hviezdicky.svg){width="61mm"}

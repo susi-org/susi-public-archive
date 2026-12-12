@@ -1,1 +1,1 @@
-![](roztrhane.png){style="width:215mm}
+![](roztrhane.png){width="116mm"}

@@ -21,8 +21,9 @@ Pohľadáme teda slová zodpovedajúce definícii, ktoré v sebe môžu obsahova
 6. ľadvina
 7. myšlienka
 8. oskar
-9. pastelka
-10. ucholak
+9. parameter
+10. pastelka
+11. ucholak
 
 Pomôcť nám môže aj fakt, že dve slová, z ktorých skladáme musia mať v súčte dĺžky podľa tajničky.
 Keď ich ale vpíšeme, stále nejak potrebujeme vybrať heslo, no samotná tajnička v sebe nemá inú informáciu,
@@ -34,4 +35,4 @@ Môžeme si oddeliť v každom riadku tie dve slová, z ktorých sa nám výsled
 Ideálne prirodzene zvýraznením čiary medzi susediacimi písmenkami týchto slov.
 Vtedy priamo môžeme prečítať heslo **STAN**.
 
-![](kubizmusComplete.png){style="width:90mm}
+![](kubizmusComplete.png){width="135mm"}

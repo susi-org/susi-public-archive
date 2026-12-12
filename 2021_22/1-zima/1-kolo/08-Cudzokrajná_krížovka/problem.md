@@ -1,3 +1,3 @@
 *Riešenie je ženského rodu.*
 
-![](cuzdokrajna.svg){style="width:57mm}
+![](cuzdokrajna.svg){width="181mm"}

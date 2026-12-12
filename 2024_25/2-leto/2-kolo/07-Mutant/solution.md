@@ -30,7 +30,7 @@ ale žiadne z nich nám pri čítaní nedá rozumnú sekvenciu písmen.
 Prečo sú v šifre práve tieto písmená a nie iné?
 Odpoveďou je ich tvar -- tak, ako dva reťazce DNA,
 aj písmená do seba komplementárne pasujú.
-Do `M`, ktoré má dva hrboly, pasuje `w`, ktoré má dve diery,
+Do `M`, ktoré má dva hrboly, pasuje `w`, ktoré má dve diery, 
 do `A` s jedným hrbolom pasuje `v` s jednou dierou a do `U` s dierou pasuje `i` s bodkou.
 Takáto komplementarita tvarov ale funguje len v prípade, že jeden z reťazcov
 otočíme dolu hlavou -- napríklad ten spodný, a umiestnime ho nad vrchný:
@@ -49,7 +49,7 @@ ktoré by na tom mieste mali byť podľa veľkého reťazca
 Prečítajme teda tieto chybné znaky podľa správneho kódovania:
 
 ```
----| H | U |---|---|---|---|---| R | P |---| O |---|---| L |---|---|---|---| S |---|---| E |---|---| H
+---| H | U |---|---|---|---|---| R | P |---| O |---|---| L |---|---|---|---| S |---|---| E |---|---| H 
 iiv|iww|wvi|ivv|ivw|iwi|iwv|iww|wii|vwv|viw|vwi|vvv|vvw|vvi|vwv|vww|wii|wiv|wiv|wvi|wvv|ivw|wwi|wwv|iww
 UUA|UUM|UAU|UAA|UAM|UMU|UMA|UMM|AUU|AUA|AUM|AAU|AAA|AAM|AMU|AMA|AMM|MUU|MUA|MUM|MAU|MAA|MAM|MMU|MMA|MMM
 ```

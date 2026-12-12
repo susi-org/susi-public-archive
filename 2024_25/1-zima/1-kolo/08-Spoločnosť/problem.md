@@ -1,1 +1,1 @@
-![](spolocnost.svg){style="width:62mm}
+![](spolocnost-pdf.svg){width="184mm"}

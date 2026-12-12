@@ -1,1 +1,1 @@
-![](osemsmerovka.svg){style="width:62mm}
+![](osemsmerovka.svg){width="190mm"}

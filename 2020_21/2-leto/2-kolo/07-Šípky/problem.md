@@ -1,1 +1,1 @@
-![](sipky.svg){style="width:180mm}
+![](sipky.svg){width="109mm"}

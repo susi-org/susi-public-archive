@@ -1,1 +1,1 @@
-![](sipocky.svg){style="width:70mm}
+![](sipocky.svg){width="51mm"}

@@ -1,1 +1,1 @@
-![](okna.svg){style="width:130mm}
+![](okna.svg){width="90mm"}

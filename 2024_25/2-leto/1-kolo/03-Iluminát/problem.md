@@ -1,1 +1,1 @@
-![](iluminat.svg){style="width:85mm}
+![](iluminat.svg){width="139mm"}

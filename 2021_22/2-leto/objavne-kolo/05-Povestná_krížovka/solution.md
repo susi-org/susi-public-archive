@@ -36,7 +36,7 @@ ku ktorej sa povesť viaže, cesty sú aj kľukaté. Medzi písmenami si však v
 ktoré do názvu nepatria. Takto vyzerajú správne pospájané dvojice.
 Písmenká, ktoré nepatria do názvu sú vyznačené farbami.
 
-![](povestna-vzorak.svg){style="width:100mm}
+![](povestna-vzorak.svg){width="91mm"}
 
 Vidíme, že z písmeniek, ktoré nepatrili do názvu vyšli čísla.
 Vráťme sa opäť k názvom pamiatok a zoberme z nich vždy to písmeno,

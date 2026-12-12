@@ -73,7 +73,7 @@ Sú to teda SÚHVEZDIA -- RAK, LEV, PANNA, VÁHY.
 VÁHY sa skrátia na VÁH, po ňom nasleduje DUNAJ a po ňom
 (keďže DUNAJ sa do inej rieky nevlieva) MORE (konkrétne Čierne more).
 Pozrime sa teraz na červenú šípku.
-Spája dvojice HVIEZDA → SǓHVEZDIE, DUNA → PÚŠŤ, SÚČIASTKA → STROJ.
+Spája dvojice HVIEZDA → SÚHVEZDIE, DUNA → PÚŠŤ, SÚČIASTKA → STROJ.
 Teda také, kde sa vždy druhá vec skladá z (nejakého počtu) prvej veci.
 Z OVIEC sa skladá STÁDO, zo PSOV SVORKA, obe sú konkréty druh SKUPINY.
 
@@ -104,4 +104,4 @@ TEĽA → ZVIERA → DIEVČA → ŽENA → MUŽ → **MUŽSTVO** → MESTO
 
 Takto vyzerá obrázok s doplnenými slovami:
 
-![](krabice-solution.svg){style="width:200mm}
+![](krabice-solution.svg){width="141mm"}

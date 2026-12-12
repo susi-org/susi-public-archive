@@ -1,1 +1,1 @@
-![](pohlad.png){style="width:215mm}
+![](pohlad.png){width="149mm"}

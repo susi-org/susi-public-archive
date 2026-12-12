@@ -23,13 +23,13 @@ Dôležité však je, že ak má slovo viac významov,
 nemusí popis a skratka odkazovať na ten istý (napríklad,
 USB kľúčom bránu neuzamkneme, iba obyčajným kľúčom):
 
-1/4 - Uzamkni svoju bránu = USB **kľúč**
-3/5 - Hrozná infekčná vec = HIV **vírus**
-6/6 - Sprostredkovanie myšlienok spísaných = SMS **správa**
-1/6 - Reportáž terajších vedomostí sveta = RTVS **správy**
-2/4 - Stavba nad priepasťou = SNP **most**
-1/5 - Rozumové archívne miesto = RAM **pamäť**
-4/5 - Fajná muzika = FM **rádio**
+1/4 - Uzamkni svoju bránu = USB **kľúč**  
+3/5 - Hrozná infekčná vec = HIV **vírus**  
+6/6 - Sprostredkovanie myšlienok spísaných = SMS **správa**  
+1/6 - Reportáž terajších vedomostí sveta = RTVS **správy**  
+2/4 - Stavba nad priepasťou = SNP **most**  
+1/5 - Rozumové archívne miesto = RAM **pamäť**  
+4/5 - Fajná muzika = FM **rádio**  
 3/8 - Musím hodinku dočkať = MHD **zastávka**
 
 A napokon, pokiaľ nám to nenapadlo ako častý šifrovací postup hneď na začiatku,

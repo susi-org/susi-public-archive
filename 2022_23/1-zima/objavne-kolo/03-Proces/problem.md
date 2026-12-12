@@ -1,1 +1,1 @@
-![](proces.svg){style="width:60mm}
+![](proces.svg){width="149mm"}

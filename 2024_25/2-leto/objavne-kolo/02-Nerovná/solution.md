@@ -16,6 +16,7 @@ Ba čo viac, líšia sa len poradím slov - konkrétne posledných štyroch slov
 
 Poradie štyroch prvkov určuje jednu z $24$ permutácií, aké môžeme vidieť aj v šifrovacej pomôcke.
 Keď posledné štyri slová v PDF očíslujeme $1,2,3,4$, a pozrieme sa na poradie týchto slov na webe, dostaneme nasledovné:
+
 - _Pri riešení tejto šifry **môžete diakritiku pokojne zanedbať**._ -> _Pri riešení tejto šifry **pokojne diakritiku môžete zanedbať**._ $3214$ - O
 - _Túto šifru odporúčame riešiť, radšej ako **v PDF**, **na stránke**._ -> _Túto šifru odporúčame riešiť, radšej ako **na stránke**, **v PDF**._ $3412$ - R
 - _Táto šifra sa dá vyriešiť aj v tejto podobe, ale na https://meta.susi.sk/3 existuje aj **jej plná verzia (takmer)**._ -> _Táto šifra sa dá vyriešiť aj v tejto podobe, ale na https://meta.susi.sk/3 existuje aj **plná (takmer) jej verzia**._ $2413$ - K

@@ -24,7 +24,7 @@ Každé písmeno má 2 možnosti, ako z neho ísť šikmo dole,
 čiže $13 \cdot 2 = 26$. Čoho je 26? Predsa písmen v abecede!
 Doplníme ich teda nasledovne:
 
-![](tabulka.svg){style="width:31mm}
+![](tabulka.svg){width="177mm"}
 
 Keď prejdeme po šípkach a prídeme na doplnené písmenká,
 vyjde nám tajnička: NAPIS RIESENIE KLESANIE. Odovzdáme teda riešenie **KLESANIE**.

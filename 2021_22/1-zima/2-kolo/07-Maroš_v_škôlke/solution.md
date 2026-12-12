@@ -12,7 +12,7 @@ Nie je vždy jednoduché odfiltrovať dôležité veci od nedôležitých a náj
 tu však popíšeme, aké to boli a ako sa nad nimi dalo rozmýšľať:
 
 - Niektoré mená vyskytujúce sa v šifre sú pomerne zvláštne, ako napríklad Virgínius či Waldemar.
-V názve šifry sa vyskytuje jedno z detí, Maroško. Čím je špeciálny? Mohol by nám napovedať, o čo ide?
+V názve šifry sa vyskytuje jedno z detí, Maroško. Čím je špeciálny? Mohol by nám napovedať, o čo ide? 
 - Deti majú zvláštne špecifické preferencie povolania, pričom často sú to klasické typy povolaní
 (Hasič, Farmár, Programátor) alebo administratívne funkcie (Sudca, Auditor, Veľvyslanec)
 a potom zopár naozaj zvláštnych kombinácií, ako ochranár/rybár, vedkyňa/učiteľka.
@@ -38,9 +38,9 @@ pre medziinštitucionálne vzťahy. Je jeden z 26 komisárov, pričom systém je
 že každý komisár reprezentuje iný štát EÚ. 27-my štát EÚ je Nemecko, ktoré nemá komisára,
 ale predsedníčku Ursulu von der Leyen. Keď nám už raz napadne Maroša googliť,
 k týmto informáciam sa dostaneme cez jeho článok na
-[Wikipédii](sk.wikipedia.org/wiki/Maroš_Šefčovič)^[<https://sk.wikipedia.org/wiki/Maroš_Šefčovič>],
+[Wikipédii](https://sk.wikipedia.org/wiki/Maroš_Šefčovič)^[<https://sk.wikipedia.org/wiki/Maroš_Šefčovič>],
 alebo cez [stránku samotnej EK](https://ec.europa.eu/commission/commissioners/2019-2024_sk)^[<https://ec.europa.eu/commission/commissioners/2019-2024_sk>]
-(prípadne anglickú Wikipédiu).
+(prípadne anglickú Wikipédiu). 
 
 Tam si všimneme aj mená ostatných komisárov, ktorí nám aj so zameraním sedia ku popisom detí.
 Ich mená boli poslovenčené a zdrobnené, aby sedeli do témy šifry

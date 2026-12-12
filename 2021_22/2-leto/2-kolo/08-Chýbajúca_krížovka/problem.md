@@ -1,1 +1,1 @@
-![](stplce.svg){style="width:130mm}
+![](stplce.svg){width="69mm"}

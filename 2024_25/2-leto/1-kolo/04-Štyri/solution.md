@@ -19,16 +19,17 @@ jeden má písmená nahradené mriežkami (`#`),
 Celkový tvar šifry, ako aj výber konkrétnych obrázkov, určite nebude náhodný.
 Pozrime sa ale najskôr na vety, konkrétne na mriežky, a skúsme zistiť,
 o čom hovoria:
+
 - V ľavej vrchnej vete je mriežkami zakryté niečo,
-čo má niečim pokrytý povrch.
+    čo má niečim pokrytý povrch.
 - V pravej vrchnej zase niečo, čoho je viac a má to medzi sebou priestor,
-ktorý potrebuje údržbu.
+    ktorý potrebuje údržbu.
 - V pravej spodnej ide o niečo, čo dôchodca
-(zrejme na rozdiel od človeka v inom veku) potrebuje nahrádzať,
-pretože mu to chýba.
+    (zrejme na rozdiel od človeka v inom veku) potrebuje nahrádzať,
+    pretože mu to chýba.
 - V ľavej spodnej časti je nejaké krátke slovo,
-ktoré sa, spolu so slovom doplneným na čiarky,
-objavuje ako posledné (spomedzi niečoho, čo sa objavuje).
+    ktoré sa, spolu so slovom doplneným na čiarky,
+    objavuje ako posledné (spomedzi niečoho, čo sa objavuje).
 
 Tu už môžeme začať tušiť, o aké slová ide, a ak nie, pomôže nám nápad,
 že tieto pojmy spolu súvisia -- dokonca sú všetky to isté: ZUBY.

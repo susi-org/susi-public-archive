@@ -1,1 +1,1 @@
-![](bublinky.svg){style="width:205mm}
+![](bublinky.svg){width="179mm"}

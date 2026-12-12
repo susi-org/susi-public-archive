@@ -1,1 +1,1 @@
-![](styri.png){style="width:75mm}
+![](styri.svg){width="181mm"}

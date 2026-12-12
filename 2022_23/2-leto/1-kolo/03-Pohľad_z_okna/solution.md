@@ -12,7 +12,7 @@ To nemôže byť náhoda - a naozaj, hoci obrázkov je veľa, všetky sa dajú p
 
 - koruna -- 1 sk, koruna stromu, korona (vírus), koruna na hlave
 - matka -- matka s dieťaťom na druhej polovici slovenskej koruny, tehotná žena,
-matka ako súčiastka pasujúca ku skrutke, Matka Tereza
+  matka ako súčiastka pasujúca ku skrutke, Matka Tereza
 - mesiac -- mesiac na oblohe, mesiac v kalendári
 - oko -- obyčajné ľudské oko, oko na pančuche (diera), mastné oko v polievke, oko Saurona
 - vlna -- morská vlna, kocka vlny z minecraftu, vlna bezdrôtového signálu (wifi)

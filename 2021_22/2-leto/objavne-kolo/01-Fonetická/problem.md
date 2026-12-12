@@ -1,1 +1,1 @@
-![](mapa.svg){style="width:90mm}
+![](mapa.svg){width="165mm"}

@@ -1,1 +1,1 @@
-![](BezJaQ.png){style="width:210mm}
+![](BezJaQ.png){width="97mm"}

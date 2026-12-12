@@ -1,1 +1,1 @@
-![](krajinka.png){style="width:75mm}
+![](krajinka.png){width="182mm"}

@@ -60,6 +60,6 @@ Ak si teda dátumy zapíšeme v týchto formátoch, dostávame:
 | 25.07.1909 | 25071909 | 25.07.1909 |
 | 02.06.1953 | 19530602 | 1953-06-02 |
 
-Keďže medzitajnička sa pýta na to, čo ide medzi čísla, skúsme si vypísať len tie: (-/.-./.-/.../.-).
+Keďže medzitajnička sa pýta na to, čo ide medzi čísla, skúsme si vypísať len tie: (`-/.-./.-/.../.-`).
 Vidíme, že tri oddeľovacie symboly sa zhodujú so symbolmi používanými na zápis Morseovej abecedy.
 Výsledok prečítame, a dostávame riešenie šifry -- **TRASA**.

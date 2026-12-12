@@ -50,4 +50,4 @@ pripomínajú písmeno A, Barlolámačovo lámanie barly zase N,
 Satinský pripomína J, Schöne Naci E a brankár vyzerá ako L.
 Spolu nám písmená dajú riešenie a to slovo **ANJEL**.
 
-![](semafor.svg){style="width:28mm}
+![Semaforové vlajky](semafor.svg){width="177mm"}

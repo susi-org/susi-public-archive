@@ -1,13 +1,4 @@
-\section*{SuŠi kuchárska kniha}
-\renewcommand\contentsname{}
-\begingroup
-\let\clearpage\relax
-\vspace{-2cm}
-\tableofcontents
-\endgroup
-
-\newpage
-
+## SuŠi kuchárska kniha
 
 # Zložky a suroviny
 
@@ -16,7 +7,6 @@ vitamíny, minerály, alergény, prípadne prídavné látky v jedle, tvz. Éčk
 Nie všetky suroviny sú si totiž rovné a na prípravu kvalitného jedla treba
 vybrať spomedzi surovín tie najkvalitnejšie, s najčistejším alebo najobohacujúcejším zložením.
 
-
 ### Alergény
 
 Veľmi dôležité je poznať alergény. Do tejto skupiny patria tie potraviny alebo látky,
@@ -24,80 +14,80 @@ na ktoré sa často vyskytuje alergia, a teda každý dobrý kuchár by mal
 vedieť upozorniť na obsah týchto surovín, a ideálne sa im aj v prípade potreby vyhnúť.
 Suroviny, ktoré obsahujú alergény sa označujú číslami 1-14:
 
-1. [Obilniny obsahujúce glutén (lepok)](https://en.wikipedia.org/wiki/Gluten)
+1. [Obilniny obsahujúce glutén (lepok)](https://en.wikipedia.org/wiki/Gluten)  
 Lepok je zmes bielkovín vyskytujúca sa v semenách niektorých obilnín.
 Konkrétne nimi sú: pšenica obyčajná, raž, jačmeň, ovos, pšenica špalda,
 cirok alebo ich hybridné odrody, a výrobky z nich okrem:
-1. glukózových sirupov na báze pšenice vrátane dextrózy
-2. maltodextrínov na báze pšenice
-3. glukózových sirupov na báze raže
-4. obilnín použitých pri výrobe alkoholických destilátov vrátane etylalkoholu poľnohospodárskeho pôvodu
+    1. glukózových sirupov na báze pšenice vrátane dextrózy
+    2. maltodextrínov na báze pšenice
+    3. glukózových sirupov na báze raže
+    4. obilnín použitých pri výrobe alkoholických destilátov vrátane etylalkoholu poľnohospodárskeho pôvodu
 
-2. [Kôrovce a výrobky z kôrovcov](https://en.wikipedia.org/wiki/Crustacean)
+2. [Kôrovce a výrobky z kôrovcov](https://en.wikipedia.org/wiki/Crustacean)  
 Kôrovce patria v kulinárstve do kategórie morských plodov.
 Najčastejšie sú to článkonožce ako raky, kraby alebo krevety.
 
-3. [Vajcia a výrobky z vajec](https://en.wikipedia.org/wiki/Egg)
+3. [Vajcia a výrobky z vajec](https://en.wikipedia.org/wiki/Egg)  
 Najčastejšie sa stretávame s alergiou na slepačie vajce,
 no môže ísť aj o alergiu na všetky druhy vajec, či už samotné varené,
-alebo ako zložka rôznych omáčok (napr. majonéza) alebo iných jedál.
+alebo ako zložka rôznych omáčok (napr. majonéza) alebo iných jedál. 
 
-4. [Ryby a výrobky z rýb](https://en.wikipedia.org/wiki/Fish)
+4. [Ryby a výrobky z rýb](https://en.wikipedia.org/wiki/Fish)  
 Do tejto kategórie sa zahrňujú všetky druhy slano aj sladkovodných rýb.
 Reakciu môžu spôsobiť aj výrobky z nich, okrem rybacej želatíny.
 
-5. [Arašidy a výrobky z arašidov](https://en.wikipedia.org/wiki/Peanut)
+5. [Arašidy a výrobky z arašidov](https://en.wikipedia.org/wiki/Peanut)  
 Arašidy, alebo oficiálne podzemnica olejná, sú jeden z najčastejších alergénov vôbec.
 Pridávajú sa do mnohých jedál a cukroviniek, napríklad v podobe arašidového masla.
 Alergická reakcia už na malé množstvo môže byť veľmi závažná, a preto si na ne treba dávať pozor.
 
-6. [Sójové bôby a výrobky zo sójových bôbov ](https://en.wikipedia.org/wiki/Soybean)
+6. [Sójové bôby a výrobky zo sójových bôbov ](https://en.wikipedia.org/wiki/Soybean)  
 Sójové bôby sú strukovina najčastejšie sa vyskytujúca v sójovom oleji,
 sójovej múke a v náhradách mäsa. Tento alegén neobsahujú: úplne rafinovaný sójový olej a tuk,
-rastlinné oleje vyrobených z fytosterolov zo sójových bôbov a niektoré zmesi prírodných tokoferolov (E306).
+rastlinné oleje vyrobených z fytosterolov zo sójových bôbov a niektoré zmesi prírodných tokoferolov (E306). 
 
-7. [Mlieko a mliečne výrobky ](https://en.wikipedia.org/wiki/Milk)
+7. [Mlieko a mliečne výrobky ](https://en.wikipedia.org/wiki/Milk)  
 Za alergén mlieko sa považujú všetky druhy zvieracieho mlieka,
 aj keď najčastejšou alergiou je alergia na kravské mlieko.
 Mlieko je veľmi univerzálne používaná surovina do veľkého množstva produktov.
 Za obsahujúce alergény sú považované aj kysnuté mliečne výrobky
 (napr. tradičná slovenské bryndza či talianske mascarpone), ale aj mliečny cukor laktóza.
 
-8. [Orechy](https://en.wikipedia.org/wiki/Nut_(fruit))
+8. [Orechy](https://en.wikipedia.org/wiki/Nut_(fruit))  
 Existuje veľa rôznych druhov orechov, pri alergénoch ide najmä o
 mandle (Amygdalus communis L.), lieskové oriešky (Corylus avellana),
 vlašské orechy (Juglans regia), kešu oriešky (Anacardium occidentale),
 pekanové orechy (Carya illinoinensis), brazílske orechy (Bertholletia excelsa),
 pistáciové oriešky (Pistacia vera), makadamové orechy a queenslandské orechy (Macadamia ternifolia) a výrobky z nich.
 
-9. [Zeler a výrobky zo zeleru](https://en.wikipedia.org/wiki/Celery)
-Zeler voňavý je zelenina pestovaná pre svoje listy aj koreň. Často sa využíva jeho vňať a tiež sa z neho vyrába korenie.
+9. [Zeler a výrobky zo zeleru](https://en.wikipedia.org/wiki/Celery)  
+Zeler voňavý je zelenina pestovaná pre svoje listy aj koreň. Často sa využíva jeho vňať a tiež sa z neho vyrába korenie. 
 V jedle sa tiež môže vyskytovať vo forme oleja z jeho semien.
 
-10. [Horčica a výrobky z horčice](https://en.wikipedia.org/wiki/Mustard_plant)
+10. [Horčica a výrobky z horčice](https://en.wikipedia.org/wiki/Mustard_plant)  
 Horčica biela je pôvodne rastlina, po ktorej je pomenovaný hlavný výrobok z nej,
 omáčka horčica. Tá sa vyrába z jej semien a podáva sa ku veľkému množstvu rozličných jedál,
 najmä k mäsu, zelenine alebo syrom, a taktiež sa využíva ako prísada do ďalších omáčok.
 
 11. [Sezamové semeno a výrobky zo sezamových semien](https://en.wikipedia.org/wiki/Sesame)
-Sezamové semená pochádzajú zo strukov rastliny Sezamu indického.
+Sezamové semená pochádzajú zo strukov rastliny Sezamu indického. 
 Najčastejším výrobkom z nich je sezamový olej, ktorého majú v sebe veľmi vysokú koncentráciu.
 Alergická reakcia na sezam môže byť veľmi náhla a nebezpečná.
 
-12. [Oxid siričitý a siričitany](https://en.wikipedia.org/wiki/Sulfur_dioxide)
+12. [Oxid siričitý a siričitany](https://en.wikipedia.org/wiki/Sulfur_dioxide)  
 Oxid siričitý je plyn ktorý sa využíva ako konzervant a antioxidant.
 Ako alergén sa uvádza spolu s niektorými inými siričitanmi v prípade,
 že je obsiahnutý vo výrobkoch určených na priamu konzumáciu v koncentráciách vyšších ako 10 mg/kg.
 Vo veľkých množstvách presahujúcich normy môže byť dráždivý aj pre nealergikov.
-Nájsť ho môžeme hlavne v suchých obilninách alebo v konzervovanom sušenom ovocí a zemiakových výrobkoch.
+Nájsť ho môžeme hlavne v suchých obilninách alebo v konzervovanom sušenom ovocí a zemiakových výrobkoch. 
 
-13. [Vlčí bôb a výrobky z vlčieho bôbu](https://en.wikipedia.org/wiki/Lupin_bean)
+13. [Vlčí bôb a výrobky z vlčieho bôbu](https://en.wikipedia.org/wiki/Lupin_bean)  
 Vlčí bôb alebo vedecky Lupina biela je strukovina pochádzajúca zo severnej Ameriky.
 Surová rastlina je vysoko jedovatá, a pred konzumáciou sa musí poriadne odmočiť vo vode a tepelne upraviť.
 
-14. [Mäkkýše a výrobky z mäkkýšov](https://en.wikipedia.org/wiki/List_of_edible_molluscs)
+14. [Mäkkýše a výrobky z mäkkýšov](https://en.wikipedia.org/wiki/List_of_edible_molluscs)  
 Medzi najčastejšie konzumované mäkkýše patria morské plody ako mušle,
-lastúry alebo ustrice, taktiež chobotnice alebo slimáky.
+lastúry alebo ustrice, taktiež chobotnice alebo slimáky. 
 
 ### Éčka a iné chemikálie
 
@@ -107,13 +97,11 @@ sú to takzvané Éčka. Je dobré sa vyznať v ich [zozname](https://en.wikiped
 Pri prirodzene sa vyskytujúcich látkach by mali každého kuchára zaujímať zdraviu prospešné látky
 ako [aminokyseliny](https://en.wikipedia.org/wiki/Amino_acid),
 nevyhnutné na základnú stavbu tkanív v tele. Niektoré z nich telo nevie získať iným spôsobom ako potravou,
-tieto sa nazývajú esenciálne.
+tieto sa nazývajú esenciálne. 
 
 Ďalšou dôležitou kategóriou sú antioxidanty, ktoré telu pomáhajú zvládať nepriaznivé
 procesy a často sú samy nevyhnutné na fungovanie vitálnych procesov.
 Patria medzi ne rôzne minerály a tiež [vitamíny](https://en.wikipedia.org/wiki/Vitamin).
-
-\newpage
 
 # Jedlá a recepty
 
@@ -122,23 +110,18 @@ O tom je práve táto kapitola.
 
 ## Polievky
 
-
 ### Slepačí vývar
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item celá sliepka
-\item cibuľa
-\item kaleráb
-\item mrkva
-\item petržlen
-\item rezance
-\item vegeta
-\item voda
-\end{itemize}
-\end{multicols}
+- celá sliepka
+- cibuľa
+- kaleráb
+- mrkva
+- petržlen
+- rezance
+- vegeta
+- voda
 
 Postup:
 
@@ -154,16 +137,12 @@ Tiež môžeme ochutiť vegetou.
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item fazuľa
-\item klobása
-\item mrkva
-\item zemiaky
-\item cibuľa
-\item masť
-\end{itemize}
-\end{multicols}
+- fazuľa
+- klobása
+- mrkva
+- zemiaky
+- cibuľa
+- masť
 
 Postup:
 
@@ -174,24 +153,18 @@ pridáme nakrájanú klobásu a orestujeme.
 3. Pridáme klobásu do polievky spolu s na kocky nakrájanými zemiakmi. Varíme ešte 15-20 minút.
 4. Polievku podávame s lyžicou kyslej smotany.
 
-\newpage
-
 ### Boršč
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item cesnak
-\item zemiaky
-\item cibuľa
-\item mrkva
-\item kapusta
-\item paradajkový pretlak
-\item červená repa
-\item hovädzie s kosťou
-\end{itemize}
-\end{multicols}
+- cesnak
+- zemiaky
+- cibuľa
+- mrkva
+- kapusta
+- paradajkový pretlak
+- červená repa
+- hovädzie s kosťou
 
 Postup:
 
@@ -210,23 +183,18 @@ Pridáme paradajkový pretlak. Všetko premiešame a necháme dusiť do mäkka.
 8. Po zmäknutí pridáme túto zmes do vývaru a necháme chvíľu variť.
 9. Boršč podávame so smotanou.
 
-
 ## Hlavné jedlá
 
 ### Bryndzové halušky
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item bryndza
-\item masť
-\item slanina
-\item smotana
-\item syrokrém
-\item zemiaky
-\end{itemize}
-\end{multicols}
+- bryndza
+- masť
+- slanina
+- smotana
+- syrokrém
+- zemiaky
 
 Postup:
 
@@ -237,24 +205,18 @@ Halušky varíme približne 10 minút.
 4. Bryndzu zmiešame so syrokrémom, smotanou a masťou. Všetky halušky zmiešame s touto zmesou.
 5. Halušky podávame spolu s opraženou slaninou.
 
-\newpage
-
 ### Sviečková
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item brusnice
-\item cibuľa
-\item hovädzie mäso
-\item knedľa
-\item mrkva
-\item smotana
-\item zeler
-\item petržlen
-\end{itemize}
-\end{multicols}
+- brusnice
+- cibuľa
+- hovädzie mäso
+- knedľa
+- mrkva
+- smotana
+- zeler
+- petržlen
 
 Postup:
 
@@ -271,22 +233,18 @@ Pridáme smotane a poriadne zamiešame. Mäso nakrájame na plátky.
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item zemiaky
-\item maslo
-\item kyslá smotana
-\item vajcia
-\item mlieko
-\item klobása, prípadne šunka alebo slanina
-\item tvrdý syr
-\item cibuľa, prípadne iná zelenina podľa chuti
-\item horčica
-\item soľ
-\item mletá paprika
-\item mleté čierne korenie
-\end{itemize}
-\end{multicols}
+- zemiaky
+- maslo
+- kyslá smotana
+- vajcia
+- mlieko
+- klobása, prípadne šunka alebo slanina
+- tvrdý syr
+- cibuľa, prípadne iná zelenina podľa chuti
+- horčica
+- soľ
+- mletá paprika
+- mleté čierne korenie
 
 Postup:
 
@@ -304,15 +262,11 @@ Postup:
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item olej
-\item smotana
-\item špenát
-\item vajíčko na tvrdo
-\item zemiaky
-\end{itemize}
-\end{multicols}
+- olej
+- smotana
+- špenát
+- vajíčko na tvrdo
+- zemiaky
 
 Postup:
 
@@ -325,15 +279,11 @@ Postup:
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item cukor
-\item hrozienka
-\item mlieko
-\item kompót
-\item ryža
-\end{itemize}
-\end{multicols}
+- cukor
+- hrozienka
+- mlieko
+- kompót
+- ryža
 
 Postup:
 
@@ -347,15 +297,11 @@ za hrsť hrozienok a to prikryjeme zvyškom ryže.
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item teľacie mäso
-\item múka
-\item vajcia
-\item strúhanka
-\item masť
-\end{itemize}
-\end{multicols}
+- teľacie mäso
+- múka
+- vajcia
+- strúhanka
+- masť
 
 Postup:
 
@@ -365,22 +311,17 @@ Postup:
 4. Mäso krátko opražíme na vyššej teplote. Približne 1-2 minúty na každej strane.
 5. Rezne môžeme podávať napríklad so zemiakovým šalátom alebo zemiakovou kašou.
 
-
 ### Pizza
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item pizzové cesto
-\item olivový olej
-\item paradajkový pretlak
-\item šunka, prípadne slanina, saláma, mäso...
-\item kukurica, cibuľa, šampiňóny, olivy alebo iná zelenina
-\item cesnak
-\item strúhaný tvrdý syr
-\end{itemize}
-\end{multicols}
+- pizzové cesto
+- olivový olej
+- paradajkový pretlak
+- šunka, prípadne slanina, saláma, mäso...
+- kukurica, cibuľa, šampiňóny, olivy alebo iná zelenina
+- cesnak
+- strúhaný tvrdý syr
 
 Postup:
 
@@ -395,15 +336,11 @@ Nakrájame na osminy a môžeme podávať.
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item hovädzie mäso
-\item cibuľa
-\item sladká mletá paprika
-\item paradajkový pretlak
-\item knedľa
-\end{itemize}
-\end{multicols}
+- hovädzie mäso
+- cibuľa
+- sladká mletá paprika
+- paradajkový pretlak
+- knedľa
 
 Postup:
 
@@ -420,17 +357,13 @@ Necháme dusiť na čo najnižšej teplote.
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item čierne korenie
-\item slanina
-\item smotana
-\item syr
-\item špagety
-\item šunka
-\item vajce
-\end{itemize}
-\end{multicols}
+- čierne korenie
+- slanina
+- smotana
+- syr
+- špagety
+- šunka
+- vajce
 
 Postup:
 
@@ -443,15 +376,11 @@ Postup:
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item bravčová krkovička
-\item cibuľa
-\item slanina
-\item kyslá kapusta
-\item knedľa
-\end{itemize}
-\end{multicols}
+- bravčová krkovička
+- cibuľa
+- slanina
+- kyslá kapusta
+- knedľa
 
 Postup:
 
@@ -468,17 +397,13 @@ Odpočinuté mäso nakrájame na plátky.
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item losos
-\item riasy
-\item ryža
-\item sójová omáčka
-\item treska
-\item uhorka
-\item zázvor
-\end{itemize}
-\end{multicols}
+- losos
+- riasy
+- ryža
+- sójová omáčka
+- treska
+- uhorka
+- zázvor
 
 Postup:
 
@@ -491,22 +416,17 @@ lososa alebo tresky a zrolujeme.
 
 ## Dezerty
 
-
 ### Bábovka
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item cukor
-\item kakao
-\item polohrubá múka
-\item mlieko
-\item olej
-\item prášok do pečiva
-\item vajíčka
-\end{itemize}
-\end{multicols}
+- cukor
+- kakao
+- polohrubá múka
+- mlieko
+- olej
+- prášok do pečiva
+- vajíčka
 
 Postup:
 
@@ -515,26 +435,19 @@ Postup:
 3. Cesto nalejeme do vymastenej formy a pečieme približne 1 hodinu.
 4. Po upečení bábovku vyklopíme z formy na tanier.
 
-
 ### Palacinky
 
 Suroviny:
 
-\begin{multicols}{3}
-\begin{itemize}
-\item vajcia
-\item mlieko
-\item múka
-\end{itemize}
-\end{multicols}
+- vajcia
+- mlieko
+- múka
 
 Postup:
 
 1. Múku rozmixujeme spolu s mliekom a vajcami, až kým nevznikme stredne hustá zmes.
 2. Na rozohriatu panvicu s olejom nalejeme približne jednu naberačku zmesi a smažíme z oboch strán.
 3. Palacinky môžeme podávať natreté džemom, nutelou alebo hocičím, čo nám napadne.
-
-\newpage
 
 # Chute
 
@@ -545,7 +458,7 @@ vo varenom mäse, rybách, paradajkách, hubách, kvasinkách, syroch, sójovej 
 Tieto chute vnímame špeciálnymi bunkami známymi ako chuťové poháriky,
 ktoré sú rozmiestnené na jazyku. Určite ste už videli takýto diagram ich rozmiestnenia:
 
-![](chute.png){style="width:70mm}
+![](chute.png){width="102mm"}
 
 Vedeli ste ale, že toto rozmiestnenie nie úplne zodpovedá realite?
 Napriek jeho ikonickosti je vraj skutočnosť taká, že všetky chuťové

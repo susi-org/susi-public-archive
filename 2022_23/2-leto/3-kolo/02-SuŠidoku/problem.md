@@ -1,1 +1,1 @@
-![](sudoku.svg){style="width:170mm}
+![](sudoku.svg){width="170mm"}

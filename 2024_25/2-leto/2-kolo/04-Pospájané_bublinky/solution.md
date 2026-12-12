@@ -2,6 +2,7 @@ Autori: Michal S., Oliver
 
 Máme k dispozícii niekoľko nápovedí -- ku každej vieme priradiť slovo, ktoré má počet písmen uvedený v zátvorke.
 Postupne sú to:
+
 - bajt,
 - band,
 - bych,
@@ -26,7 +27,7 @@ Niektoré bublinky sú spojené čiarami, takže dáva zmysel robiť to tak, aby
 (teda pre slovo *bajt* by B-A, A-J a J-T boli spojené).
 Zostáva nám vyriešiť logickú úlohu o priradení písmen do krúžkov. Výsledok je takýto:
 
-![](letter_graph_filled.svg){style="width:205mm}
+![](letter_graph_filled.svg){width="179mm"}
 
 Na získanie hesla by sme mohli použiť poslednú nepoužitú časť šifry -- čísla.
 Tie sú od $1$ do $7$, každé práve raz. Označujú pozície v hesle, kam treba doplniť písmeno v zodpovedajúcej bublinke.

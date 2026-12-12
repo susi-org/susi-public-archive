@@ -1,1 +1,1 @@
-![](les.jpg){style="width:169mm}
+![](les.jpg){width="130mm"}

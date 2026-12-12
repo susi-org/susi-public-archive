@@ -17,7 +17,7 @@ Keď si predstavíme, že by sme chceli pyramídy priložiť k sebe tak, aby sa 
 Napríklad si 4 kusy vystrihneme z papiera, vrchný bude zadná stena, ľavý ľavá, pravý pravá.
 Inak povedané, naše 4 obrázky sú pohľady z rôznych bokov pyramídy, ktorá celá vyzerá takto:
 
-![](L25-1-3-V.svg){style="width:100mm}
+![](L25-1-3-V.svg){width="109mm"}
 
 Naozaj už máme každé číslo raz, musíme len zistiť ktoré písmeno patrí ktorej kocke v novej 3D pyramíde.
 Dokopy má pyramída so základom 5x5 kociek až 35 tehál, no my z nich vidíme len 25, ostatné by boli vnútri.

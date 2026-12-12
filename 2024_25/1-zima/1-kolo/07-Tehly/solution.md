@@ -61,7 +61,7 @@ ktorá by sa umiestnila nad žlté tehly 5 a 11,
 spolu s oranžovou tehlou 23 by dávala červený súčet 39.
 Opäť sa tak vraciame k súčtovej pyramíde.
 
-![](tehly-vzorak-ilustracia.png){style="width:35mm}
+![](tehly-vzorak-ilustracia.png){width="62mm"}
 
 Ďalšia úvaha, ktorá nám môže poradiť podobne,
 je o vyberaní písmen do hesla.
@@ -93,4 +93,4 @@ potrebujeme doplniť tieto tehly:
 
 Z ich hodnôt premenených na písmená prečítame heslo **PREDOK**.
 
-![](tehly-vzorak-riesenie.png){style="width:75mm}
+![](tehly-vzorak-riesenie.png){width="162mm"}

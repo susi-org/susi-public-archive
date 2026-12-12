@@ -1,6 +1,6 @@
 ### malý
 
-![](preklad-hint.png){style="width:45mm}
+![](preklad-hint.png){width="67mm"}
 Slová v tomto slovníku sa dajú roztriediť na dve skupiny.
 
 ### veľký

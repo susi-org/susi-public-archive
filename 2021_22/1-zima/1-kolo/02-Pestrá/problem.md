@@ -1,1 +1,1 @@
-![](stvorceky.svg){style="width:7mm}
+![](stvorceky.svg){width="167mm"}

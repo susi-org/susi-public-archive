@@ -1,1 +1,1 @@
-![](tabulka.svg){style="width:114mm}
+![](tabulka.svg){width="110mm"}

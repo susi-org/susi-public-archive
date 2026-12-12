@@ -37,7 +37,7 @@ keď premeníme písmenká v tabuľke na smery, dostávame niečo,
 Proces samotného riešenia, ktorým sa dá bez tipovania dostať výslednú trasu, je možné vidieť v Jožovom Let's solve
 (link bude doplnený čoskoro).
 
-![](prekrizovana_solution.svg){style="width:70mm}
+![](prekrizovana_solution.svg){width="100mm"}
 
 Hlavolam je úspešne doriešený, môžeme ísť spokojne domov.
 Ale počkať, nemáme heslo! Skoro by sme na to zabudli,

@@ -13,13 +13,13 @@ V každej vete sa nachádza jedno slovo, v ktorom je ukrytá skratka napovedané
 - S bubnom ho nechytíš naj**LEP**šie. -- ZAJA**C**
 - Posteľ pokrývajú z látky vyrobené **VEL**ikánske kusy. -- PLACH**T**Y
 - Rohatý živočích obývajúci pohoria podobný **CAP**ovi alebo aj kamzíkovi. KOZOR**O**ŽEC
-- S týmto vodným živočíchom sa zrejme zaujímavým spôsobom pohrala
+- S týmto vodným živočíchom sa zrejme zaujímavým spôsobom pohrala  
 e**VOL**úcia, keď cestuje vzduchom. -- LIETAJÚCA **R**YBA
 - Dávno, štvrťstoročie pred Ó**DOR**om, predsedal vláde. -- MEČ**I**AR
 - Domorodec pomenovaný Kolumbom po doplávaní **IND**e. -- INDIÁ**N**
 - Vi**DEL**i ste už najinteligentnejšie morské zviera? -- **D**ELFÍN
 - Pavúčiu p**RET**rhnete veľmi ľahko. -- S**I**EŤ
-- Nedbanlivo **UMI**estnené odpadkové koše
+- Nedbanlivo **UMI**estnené odpadkové koše  
 využije táto lesná šelma menšieho vzrastu. -- M**A**LÝ MEDVEĎ
 - Značka p**ORI**adne sladkej hnedej pochúťky. -- O**R**ION
 - Základný geometrický útvar, ktorý má iba **TRI** vrcholy a strán rovnako. -- TROJUH**O**LNÍK

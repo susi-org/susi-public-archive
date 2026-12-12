@@ -1,1 +1,1 @@
-![](dvojka.png){style="width:95mm}
+![](dvojka.png){width="175mm"}

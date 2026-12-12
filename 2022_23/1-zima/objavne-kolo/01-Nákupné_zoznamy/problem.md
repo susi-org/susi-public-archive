@@ -1,1 +1,1 @@
-![](zoznamy.svg){style="width:105mm}
+![](zoznamy.svg){width="79mm"}

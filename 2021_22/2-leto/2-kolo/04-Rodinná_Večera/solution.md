@@ -27,7 +27,7 @@ Jednotlivé sviatky, na ktoré sa repliky asociujú sú postupne:
 - Štedrý deň - 24. **12.** (Martina) = L
 - Sviatok sv. Cyrila a Metoda - **5.** 7. (Danka) = E
 - Deň pí - **14.** 3. (Dominik) = N
-- Deň ústavy - 1. **9.* (Martina) = I
+- Deň ústavy - 1. **9.** (Martina) = I
 - Sviatok práce - 1. **5.** (Miroslava) = E
 
 Tučným písmom sú zvýraznené vybrané čísla z dátumov.

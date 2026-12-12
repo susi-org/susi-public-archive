@@ -1,9 +1,9 @@
-![](tabulka.svg){style="width:90mm}
+![](tabulka-pdf.svg){width="117mm"}
 
 <br>
 
-![](ObrazkyTabulka.jpg){style="width:115mm}
+![](ObrazkyTabulka.jpg){width="139mm"}
 
 ### Spomienky za tento mesiac
 
-![](ostatne.jpg){style="width:215mm}
+![](ostatne.jpg){width="187mm"}

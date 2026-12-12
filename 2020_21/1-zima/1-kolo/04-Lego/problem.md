@@ -1,1 +1,1 @@
-![](legoSifra.jpg){style="width:100mm}
+![](legoSifra.jpg){width="172mm"}

@@ -12,14 +12,14 @@ Na výšku to tiež vyzerá na $5$, žeby štvorec $5 \times 5$? Vpísať do nej
 (bez Q) vyzerá ako čím ďalej, tým lepší nápad. Poradie sa zvolí v smere špirály v ulite,
 pekne zvonka dnu. Tým by sme zvládli využiť aj fakt, že v šifre je slimák.
 
-![](ulita.svg){style="width:50mm}
+![Písmená vpísané do ulity vyššie popísaným postupom.](ulita.svg){width="68mm"}
 
 Písmená máme vpísané v ulite, môžeme sa teda vrátiť k slimákovým slovám.
 Ako sme spozorovali už skôr, chceme sa zamerať na to, či jednotlivé písmená sú alebo nie sú v danom slove.
 Vyznačme si teda v ulite tie písmená, ktoré sú v prvom slove. Vyznačený útvar môže byť obrázkom,
-alebo môže napísať nejaké písmeno alebo symbol.
+alebo môže napísať nejaké písmeno alebo symbol. 
 
-![](pismeno.svg){style="width:50mm}
+![V tomto prípade dostávame niečo, čo sa podobá na písmeno R.](pismeno.svg){width="68mm"}
 
 Skúšame zopakovať postup pre všetky slová, postupne dostávame písmená **R**, **I**, **E**, **S**, ...
 takže sme si zrejme zvolili správny smer.

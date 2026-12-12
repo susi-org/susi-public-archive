@@ -1,1 +1,1 @@
-![](chyba-prekladu.svg){style="width:70mm}
+![](chyba-prekladu-pdf.svg){width="54mm"}

@@ -1,1 +1,1 @@
-![](siet.svg){style="width:170mm}
+![](siet.svg){width="120mm"}

@@ -20,6 +20,6 @@ Pokračujme teda ďalej.
 
 Keď vyfarbíme všetky štvorčeky, dostaneme nasledujúce vlajky.
 
-![](baterky-vzorak.svg){style="width:70mm}
+![](baterky-vzorak.svg){width="152mm"}
 
 Teraz môžeme ľahko prečítať riešenie: **RYCHLIK**.

@@ -38,7 +38,7 @@ Konkrétne:
 |   hladké    | voniaš |   -   |  sladké  |   -    | 11010 | 26 -- Z |
 |      -      | vôňou  |   -   |    -     | ozveny | 01001 | 9 -- I  |
 | zimomriavky |   -    | vidím | ochutnať |   -    | 10110 | 22 -- V |
-|      -      | svieži | žiari |  sústa   | dunela | 01111 | 15 -- 0 |
+|      -      | svieži | žiari |  sústa   | dunela | 01111 | 15 -- O |
 |   hladia    |   -    | jasné |    -     |   -    | 10100 | 20 -- T |
 
 Odovzdáme heslo **ZIVOT**.

@@ -35,4 +35,4 @@ Lesník je horár,
 a horár odzadu je rároh.
 Heslom je teda **RÁROH**.
 
-![](3-2-1-5-V.svg){style="width:120mm}
+![](3-2-1-5-V.svg){width="48mm"}

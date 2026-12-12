@@ -13,7 +13,7 @@ Dvojník by mohol byť KLON a nákres terénu MAPA.
 Keď si začneme pomenovávať ďalšie slová,
 rýchlo si všimneme podozrivú skutočnosť, že všetky nápovedy sú dlhé 4 slová
 a všetky napovedané slová majú práver 4 písmená.
-To určite nebude náhoda a môžeme si tým pomôcť a postupne nájsť všetky slová:
+To určite nebude náhoda a môžeme si tým pomôcť a postupne nájsť všetky slová: 
 
 - KLON -- umelo vytvorený identický dvojník
 - MAPA -- zmenšený (BINGO!) nákres reálneho terénu

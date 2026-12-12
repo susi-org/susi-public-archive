@@ -21,7 +21,7 @@ Potrebujeme teda získať jednotky a nuly.
 
 Tajnička tiež hovorí o množnom čísle.
 Pri pohľade na niektoré pomenovania zistíme,
-že sa do iného ako množného čísla dať nedajú -- sú pomnožné.
+že sa do iného ako množného čísla dať nedajú -- sú pomnožné. 
 
 Skúsime teda podopĺňať do políčok nuly a jednotky podľa toho,
 či je pomenovanie pomnožné (1) alebo nie (0).

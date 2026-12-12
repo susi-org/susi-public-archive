@@ -1,1 +1,1 @@
-![](hady.svg){style="width:85mm}
+![](hady.svg){width="93mm"}

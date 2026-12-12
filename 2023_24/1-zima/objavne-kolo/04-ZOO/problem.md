@@ -1,1 +1,1 @@
-![](zoo.svg){style="width:120mm}
+![](zoo.svg){width="104mm"}

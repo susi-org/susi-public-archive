@@ -35,7 +35,7 @@ Doplnené písmená po zložení kociek znázorňuje nasledujúca schéma.
 Veľké písmeno v strede je to na hornej stene kocky,
 bočné písmená sú pri hranách štvorca a malé písmeno je na spodnej stene kocky.
 
-![](kocky.svg){style="width:70mm}
+![](kocky.svg){width="93mm"}
 
 Útvar, do ktorého sú rozmiestnené siete kociek, nie je sieťou kocky
 (pri pokuse o zloženie by sme dostali dve steny naproti FIXUJE,

@@ -2,7 +2,7 @@ Slovensko sa môže pýšiť veľkým množstvom pamiatok,
 ktoré sú roztrúsené po celom jeho území.
 Historické miesta sú nielen pekné a zaujímavé na pohľad,
 ale často oplývajú skrytými príbehmi a taktiež aj bohatou históriou.
-Okrem toho, niektoré slovenské pamiatky sú zaradené do svetového dedičstva.
+Okrem toho, niektoré slovenské pamiatky sú zaradené do svetového dedičstva. 
 
 
 Svetové dedičstvo UNESCO vzniklo v roku 1945 s myšlienkou pomôcť zachovať
@@ -21,7 +21,7 @@ Za prírodné dedičstvo sa považujú prírodné prvky s estetickou alebo vedec
 alebo rastlín a taktiež aj prírodné náleziská, ktoré sú významné z rôznych uhlov pohľadu,
 či už vedecky, esteticky alebo z pohľadu ochrany.
 Hlavnou vlastnosťou pamiatky svetového dedičstva je veľká univerzálna hodnota,
-ktorá má potenciál byť užitočná z hľadiska krásy, vedy, histórie, umenia alebo ochrany.
+ktorá má potenciál byť užitočná z hľadiska krásy, vedy, histórie, umenia alebo ochrany. 
 
 V roku 2012 sa v Ružomberku vytvorilo združenie Slovenské dedičstvo UNESCO,
 ktoré má za cieľ vyzdvihovať a podieľať sa na ochrane hodnotných miest Slovenska.
@@ -43,10 +43,10 @@ na ktorej počesť môže byť postavená socha, sa mohla napríklad len svojou 
 každodenným životom a chvíľami strávenými spríjemňovaním dňa okoloidúcim,
 stať súčasťou identity mesta a navždy sa tak zapísať do histórie.
 A nakoniec, socha môže byť vyjadrením obdivu celej skupine ľudí,
-za ich zásluhy napríklad v oblasti športu.
+za ich zásluhy napríklad v oblasti športu. 
 
-Kus nehybného objektu svojím výzorom a polohou svojho tela vyjadruje množstvo myšlienok a pocitov,
-ktoré si chceme zachovať a pripomínať.
+Kus nehybného objektu svojím výzorom a polohou svojho tela vyjadruje množstvo myšlienok a pocitov, 
+ktoré si chceme zachovať a pripomínať. 
 
 
 K mnohým pamiatkam sa viažu tajomné povesti.
@@ -121,7 +121,7 @@ Prevzaté z [bratislavskykraj.sk](https://bratislavskykraj.sk/bratislavske-legen
 Stará bratislavská legenda hovorí, že ak sa budete v noci prechádzať v okolí mlyna Klepáč,
 môžete stretnúť líšku s ľudskou tvárou a zajaca v poľovníckom klobúku.
 Tieto zvláštne stvorenia sú duchovia zaľúbencov,
-ktorí nemohli byť spolu a v lesoch čakajú na vyslobodenie.
+ktorí nemohli byť spolu a v lesoch čakajú na vyslobodenie. 
 
 V čase, keď známy mlyn blízko potoka Vydrica zažíval najlepšie časy,
 v ňom bol mlynárom istý Klepáč. Bol pyšný na svoje remeslo, ale aj na krásnu dcéru Aničku.
@@ -140,10 +140,10 @@ chlap jeden bezočivý, čert v tejto chvíli na zajaca premenil, aby si nemal p
 Ani od ľudí, ani od dravej zveri! A ty, dcéra nehodná, bodaj by si sa na líšku premenila,
 tohto zajaca neprestajne po všetkých kútoch lesa prenasledovala,
 nedala mu oddychu ani v noci a ani vo dne!" Odvtedy behá po lesoch
-v okolí Janko v podobe zajaca s poľovníckym klobúkom a Anička ako líška s tvárou krásneho dievčaťa ho naháňa.
+v okolí Janko v podobe zajaca s poľovníckym klobúkom a Anička ako líška s tvárou krásneho dievčaťa ho naháňa. 
 
 Prevzaté z [bratislavskykraj.sk](https://bratislavskykraj.sk/bratislavske-legendy-zeleznu-studnicku-v-noci-obchadzaju-duchovia-zalubencov/)^[<https://bratislavskykraj.sk/bratislavske-legendy-zeleznu-studnicku-v-noci-obchadzaju-duchovia-zalubencov/>]
-a [regiony.zoznam.sk](https://regiony.zoznam.sk/kliatba-mlynarky-zo-zeleznej-studnicky-nahana-hrozu-zrusit-ju-mozete-aj-vy/)^[<https://regiony.zoznam.sk/kliatba-mlynarky-zo-zeleznej-studnicky-nahana-hrozu-zrusit-ju-mozete-aj-vy/>].
+ a [regiony.zoznam.sk](https://regiony.zoznam.sk/kliatba-mlynarky-zo-zeleznej-studnicky-nahana-hrozu-zrusit-ju-mozete-aj-vy/)^[<https://regiony.zoznam.sk/kliatba-mlynarky-zo-zeleznej-studnicky-nahana-hrozu-zrusit-ju-mozete-aj-vy/>].
 
 
 Slovensko sa môže pochváliť aj mnohými hradmi, zámkami či kaštieľmi.
@@ -234,7 +234,7 @@ o stavbu Germána, ale priamo o nedokončenú stavbu rímskej villy rusticy.
 Z troch strán sa k budove pripájajú tri polkruhové apsidy rozličného priemeru.
 Predpokladá sa, že apsidové miestnosti boli vlastne bazénikmi na studenú (frigidarium),
 teplú (tepidarium) a horúcu (caldarium) vodu. To, že neboli objavené
-žiadne stopy podlahového vykurovania vedie k domnienke, že kúpele nemohli spĺňať svoju funkciu.
+žiadne stopy podlahového vykurovania vedie k domnienke, že kúpele nemohli spĺňať svoju funkciu. 
 
 
 Stupava: Malá vyvýšenina ležiaca na severnom konci Stupavy, oddávna priťahovala pozornosť ľudí,
@@ -261,4 +261,4 @@ ale aj ženy s deťmi. Spomedzi nálezov keramiky, fragmentov sklených nádob,
 šperkov, rôznych mincí, cvočkov z podrážky vojenskej obuvi a fragmentu
 drôtenej vojenskej košele je unikátny objav fragmentu nadzemnej steny s oknom.
 Ide o najstaršie kompaktne zachované nadzemné murivo a okno na našom území.
-Objekt rímskej vojenskej stanice je od roku 1963 národnou kultúrnou pamiatkou v správe Slovenského národného múzea.
+Objekt rímskej vojenskej stanice je od roku 1963 národnou kultúrnou pamiatkou v správe Slovenského národného múzea. 

@@ -6,7 +6,7 @@ odkaz na stránku a veľké prázdne miesto v strede.
 
 Takto napríklad vyzerala pár hodín pred zverejnením nápovied:
 
-![](vystavna_before_hint.png){style="width:100mm}
+![](vystavna_before_hint.png){width="123mm"}
 
 Keďže šifra sa mení, bude zjavne podstatné,
 ako vyzerala v rôznych časoch.

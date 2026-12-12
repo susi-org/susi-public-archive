@@ -36,6 +36,6 @@ a bude treba niečo kresliť -- napríklad písmená hesla.
 Nakreslíme si teda obrysy z Pigpenu tak,
 ako sú v pomôcke vedľa daných dvojíc:
 
-![](na_okraj-vzorak.svg){style="width:95mm}
+![](na_okraj-vzorak-pdf.svg){width="104mm"}
 
 Prečítame HESLO **PORUCHA**.

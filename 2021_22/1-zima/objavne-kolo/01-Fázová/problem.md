@@ -1,1 +1,1 @@
-![](fazova.svg){style="width:94mm}
+![](fazova.svg){width="108mm"}

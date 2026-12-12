@@ -1,3 +1,3 @@
-![](tabulka1.svg){style="width:215mm}
+![](tabulka1.svg){width="170mm"}
 <br>
-![](tabulka2.svg){style="width:75mm}
+![](tabulka2.svg){width="170mm"}

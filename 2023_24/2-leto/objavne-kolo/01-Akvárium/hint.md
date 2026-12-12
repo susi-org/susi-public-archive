@@ -32,7 +32,7 @@ a skratku. Tieto sa napriek svojmu často starobylému pôvodu používajú dodn
 ide totiž o veľmi príjemný a jasný spôsob, ako referovať na niektorý
 kúsok oblohy a všetko, čo do daného kúsku patrí.
 
-![](img1.png){style="width:185mm}
+![](img1.png){width="164mm"}
 
 ## Súradnice
 
@@ -44,7 +44,7 @@ ktorú prejde Slnko počas roka po oblohe – a počiatok majú v takzvanom
 priesečníku spomínanej ekliptiky s priemetom zemského rovníka na oblohu.
 Príde vám to zložité? To ste ešte určite nepočuli o sférickej trigonometrií!
 
-![](img2.png){style="width:60mm}
+![](img2.png){width="60mm"}
 
 Tieto súradnice sa však počas rokov pomaly menia
 (keďže hviezdy nie sú nehybné, ale celkom rýchlo sa pohybujú priestorom)
@@ -69,7 +69,7 @@ Preto sa vždy zíde overiť si, ktorá hviezda je označená ktorým písmenom.
 Najlepšie je na to použiť program [Stellarium](http://stellarium.org/),
 ktorý má aj veľmi jednoduchú [online verziu](https://stellarium-web.org/).
 
-![](img3.png){style="width:75mm}
+![](img3.png){width="95mm"}
 
 Typickou vlastnosťou hviezd je ich jasnosť, ktorá síce trochu súvisí s ich veľkosťou,
 ale omnoho viac s ich vzdialenosťou od Zeme.
@@ -87,7 +87,7 @@ majú magnitúdu približne 6.
 Nový ďalekohľad Jamesa Webba dokáže vďaka veľkému zloženému zrkadlu
 a polohe v otvorenom vesmíre teoreticky rozlíšiť objekty s magnitúdou až 34.
 
-![](img4.jpg){style="width:75mm}
+![](img4.jpg){width="94mm"}
 
 ## Spektrálne typy
 
@@ -134,7 +134,7 @@ Na zozname je aj najbližšia galaxia v Androméde, s označením M31.
 Zoznam všetkých objektov aj s obrázkami nájdete napríklad na
 [Wikipédií](https://en.wikipedia.org/wiki/Messier_object).
 
-![](img5.png){style="width:130mm}
+![](img5.png){width="132mm"}
 
 Na týchto základoch postupne vznikol takzvaný Nový Všeobecný Katalóg
 [NGC](https://en.wikipedia.org/wiki/New_General_Catalogue),
@@ -157,7 +157,7 @@ ktorý je zaujímavý z hľadiska aktuálneho diania v astronomickej komunite
 alebo pripomína významné výročie.
 Napríklad v nedeľu 12.5.2024 sa obrázok týkal nezvyčajne silnej polárnej žiary viditeľnej aj u nás.
 
-![](img8.png){style="width:115mm}
+![](img8.png){width="172mm"}
 
 ## Mesiac
 

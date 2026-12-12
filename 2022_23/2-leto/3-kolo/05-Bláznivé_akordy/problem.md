@@ -1,1 +1,1 @@
-![](akordy.svg){style="width:28mm}
+![](akordy.svg){width="178mm"}

@@ -12,7 +12,7 @@ Najprv si teda vyznačíme všetky `amet`-y a graficky sa nám vyobrazí písmen
 potom všetky `blandit`-y, vyobrazí sa `E` a tak ďalej pre všetky písmená abecedy.
 Ukážku môžete vidieť na obrázkoch:
 
-![](LoremSol.png){style="width:45mm}
+![](LoremSol.png){width="187mm"}
 
 Nadbytočné H v medzitajničke nemá žiaden význam, len počet slov potreboval byť o niečo väčší.
 Niekoho to mohlo zmiasť smerom k heslu `hendrerit`, čo nebolo správne a ani to nie je slovenské slovo.

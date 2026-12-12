@@ -1,1 +1,1 @@
-![](grecka.svg){style="width:130mm}
+![](grecka.svg){width="173mm"}

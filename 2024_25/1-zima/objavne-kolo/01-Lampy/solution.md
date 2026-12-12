@@ -11,7 +11,7 @@ Vtedy naozaj dostaneme jediné riešenie.
 Pomôže nám, ak nám napadne, že žiarovky už umiestnené máme, len ich všetky nevyužijeme, nezapneme.
 Dostávame nasledovné riešenie:
 
-![](O1-V.png){style="width:115mm}
+![](O1-V.png){width="125mm"}
 
 Tu nám ostáva už len urobiť pozorovanie o rozmiestnení žiaroviek v zadaní.
 Nie len že sú medzi nimi všetky, ktoré máme v riešení, ale v každom riadku ich je vždy práve 5.

@@ -23,11 +23,11 @@ zistíme, že je to vždy niekoľko prvých zo zoznamu *červená, žltá, zelen
 
 Na konci turistickej trasy sa nachádza takáto značka:
 
-![](koniec.svg){style="width:50mm}
+![koniec turistickej značky](koniec.svg){width="50mm"}
 
 Na miestach, kadiaľ trasa prechádza, býva takáto značka:
 
-![](znacka.svg){style="width:50mm}
+![priebeh turistickej značky](znacka.svg){width="50mm"}
 
 Ďalej čítame, že biela nie je dôležitá, ale dáva vyniknúť tomu, čo je vnútri.
 Koniec značky vyzerá ako bodka, obyčajná značka ako čiarka, zaznačíme si teda,
@@ -35,14 +35,14 @@ ktoré značky na rázcestníkoch končia, ktoré nimi iba prechádzajú a čít
 
 |Rázcestník|červená|žltá|zelená|modrá|morzeovka|písmeno|
 |-|-|-|-|-|-|-|
-|Nad Veľkou Lúkou|prechádza|prechádza|prechádza||---|O|
-|Chata na Jahodnej|prechádza|končí|končí|končí|-...|B|
-|Rázcestie na Tokarinách|končí|prechádza|končí||.-.|R|
-|Tri vody|končí|prechádza|||.-|A|
-|Kanie studne|prechádza|končí|||-.|N|
-|Sklené Teplice|prechádza|končí|prechádza||-.-|K|
-|Zádielska dolina, horáreň|prechádza|končí|prechádza|prechádza|-.--|Y|
-|Pod Dlhou skalou|prechádza|končí|||-.|N|
-|Nitra, kasárne|končí||||.|E|
+|Nad Veľkou Lúkou|prechádza|prechádza|prechádza||`---`|O|
+|Chata na Jahodnej|prechádza|končí|končí|končí|`-...`|B|
+|Rázcestie na Tokarinách|končí|prechádza|končí||`.-.`|R|
+|Tri vody|končí|prechádza|||`.-`|A|
+|Kanie studne|prechádza|končí|||`-.`|N|
+|Sklené Teplice|prechádza|končí|prechádza||`-.-`|K|
+|Zádielska dolina, horáreň|prechádza|končí|prechádza|prechádza|`-.--`|Y|
+|Pod Dlhou skalou|prechádza|končí|||`-.`|N|
+|Nitra, kasárne|končí||||`.`|E|
 
 Heslo je **OBRANKYNE**.

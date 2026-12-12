@@ -4,7 +4,7 @@ V šifre vidíme tabuľku s písmenami a stenami a ešte zopár čísel navyše.
 Zo začiatku nie je vôbec jasné, čo by sa s číslami dalo robiť,
 mohli by sme sa teda pokúsiť nájsť slová v osemsmerovke alebo vyriešiť bludisko.
 Vieme nájsť iba niečo, čo sa podobá na útržky slov, no po vyriešení bludiska sa nám objasní ich význam.
-Dokážeme prečítať tajničku z prejdených písmenok, ktorá hovorí **To čo tu prečítaš ti fakt vôbec nepomôže**.
+Dokážeme prečítať tajničku z prejdených písmenok, ktorá hovorí **To čo tu prečítaš ti fakt vôbec nepomôže**. 
 
 Je zaujímavé, že väčšina písmeniek je zbytočná. Pomôcť nám teda ešte môžu tie zvyšné,
 a samotné rozloženie alebo trasa bludiska. A naozaj, po prečítaní zvyšných písmeniek po riadkoch dostávame
@@ -24,7 +24,7 @@ ktoré musia byť spolu, aby nezostali odseknuté. Napríklad v pätici s prvým
 aby neostalo samo, potom k nim do pätice pridáme O napravo, čím izolujeme horné O a T a tým vytvoríme kompletnú päticu.
 Na konci dostávame takéto rozdelenie:
 
-![](vyriesene.svg){style="width:75mm}
+![](vyriesene.svg){width="155mm"}
 
 Niektorí si už počas rozdeľovania všimnú veľkú rozmanitosť vzniknutých útvarov. Je ich, ako bolo spomenuté,
 12 a každý je iného tvaru. Zaujímavé je tiež to, že každým útvarom práve raz prechádza cesta bludiskom.
@@ -34,7 +34,7 @@ tak ako je aj $12$ navyššie číslo v šifre. Tieto útvary sa nazývajú pent
 s trochou predstavivosti podobá na písmenko. Po chvíli googlenia sa môžeme dostať k takejto notácii,
 ktorá sa pri pomenovávaní pentomín používa:
 
-![](pentomina.svg){style="width:55mm}
+![v poradí IPLFNTUVWXYZ (prvých 5 sa niekedy označujú aj OPQRS)](pentomina.svg){width="147mm"}
 
 Písmenká teda vyberáme z názvov pentomín, a poradie určíme číslami pod tabuľkou. Naskytuje sa viacero možností,
 no asi najrozumnejšia je zoradiť pentominá tak, ako nimi prechádzame cestou cez bludisko.

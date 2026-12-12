@@ -22,13 +22,13 @@ ale podľa textu nám zmiznú štvrťky na hlavnej diagonále
 (teda vľavo hore a vpravo dole), a to PRED otočením.
 Následne sa mriežka otáča, teda zostávajúcich $32$ políčok zmení polohu a čítame tieto písmená:
 
-![](bold-riesenie1.svg){style="width:70mm}
+![](bold-riesenie1.svg){width="70mm"}
 
 POTOM Z KAŽDÉHO ŠTVORCA ZNOVA. NA NEPOU... (veta je nedokončená, zatiaľ využijeme iba jej prvú časť; interpunkciu a medzery si treba domyslieť)
 
 Máme teda aplikovať odstránenie štvrtín na hlavnej diagonále na oba vytvorené štvorce. Keď to teda zopakujeme ešte dvakrát, prečítame pokračovanie tajničky
 
-![](bold-riesenie2.svg){style="width:70mm}
+![](bold-riesenie2.svg){width="70mm"}
 
 ...ŽITÝCH ŠTVORCOCH 4... (pravá dolná štvrtina tabuľky)
 
@@ -41,7 +41,7 @@ potom odoberieme políčka na hlavnej diagonále a otočíme mriežku.
 Ďalšie otáčanie sa už urobiť nedá, pretože by sme odoberali štvrtiny zo štvorcov $1 \times 1$.
 Dozvieme sa
 
-![](bold-riesenie3.svg){style="width:70mm}
+![](bold-riesenie3.svg){width="70mm"}
 
 SKVELÉ, HESLO DÁVA # TVORENÁ POĽAMI S LOMKOU.
 
@@ -50,4 +50,4 @@ V celej tabuľke sú tri políčka s lomkou /, takže použijeme tieto tri polí
 Po jednotlivých otočeniach dostávame v poradí zelené, tyrkysové (modré), cyklaménové (fialové) výsledné heslo **VŠEŽRAVEC**.
 Podčiarknutie naznačuje, ktoré písmená boli vybrané ktorou lomkou.
 
-![](bold-riesenie4.svg){style="width:70mm}
+![](bold-riesenie4.svg){width="70mm"}

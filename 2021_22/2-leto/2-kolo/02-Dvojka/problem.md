@@ -1,1 +1,1 @@
-![](5x5.png){style="width:142mm}
+![](5x5.svg){width="124mm"}

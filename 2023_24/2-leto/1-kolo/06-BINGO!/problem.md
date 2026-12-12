@@ -1,1 +1,1 @@
-![](bingo.svg){style="width:160mm}
+![](bingo-pdf.svg){width="163mm"}

@@ -15,6 +15,6 @@ sa nachádzajú po dvakrát -- po bokoch jazyka.
 objednávke vyfarbiť tie časti displeja, ktoré korešpondujú s chuťou,
 ktorá sa v objednávke spomína a dostaneme nasledovný výsledok:
 
-![](segmenty.svg){style="width:30mm}
+![](segmenty.svg){width="153mm"}
 
 Čo je v abecede 7-segmentového displeja riešenie **ARAGONIT**.

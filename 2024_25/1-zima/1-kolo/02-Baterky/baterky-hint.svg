@@ -198,7 +198,7 @@
        font-size="53"
        transform="translate(301.584,316)"
        id="text50"
-       style="font-weight:400;font-size:53px;font-family:Aptos, Aptos_MSFontService, sans-serif">?</text>
+       style="font-weight:400;font-size:53px;font-family:Aptos, Calibri, Carlito, Arial, Helvetica, Liberation Sans, sans-serif">?</text>
     <path
        d="m 368,332 65.618,-65 H 524 l -65.617,65 z"
        id="path52"
@@ -209,7 +209,7 @@
        font-size="53"
        transform="translate(432.771,316)"
        id="text54"
-       style="font-weight:400;font-size:53px;font-family:Aptos, Aptos_MSFontService, sans-serif">?</text>
+       style="font-weight:400;font-size:53px;font-family:Aptos, Calibri, Carlito, Arial, Helvetica, Liberation Sans, sans-serif">?</text>
     <path
        d="M 0,64 64.6079,0 H 156 L 91.392,64 Z"
        transform="matrix(0,1,1,0,283,353)"
@@ -221,6 +221,6 @@
        font-size="53"
        transform="translate(301.583,448)"
        id="text58"
-       style="font-weight:400;font-size:53px;font-family:Aptos, Aptos_MSFontService, sans-serif">?</text>
+       style="font-weight:400;font-size:53px;font-family:Aptos, Calibri, Carlito, Arial, Helvetica, Liberation Sans, sans-serif">?</text>
   </g>
 </svg>

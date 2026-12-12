@@ -1,1 +1,1 @@
-![](trojuholnikova.svg){style="width:150mm}
+![](trojuholnikova.svg){width="171mm"}

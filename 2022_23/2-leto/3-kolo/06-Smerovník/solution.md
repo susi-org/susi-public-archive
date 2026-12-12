@@ -17,7 +17,7 @@ V smerovníku šípky ukazujú na písmená S, V, J, Z. Pozornému oku neujde,
 V severnom smere máme $9$ bodiek a S je $10+9=19$. písmeno.
 Už zostáva iba V ($19+3=22$) a posledné písmeno abecedy Z ($22+4=26$).
 
-![](smerovnik-vzorka.svg){style="width:90mm}
+![](smerovnik-vzorka.svg){width="62mm"}
 
 Doplníme teda k bodkám písmená abecedy.
 Každej strane obdĺžnika pripíšeme, v príslušnom smere,

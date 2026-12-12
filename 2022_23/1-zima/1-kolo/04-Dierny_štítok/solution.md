@@ -10,14 +10,14 @@ ktoré sú súčasťou posledného čísla/bloku v riadku.
 Teda v prvom riadku vymaľujeme posledných 8 štvorčekov,
 v druhom a treťom len jeden, vo štvrtom posledných 7 políčok, ...
 
-![](malovana-krizovka-vzorak.svg){style="width:70mm}
+![Vyriešená maľovaná krížovka](malovana-krizovka-vzorak.svg){width="178mm"}
 
 Toto nám nepripomína pravdpodobne nič a tak si to poďme trochu rozanalyzovať.
 V Každom riadku nám chýba 3 až 8 políčok nevymaľovaných.
 Pre stĺpce zdá sa nemáme nejaké zvláštne ohraničenie.
 Existujú aj celé vymaľované stĺpce a aj stĺpce až s 6 prázdnymi štvorčekmi.
 Maľovaná krížovka má 10 riadkov a 26 stĺpcov. Keď je niečoho 26,
-tak to skoro isto nebude náhoda pretože aj v anglickej abecede máme 26 písmen.
+tak to skoro isto nebude náhoda pretože aj v anglickej abecede máme 26 písmen. 
 
 Ak si doplníme písmenká do každého riadku maľovanej krížovky a prečítame tie čo vidíme,
 teda tie na prádznych políčkach tak dostaneme: ACEIKMR, CHIPSY, AHKLNORY,

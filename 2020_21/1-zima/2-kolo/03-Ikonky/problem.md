@@ -1,1 +1,1 @@
-![](ikonky.png){style="width:99mm}
+![](ikonky.png){width="121mm"}

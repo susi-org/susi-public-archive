@@ -1,1 +1,1 @@
-![](perlova.svg){style="width:180mm}
+![](perlova.svg){width="168mm"}

@@ -44,14 +44,14 @@ pohľadáme Minskú ulicu, podľa pravidla,
 že hľadáme "opačné" miesto -- máme A v B a hľadáme B v A.
 Takto prejdeme aj ostatné odseky, cez nasledujúce lokácie:
 
-Bieloruské veľvyslanectvo na Slovensku -- Slovenské veľvyslanectvo v Bielorusku
-Moskovská ulica v Minsku -- Minská ulica v Moskve
-Pražská stanica metra v Moskve -- stanica Moskevská v Prahe (Teraz už Anděl, bola premenovaná, ako spomína text)
-Plzeňská ulica v Prahe -- Pražská ulica v Plzni
-Prešovská ulica v Plzni -- Plzeňská ulica v Prešove
-Sabinovská ulica v Prešove -- Prešovská ulica v Sabinove
-Štúrova ulica v Lipanoch -- Lipová ulica v Štúrove
-stred Dunajskej ulice v Štúrove -- Štúrova ulica v Dunajskej Strede
+Bieloruské veľvyslanectvo na Slovensku -- Slovenské veľvyslanectvo v Bielorusku  
+Moskovská ulica v Minsku -- Minská ulica v Moskve  
+Pražská stanica metra v Moskve -- stanica Moskevská v Prahe (Teraz už Anděl, bola premenovaná, ako spomína text)  
+Plzeňská ulica v Prahe -- Pražská ulica v Plzni  
+Prešovská ulica v Plzni -- Plzeňská ulica v Prešove  
+Sabinovská ulica v Prešove -- Prešovská ulica v Sabinove  
+Štúrova ulica v Lipanoch -- Lipová ulica v Štúrove  
+stred Dunajskej ulice v Štúrove -- Štúrova ulica v Dunajskej Strede  
 Bratislavská ulica v Dunajskej Strede -- (stred) Dunajská ulica v Bratislave
 
 (túto trasu si môžete podrobnejšie pozrieť v my maps)
@@ -70,14 +70,14 @@ Po chvíli hľadania na daných úsekoch si môžeme všimnúť,
 že odkazujú na názvy jednotlivých ulíc, ktoré boli odfotené.
 Tým sa nám vyriešia všetky nejasnosti s tým, čo presne treba fotiť:
 
-Údolná ulica (malebná dolina)
-Sovietskaya ulica (obyvatelia veľmoci dvadsiateho storočia)
-(Park) Pobedy (je poobede)
-Anděl (štvrť) (sväté bytosti)
-Veleslavínova (hojne sa oslavuje)
-sv. Alexander (vidno chrám. Neviem, po kom je pomenovaný)
-17. Novembra (jesenný mesiac)
-Kamenická cesta (štrk a balvany)
-Agátová (nezvyčajné stromy)
+Údolná ulica (malebná dolina)  
+Sovietskaya ulica (obyvatelia veľmoci dvadsiateho storočia)  
+(Park) Pobedy (je poobede)  
+Anděl (štvrť) (sväté bytosti)  
+Veleslavínova (hojne sa oslavuje)  
+sv. Alexander (vidno chrám. Neviem, po kom je pomenovaný)  
+17. Novembra (jesenný mesiac)  
+Kamenická cesta (štrk a balvany)  
+Agátová (nezvyčajné stromy)  
 
 Z týchto názvov už stačí len vziať prvé písmená a dostávame heslo **uspávanka**.

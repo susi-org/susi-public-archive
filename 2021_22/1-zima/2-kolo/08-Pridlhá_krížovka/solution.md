@@ -30,4 +30,4 @@ len s inou pozíciou oddeľovačov, čo je dôvod, prečo v riadkoch nie sú.
 Keď vyplníme tabuľku tak, ako vidíme na obrázku,
 prečítame po uhlopriečke heslo (písmená sú oddelené veľkými bodkami): `-././.-./...-` = **NERV**.
 
-![](susi8vyriesene.svg){style="width:80mm}
+![](susi8vyriesene.svg){width="81mm"}

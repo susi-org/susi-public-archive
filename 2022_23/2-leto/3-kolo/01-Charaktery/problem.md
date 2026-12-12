@@ -1,1 +1,1 @@
-![](veduci.jpg){style="width:120mm}
+![](veduci.jpg){width="180mm"}

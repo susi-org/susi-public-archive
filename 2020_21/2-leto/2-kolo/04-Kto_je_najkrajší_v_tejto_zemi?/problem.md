@@ -1,1 +1,1 @@
-![](najkrajsi.svg){style="width:80mm}
+![](najkrajsi.svg){width="137mm"}

@@ -1,1 +1,1 @@
-![](4smerovka.svg){style="width:71mm}
+![](4smerovka-pdf.svg){width="94mm"}

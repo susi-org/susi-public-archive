@@ -1,1 +1,1 @@
-![](mapaHotova.png){style="width:90mm}
+![](mapaHotova.png){width="172mm"}

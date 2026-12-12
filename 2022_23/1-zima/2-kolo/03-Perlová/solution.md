@@ -9,7 +9,7 @@ alebo si na internete prečítame návody, ako na riešenie ísť.
 Keď sa pokúsime hlavolam v šifre vyriešiť, ignorujúc text vnútri políčok,
 dostaneme jediné riešenie:
 
-![](vzorak1.svg){style="width:80mm}
+![](vzorak1.svg){width="75mm"}
 
 Všimneme si, že políčka označené _štart_ a _cieľ_ sú obe vnútri ohradeného priestoru.
 Riešenie hlavolamu sa teda správa trochu ako bludisko.
@@ -24,7 +24,7 @@ existuje iba jedno poradie, v ktorom ich môžeme nájsť (možností, ako bludi
 je viac, ale každá nám dá rovnakú postupnosť písmen).
 Jedna z možností ako bludisko prejsť, je táto:
 
-![](vzorak2.svg){style="width:80mm}
+![](vzorak2.svg){width="75mm"}
 
 Prečítame pozbierané písmená a máme: POZRISLEPÉULIČKY.
 Nasledujeme inštrukcie a zameriame sa na zvyšné podčiarknuté písmená vnútri bludiska -- tie,
@@ -33,6 +33,6 @@ Slepé uličky navštívime v poradí, v ktorom sa oddeľujú od hlavnej cesty,
 a ak slepá ulička obsahuje viac písmen, čítame ich v poradí,
 v ktorom ich v slepej uličke nájdeme. Vyjde nám:
 
-![](vzorak3.svg){style="width:80mm}
+![](vzorak3.svg){width="75mm"}
 
 Čítame HESLORYBA, z čoho samozrejme odovzdáme iba **RYBA**.

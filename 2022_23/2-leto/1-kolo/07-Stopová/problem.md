@@ -1,1 +1,1 @@
-![](stopa.png){style="width:215mm}
+![](stopa.png){width="73mm"}

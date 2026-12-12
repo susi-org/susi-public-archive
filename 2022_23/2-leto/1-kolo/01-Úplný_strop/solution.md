@@ -6,7 +6,7 @@ V poradí od začiatku textu to sú: krab, bríza,
 lienku, topor, hlivy, trest, býk, jarabica, zub, jeseň.
 
 Skúsme ich nahradiť inými slovami, ktoré by sa tam mohli významovo hodiť.
-Po chvíli si môžeme všimnúť, že sa tam dajú doplniť názvy stromov.
+Po chvíli si môžeme všimnúť, že sa tam dajú doplniť názvy stromov. 
 
 Konkrétne:
 

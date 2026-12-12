@@ -1,1 +1,1 @@
-![](cesticky.svg){style="width:215mm}
+![](cesticky.svg){width="152mm"}

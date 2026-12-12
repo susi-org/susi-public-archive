@@ -5,11 +5,11 @@ Môžeme si všimnúť, že sa opakuje osem rôznych glyfov.
 
 - Štyri z nich sú veľmi jednoduché čiary:
 
-![](glyphs1.svg){style="width:10mm}
+![](glyphs1.svg){width="36mm"}
 
 - Zvyšné štyri sú kombináciou dvoch jednoduchých:
 
-![](glyphs2.svg){style="width:10mm}
+![](glyphs2.svg){width="42mm"}
 
 Základné čiary pripomínajú vlajkovú abecedu -- semafor.
 Keď ich preložíme, dostávame písmená R, D, L a U.

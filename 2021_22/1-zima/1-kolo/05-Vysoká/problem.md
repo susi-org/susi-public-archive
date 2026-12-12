@@ -1,1 +1,1 @@
-![](vysoka.svg){style="width:80mm}
+![](vysoka-pdf.svg){width="182mm"}

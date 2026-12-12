@@ -19,6 +19,6 @@ tak nám snáď napadne vytiahnuť mobil a vytáčať tie čísla. Ako ich tak v
 teda spájame za sebou idúce čísla, tak kreslíme písmená.
 $\num{71254}$ je písmeno P.
 
-![](signalna.svg){style="width:40mm}
+![](signalna.svg){width="100mm"}
 
 Nakreslíme si takto všetky výsledky a dostaneme riešenie **PRIEMYSEL**.

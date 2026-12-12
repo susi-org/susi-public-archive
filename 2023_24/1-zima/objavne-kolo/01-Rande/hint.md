@@ -1,7 +1,5 @@
 
-\tableofcontents
 
-\newpage
 
 ## Úvod
 
@@ -33,7 +31,7 @@ Medzi modernejšie značky patria lyžiarske (bežkárske) značky, cyklistické
 pravidlá ich používania sú však zložitejšie.
 
 
-![](znacky.svg){style="width:27mm}
+![](znacky.svg){width="170mm"}
 
 ## Orientačné mapy
 
@@ -41,7 +39,7 @@ Okrem turistických máp existujú aj špeciálne mapy pre orientačné športy.
 než obyčajné turistické mapy. Nachádza sa na nich veľa rôznych symbolov pre konkrétne terénne útvary, cesty, budovy,
 porast alebo vodu. Medzi najpoužívanejšie značky patria tieto:
 
-![](legenda.png){style="width:150mm}
+![](legenda.png){width="190mm"}
 
 ## Urbanizmus
 

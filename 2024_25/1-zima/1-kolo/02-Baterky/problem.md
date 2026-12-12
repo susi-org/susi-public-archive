@@ -1,1 +1,1 @@
-![](baterky.svg){style="width:95mm}
+![](baterky.svg){width="180mm"}

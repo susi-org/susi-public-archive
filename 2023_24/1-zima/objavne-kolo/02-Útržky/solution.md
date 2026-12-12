@@ -65,4 +65,4 @@ keďže žiadne písmeno hesla sa nenachádza na neskoršej pozícii než P.
 
 Podľa čísel na dielikoch teda prečítame **KOD PELIKAN**.
 
-![](vzorak_utrzky.svg){style="width:90mm}
+![](vzorak_utrzky.svg){width="130mm"}

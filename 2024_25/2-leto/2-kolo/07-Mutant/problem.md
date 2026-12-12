@@ -1,1 +1,1 @@
-![](mutant.svg){style="width:170mm}
+![](mutant.svg){width="165mm"}

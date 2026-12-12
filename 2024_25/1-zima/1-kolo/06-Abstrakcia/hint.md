@@ -1,6 +1,6 @@
 ### malý
 
-![](24-Z1-1-hint6-maly.png){style="width:40mm}
+![](24-Z1-1-hint6-maly.png){width="179mm"}
 
 V pomôcke nájdeš, ako s obrázkom vyššie získať z každého riadku jedno písmenko. Šifra nevyužíva Q a W.
 

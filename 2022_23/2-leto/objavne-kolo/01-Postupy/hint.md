@@ -18,14 +18,14 @@ Každá zo štyroch farieb obsahuje trinásť kariet
 s hodnotami $A$ (eso), $2$, $3$, $4$, $5$, $6$, $7$, $8$, $9$, $10$, $J$ (dolník/chlapec),
 $Q$ (kráľovná/dáma), $K$ (kráľ). Niekedy sa používajú s dvoma čiernymi a dvoma červenými žolíkmi.
 
-![](francuzke.png){style="width:50mm}
+![](francuzke.png){width="146mm"}
 
 ### Nemecké karty
 
 Nazývané tiež sedmové karty. Základný balíček obsahuje $32$ kariet.
 Každá zo štyroch farieb obsahuje $8$ kariet s hodnotami $VII$, $VIII$, $IX$, $X$, dolník, horník, kráľ, eso.
 
-![](nemecke.png){style="width:50mm}
+![](nemecke.png){width="140mm"}
 
 ### Tarotové karty
 
@@ -81,7 +81,7 @@ Najstaršie karty, ktoré sa zachovali do súčasnosti pochádzajú z $12$. a $1
 V roku $1939$ bol nájdený takmer úplný balíček tzv. _Mameluckých_ kariet.
 Ten pôvodne pozostával z $52$ kariet. Farbami boli pólové palice, mince,
 meče a poháre. Tie sa budú vyskytovať aj v neskorších obdobiach.
-Popri $10$ číslovaných kartách, obsahovala každá farba ešte kráľa,
+Popri $10$ číslovaných kartách, obsahovala každá farba ešte kráľa, 
 delegovaného kráľa a "poddelegáta".
 
 ### V Európe až po súčasnosť
@@ -132,11 +132,11 @@ Páry sú zoradené podľa tejto hodnoty, v prípade rovnosti rozhoduje najvyš�
 * $3$ karty: trojica rovnakej hodnoty (napr. $K\diamondsuit$, $K\clubsuit$, $K\spadesuit$).
 Trojice sú zoradené podľa tejto hodnoty.
 * $5$ kariet (zoradené od najnižšej po najvyššiu):
-1. _postupka_: ľubovoľných $5$ kariet po sebe idúcich hodnôt (nie v jednej farbe), poradie je určené najvyššou rôznou hodnotou karty, farby sa použijú len v prípade rovnosti,
-2. _flush_: ľubovoľných $5$ kariet rovnakej farby (nie v postupke), poradie je určené  najvyššou rôznou hodnotou karty, farby sa použijú len v prípade rovnosti,
-3. _full house_ (v Číne tiež _tekvica_): kombinácia trojice a dvojice, poradie je určené hodnotou trojice,
-4. _štvorica + iná karta_ (prezývané _King-kong_, _tiki_, alebo _bomba_): štvorica s ľubovoľnou inou kartou (samotná štvorica sa nedá vyložiť), poradie určuje hodnota štvorice,
-5. _postupka vo farbe_: kombinácia postupky a flush, poradie je určené rovnako ako pri postupke (t. j.  najvyššia rôzna hodnota karty), farba sa použije len v prípade rovnosti.
+	1. _postupka_: ľubovoľných $5$ kariet po sebe idúcich hodnôt (nie v jednej farbe), poradie je určené najvyššou rôznou hodnotou karty, farby sa použijú len v prípade rovnosti,
+	2. _flush_: ľubovoľných $5$ kariet rovnakej farby (nie v postupke), poradie je určené  najvyššou rôznou hodnotou karty, farby sa použijú len v prípade rovnosti,
+	3. _full house_ (v Číne tiež _tekvica_): kombinácia trojice a dvojice, poradie je určené hodnotou trojice,
+	4. _štvorica + iná karta_ (prezývané _King-kong_, _tiki_, alebo _bomba_): štvorica s ľubovoľnou inou kartou (samotná štvorica sa nedá vyložiť), poradie určuje hodnota štvorice,
+	5. _postupka vo farbe_: kombinácia postupky a flush, poradie je určené rovnako ako pri postupke (t. j.  najvyššia rôzna hodnota karty), farba sa použije len v prípade rovnosti.
 
 #### Priebeh hry
 
@@ -448,14 +448,14 @@ Hráči sa striedajú v ťahoch. Na ťahu môžu robiť akcie ako napríklad vyv
 
 Vyhrá buď hráč, ktorý životy všetkých protivníkových pokémonov zníži na nulu, alebo získa fixný počet Prize kariet od svojho protivníka.
 
-![](pokemon.png){style="width:50mm}
+![](pokemon.png){width="36mm"}
 
 
 ### Magic
 
 Najjednoduchším spôsobom, ako vyhrať hru Magic-u, je znížiť protivníkove životy z pôvodných $20$ na $0$. To sa dá dosiahnuť v prvom rade hraním rôznych príšeriek. Tie sú charakterizované hlavne dvoma číslami: útokom a životom. Prvé z nich určuje, koľko je v boji príšerka schopná životov ubrať, a druhé, koľko života má, a teda koľko útoku stačí na jej zničenie. Existuje množstvo komplikovanejších zaužívaných schopností, ktoré môžu príšerky mať, a efektov, ktoré môžu mať akčné karty.
 
-![](magic.png){style="width:50mm}
+![](magic.png){width="36mm"}
 
 ## Pravidlá hier
 
@@ -590,7 +590,7 @@ Výplň tvaru -- _úplná_, _šrafovaná_, alebo _prázdna_ (len obrys).
 
 Farba -- _červená_, _modrá_, alebo _zelená_.
 
-![](sety.png){style="width:120mm}
+![](sety.png){width="137mm"}
 
 #### Priebeh hry
 
@@ -599,7 +599,7 @@ Pred začiatkom hry sa doprostred stola rozloží $12$ kariet. Úlohou hráčov 
 * všetky tri karty majú danú vlastnosť rovnakú (napr. sú všetky modré),
 * každá karta má danú vlastnosť inú (napr. jedna obsahuje ovály, druhá obdĺžniky a tretia vlnky).
 
-![](sety2.png){style="width:50mm}
+![](sety2.png){width="109mm"}
 
 
 Ak hráč objaví set, vykríkne "Set!" a ukáže, ktoré tri karty podľa neho tvoria set. Tieto karty si potom vezme na svoju kôpku.

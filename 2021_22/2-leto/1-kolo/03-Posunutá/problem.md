@@ -1,1 +1,1 @@
-![](zmutovana.svg){style="width:112mm}
+![](zmutovana.svg){width="121mm"}

@@ -30,7 +30,7 @@ a čísla v bielych políčkach tvorili permutáciu prislúchajúcu
 danému písmenu abecedy.
 S týmito informáciami už dokážeme logboj celý jednoznačne doplniť:
 
-![](5-solution.svg){style="width:120mm}
+![](5-solution.svg){width="120mm"}
 
 *Napríklad prvý stĺpec s písmenom M potrebuje doplniť čísla
 1, 3 a 6, permutácia pre M je 3, 1, 2, 4,

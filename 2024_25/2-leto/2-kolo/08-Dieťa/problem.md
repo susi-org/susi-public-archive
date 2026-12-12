@@ -1,1 +1,1 @@
-![](dieta.png){style="width:180mm}
+![](dieta.png){width="163mm"}

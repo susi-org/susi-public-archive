@@ -1,1 +1,1 @@
-![](mikaela.svg){style="width:140mm}
+![](mikaela.svg){width="182mm"}

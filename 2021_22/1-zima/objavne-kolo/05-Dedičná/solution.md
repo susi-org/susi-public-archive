@@ -33,7 +33,7 @@ na jednej strane a (l, N, L, o, k, e, N, C)  na druhej. Každé písmeno sa prej
 a druhé písmeno je malé, alebo ak aj z druhej strany príde rovnaké písmeno.
 V tomto prípade má teda 5 možností písmeno k, pretože môže prísť veľké K zľava
 a ktorékoľvek z l, o, k, e sprava, alebo malé k zľava aj sprava, čo je dokopy 5 možností.
-Toto spravíme pre všetky zlomky
+Toto spravíme pre všetky zlomky 
 
 1. $\frac{5}{64}$ -- K (Kl, Ko, Ke, Kk, kk)
 2. $\frac{1}{4} = \frac{4}{16}$ -- O (dO, dO, mO, mO)

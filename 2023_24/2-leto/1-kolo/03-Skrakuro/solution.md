@@ -1,6 +1,6 @@
 Autori: Janči, Havoš
 
-![](skrakuro.svg){style="width:67mm}
+![](skrakuro.svg){width="115mm"}
 
 Šifra obsahuje nepravideľnú tabuľku s číslami v trojuholníkoch
 (podobnú logickej hre Kakuro),
@@ -18,7 +18,7 @@ Každý úsek je zároveň označený rovnakým číslom na začiatku a na konci
 to bude hodnota, ktorú musí mať súčet hodnôt písmeniek daného slova.
 Preto sa šifra volá skrakuro -- hráme naraz Scrabble a Kakuro.
 
-![](skrakuro_solution.svg){style="width:59mm}
+![](skrakuro_solution.svg){width="59mm"}
 
 Nakoniec použijeme čísla v zátvorkách.
 Majú hodnoty od 1 do 8 a každé sa vyskytuje práve raz,

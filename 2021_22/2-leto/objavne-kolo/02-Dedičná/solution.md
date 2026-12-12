@@ -18,6 +18,6 @@ vpisovaná pamiatka končiť na konci riadka, ďalšie písmená pokračujú v �
 
 Takto vyzerá vyplnená tabuľka:
 
-![](tabulka_riesenie.svg){style="width:50mm}
+![](tabulka_riesenie.svg){width="155mm"}
 
 Po vyplnení krížovky si už môžeme v podfarbených políčkach prečítať, že heslo je **NOVEMBER**.

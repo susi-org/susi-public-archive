@@ -1,1 +1,1 @@
-![](pizza.png){style="width:130mm}
+![](pizza.png){width="129mm"}

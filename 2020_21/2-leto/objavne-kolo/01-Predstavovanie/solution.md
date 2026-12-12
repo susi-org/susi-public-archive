@@ -3,7 +3,7 @@ Autor: Kika
 Video môžeme rozdeliť na dve sady videí. V prvej sade sú zvuk aj obraz od toho istého človeka.
 V druhej sade pochádza zvuk (hlas) zjavne od iného človeka ako video.
 
-Pozrime sa najprv na prvú sadu. Keď sa budeme pozorne dívať, tak si pri každom vedúcom suši všimneme číslo.
+Pozrime sa najprv na prvú sadu. Keď sa budeme pozorne dívať, tak si pri každom vedúcom suši všimneme číslo. 
 
 - Bubu -- 9
 - Dušan -- 1

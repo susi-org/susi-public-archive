@@ -1,1 +1,1 @@
-![](labyrint.jpg){style="width:92mm}
+![](labyrint.jpg){width="110mm"}

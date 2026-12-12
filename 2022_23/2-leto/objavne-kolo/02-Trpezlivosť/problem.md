@@ -1,1 +1,1 @@
-![](trpezlivost.png){style="width:110mm}
+![](trpezlivost.png){width="179mm"}

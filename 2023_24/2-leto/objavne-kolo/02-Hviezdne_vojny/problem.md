@@ -1,1 +1,1 @@
-![](HviezdneVojny.svg){style="width:215mm}
+![](HviezdneVojny-pdf.svg){width="190mm"}

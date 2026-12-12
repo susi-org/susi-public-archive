@@ -3,7 +3,7 @@
 Náhľad naopak určite ukáže správne slová. Začni zmeny, pritom pamätaj: slovné spojenia znejúce známo sú správne.
 Nakoniec nájdeš podozrivú podobnosť našej nápovedy so spojeniami. Heslo hľadaj práve pomocou tohto tipu.
 
-### velký
+### veľký
 
 Aby sme mohli mať svoj vlastný dom, tak sme sa rozhodli pre **búraciu pôžičku**. \
 Po dlhšej hádke sme napokon dospeli k **hlúpemu problému**, s ktorým sme boli všetci spokojní. \

@@ -14,4 +14,4 @@ V akej krajine pôsobila skupina obchodných cestujúcich, ktorí sa nazývali *
 
 Z akej krajiny pochádza liečiteľka drogovej závislosti Gloria Scott, o ktorej zložila pesničku kapela Red Hot Chili Peppers?
 
-![](mapa.svg){style="width:180mm}
+![](mapa.svg){width="176mm"}

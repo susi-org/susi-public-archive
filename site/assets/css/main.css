@@ -154,7 +154,6 @@ ul.files li { margin: .4rem 0; }
 .search { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 1.2rem; align-items: start; }
 .filterbox { position: sticky; top: .5rem; max-height: calc(100vh - 1rem); display: flex; flex-direction: column; }
 #filters { display: flex; flex-direction: column; gap: .8rem; padding: .6rem .9rem .9rem; margin: 0; overflow-y: auto; min-height: 0; }
-.filterbox h2.fhead { margin: 0 0 .3rem; font-size: 1.4rem; }
 #filters { padding: 0; gap: .3rem; }
 details.fgroup { margin: 0; }
 details.fgroup > summary.legend { font-weight: 700; padding: .3rem .7rem; }

@@ -1,0 +1,35 @@
+# Local preview of the website (README.md, "Lokálny náhľad cez Docker").
+#   docker compose up                    content → site → search → http://localhost:8080
+#                                        (each step reruns only if its inputs changed, see Makefile)
+#   PORT=8081 docker compose up          if port 8080 is taken
+#   docker compose run --rm preview make rebuild    force everything to be rebuilt
+#   docker compose --profile dev up dev  live-reloading Hugo server for templates/CSS; http://localhost:1313
+#   docker compose run --rm content      only generate site/content from the year folders
+x-common: &common
+  build: .
+  image: susi-archive
+  working_dir: /work
+  volumes:
+    - .:/work:z          # :z = SELinux label (Fedora, RHEL); ignored elsewhere
+  environment:
+    HOME: /tmp
+    PORT: "${PORT:-8080}"
+
+services:
+  preview:
+    <<: *common
+    ports:
+      - "${PORT:-8080}:${PORT:-8080}"
+    command: make preview
+
+  dev:
+    <<: *common
+    profiles: [dev]
+    ports:
+      - "1313:1313"
+    command: make serve
+
+  content:
+    <<: *common
+    profiles: [tools]
+    command: make content

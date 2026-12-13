@@ -6,7 +6,7 @@
 {{- /* overview of what the archive contains and what is missing (data/overview.json from tools/build_site.py) */ -}}
 {{ $o := hugo.Data.overview }}
 <h2 id="prehlad">Prehľad a chýbajúce časti</h2>
-<p>Počet šifier v kole a pod ním počet šifier, pri ktorých sú v archíve všetky nápovedy. Nápovedy plánujeme doplniť.</p>
+<p>Počet šifier v kole a pod ním počet šifier, pri ktorých sú v archíve všetky nápovedy.</p>
 <div class="tablewrap">
 <table class="overview">
 <thead>
@@ -30,8 +30,8 @@
   {{- end }}
   {{- end }}
   <td>{{ if or .issues .roundIssues }}<ul class="issues">
-    {{- range .roundIssues }}<li><a href="{{ .url | relURL }}">{{ .where }}</a>: {{ .issue }}</li>{{ end }}
-    {{- range .issues }}<li><a href="{{ .url | relURL }}">{{ .where }} {{ .title }}</a>: {{ delimit .issues " " }}</li>{{ end }}
+    {{- range .roundIssues }}<li><a href="{{ .url | relURL }}">{{ .where }}</a>: {{ .issue | safeHTML }}</li>{{ end }}
+    {{- range .issues }}<li><a href="{{ .url | relURL }}">{{ .where }} {{ .title }}</a>: {{ delimit .issues " " | safeHTML }}</li>{{ end }}
   </ul>{{ else }}<span class="muted">–</span>{{ end }}</td></tr>
 {{- end }}
 </tbody></table>

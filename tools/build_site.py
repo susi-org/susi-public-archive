@@ -39,8 +39,8 @@ PARTS = {"1-zima": ("zima", "Zimná časť", 1), "2-leto": ("leto", "Letná čas
 ROUNDS = {  # folder → (slug, name, order, number in the PDF/results file names is taken from the folder)
     "1-kolo": ("1-kolo", "1. kolo"),
     "2-kolo": ("2-kolo", "2. kolo"),
-    "3-kolo": ("3-kolo", "3. kolo"),
     "objavne-kolo": ("objavne-kolo", "Objavné kolo"),
+    "3-kolo": ("3-kolo", "3. kolo"),  # only 2022/23 summer, after its objavné kolo (also the column order)
 }
 # number of the round in the PDF and results file names (2022/23 summer: objavné kolo was the 2nd round)
 PICTURE_EXTS = {".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp"}
@@ -131,6 +131,18 @@ def problem_hints(entry, common_url):
     return hints, missing, [t for t, md in hints if PICTURE_NOTE in md]
 
 
+LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+
+def issue_html(text):
+    """an issue may contain markdown links [text](url)"""
+    return LINK.sub(r'<a href="\2">\1</a>', html.escape(text, quote=False))
+
+
+def issue_text(text):
+    return LINK.sub(r"\1", text)
+
+
 def log(msg):
     print(msg, file=sys.stderr, flush=True)
 
@@ -206,7 +218,7 @@ def build():
                 cell = {"url": rinfo["url"], "problems": 0, "noHints": 0, "partHints": 0, "issues": 0}
                 yrow["cells"][f"{part_slug} {rslug}"] = cell
                 for i in rinfo["issues"]:
-                    yrow["roundIssues"].append({"where": rtitle, "url": rinfo["url"], "issue": i})
+                    yrow["roundIssues"].append({"where": rtitle, "url": rinfo["url"], "issue": issue_html(i)})
                 log(f"  {year} {rtitle}")
 
                 for prob in sorted(d for d in rdir.iterdir() if d.is_dir()):
@@ -236,7 +248,7 @@ def build():
 
                     body = ['<section class="statement" data-pagefind-weight="2">',
                             pandoc(texts["problem"], "z-"), "</section>"]
-                    body.append('<section class="hints"><h2>Nápovedy</h2>')
+                    body.append('<section class="hints">')
                     for i, (head, md) in enumerate(hints):
                         body.append(f'<details class="hint"><summary>{html.escape(head)}'
                                     f'</summary>{pandoc(md, f"n{i}-")}</details>')
@@ -255,9 +267,9 @@ def build():
                         issues.append("Autor riešenia nie je známy.")
                     if issues:
                         body.insert(0, '<aside class="issues" data-pagefind-ignore><b>Chýbajúce časti a iné problémy:</b><ul>'
-                                    + "".join(f"<li>{html.escape(i)}</li>" for i in issues) + "</ul></aside>")
+                                    + "".join(f"<li>{issue_html(i)}</li>" for i in issues) + "</ul></aside>")
                         yrow["issues"].append({"where": f"{rtitle}, {number}.", "title": title, "url": url,
-                                               "issues": issues})
+                                               "issues": [issue_html(i) for i in issues]})
                         cell["issues"] += 1
                     cell["problems"] += 1
                     cell["noHints"] += len(missing) == 2
@@ -277,7 +289,7 @@ def build():
                         "categories": pm.get("categories") or [],
                         "points": pm.get("points"), "authors": authors, "types": types,
                         "hasHints": bool(hints), "hintsComplete": not missing and not no_picture,
-                        "issues": issues,
+                        "issues": [issue_text(i) for i in issues],
                         "pdfProblems": pdfs["problems"], "pdfSolutions": pdfs["solutions"],
                         "sort": f"{yi:02d}{part_no}{ri}{number:02d}",
                         # search page without a query: newest round first, problems of a round in order

@@ -1,0 +1,33 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Lampy
+  small: Každá žiarovka buď svieti alebo nesvieti. Žiarovky sa neosvetľujú navzájom, ale osvetlené sú všetky biele políčka. Heslo získaš, keď zistíš, ktorá žiarovka svieti a ktorá nesvieti.
+  big: Žiarovky svietia do 4 strán až kým nezasiahnu sivé políčko, teda stenu. Podobne, čísla označujú počet svietiacich žiaroviek v 4 susedných políčkach. Koľko je žiaroviek v riadku? Každá buď svieti, alebo nesvieti...
+2:
+  title: Weirdle
+  small: Skúsil si zadať rovnaké slovo dvakrát po sebe? A čo tak opakovane striedať zopár slov? Alebo zadávať podobné slová? Význam žltej a zelenej je podobný, ako v hre Wordle. Určite si si však všimol, že jedno písmeno môže byť na rovnakom mieste niekedy zelené, a niekedy nie. Od čoho to teda závisí?
+  big: |-
+    Šifra by sa dala vyriešiť iba z tohoto:
+
+    ![](hint-weirdle-velky-1.png){width="40mm"}
+
+    Šifra sa nedá vyriešiť iba z tohoto:
+
+    ![](hint-weirdle-velky-2.png){width="40mm"}
+3:
+  title: Plazivka
+  small: |-
+    Ohrada sa stavia tak, aby čísla v mriežke označovali, koľko kusov ohrady vedie bezprostredne popri nich. Ohrada musí uzavrieť jednu súvislú oblasť.
+
+    ![](plazivka-maly-hint.png){width="160mm"}
+  big: Čísla vieš premeniť na písmená a písmená vieš premeniť na čísla. Ktoré písmená sú v dvojitom políčku, a ktoré nie? Ak si nie si istý poradím slov v tajničke, pozri do pomôcky.
+4:
+  title: Textovka
+  small: Krstné mená, ktoré sa nachádzajú vo vetách využijeme až na konci. Okrem nich sú v šifre porozhadzované aj nejaké podozrivé slovné spojenia, ktoré treba zmeniť tak, aby sme dostali tematickejšie zadanie. Predstav si ho graficky. Pomôže ti vlastnosť, ktorú majú riadky spoločnú.
+  big: Vyrieš sudoku a podľa cifry vyber toľké písmeno.
+5:
+  title: Makro
+  small: V šifre sa používa 24-písmenná abeceda. Každé písmeno z nej sa nachádza niekde na obvode tabuľky. Písmená pri konkrétnom riadku alebo stĺpci nie sú náhodné, vieme podľa nich doplniť biele políčka. Po vyplnení všetkých (aj sivých) políčok využi šípky na získanie hesla. Teraz použijeme inú štvoricu políčok, než sú tie biele.
+  big: Vyriešená šifra má v každom riadku aj stĺpci každé číslo raz. Keď sa potom pozrieme na posledný stĺpec zdola nahor, dostaneme A, zhora nadol dostaneme Z. Čím sú zaujímavé dvojice písmen oproti sebe? Písmená ignorujú zašedené políčka. Šípky určujú poradie písmen hesla, aj z ktorej štvorice písmená dostaneme.

@@ -1,0 +1,32 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Nákupné zoznamy
+  small: null
+  common: true
+  big: |-
+    Každý z aké kamarátov sa rozhodol jeden deň navariť.\
+    Napísal preto suroviny potrebné na prípravu svojho jedla jedlo.\
+    Jedlo, ktoré si vybrali, sa hodí k ich navaril krstnému menu.\
+    Nastala Stanislav však chyba, a každému niečo ostalo.
+2:
+  title: Kulinárska cesta
+  small: null
+  common: true
+  big: Kadiaľ sme išli počas cesty okrem miest? Hľadané názvy sú aj kulinárske, a nachádza sa to v spomenutých potravinách. Dôležité na dokončenie šifry je všimnúť si, kto sa k nám na ktorej zastávke, v ktorom meste, pridal. Zistite ich skutočné mená.
+3:
+  title: Proces
+  small: null
+  common: true
+  big: Všetko sa začína v jednej základnej surovine. Dá sa z nej dostať veľa vecí s množstvom chutí, treba len vedieť, ako to vyrobiť. Ide o jeden z najčastejších produktov, nájdeme ho aj vo veľkom množstve jedál, a s výrobkami z neho sa stretávame každodenne, aj keď niektorí na jeho zložky môžu mať alergiu alebo intoleranciu. V obchode majú často samostatný regál a väčšina produktov je v základnej podobe jednej špecifickej farby.
+4:
+  title: Menu
+  small: null
+  common: true
+  big: '![](image1.png){width="160mm"}'
+5:
+  title: Objednávky
+  small: null
+  common: true
+  big: To sú mi ale chutnučké poháriky... Starodávny mýtus hovorí o ich usporiadaní. A určite si všimnete, že ono rozmiestnenie nápadne pripomína... Ako sa tomu... No... Mám to na jazyku...

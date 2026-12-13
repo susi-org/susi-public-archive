@@ -1,0 +1,45 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Rob rob robotník
+  small: Tieto vety znejú zvláštne, zložito, nedali by sa napísať jednoduchšie? Už som ich určite počul aspoň stokrát, ale bolo to hrozne dávno, keď som bol malý. Keby si mi dal aspoň prvé písmená z nich, hneď by som mal hotovo.
+  big: |-
+    \- Kto pozná nejakú pesničku alebo riekanku?\
+    - Ja, ja! Aha: "Voda z atmosféry kondenzuje a podlieha vplyvu gravitácie, voda z atmosféry kondenzuje a podlieha vplyvu gravitácie, iba tečie, neuvádzaj, osoba, ku ktorej prechovávam náklonnosť, vchod do domu do nepriechodného stavu."\
+    - Tak to bude "Prší, prší".
+2:
+  title: Šach
+  small: Biely hráč je na ťahu a potrebuje od Vás malú pomôcku. Poraďte mu, čo má spraviť.
+  big: Úlohu vyriešte vypisovaním možností. Kráľ sa vie hýbať len ôsmimi smermi. Nerozmýšľajte zbytočne do budúcna. Aj Vám sa zíde (malá) pomôcka.
+3:
+  title: Skrakuro
+  small: Scrabble spočíva v umiestňovaní písmeniek tak, aby tvorili zmysluplné slová. Princípom kakura je umiestniť čísla tak, aby v každom riadku a stĺpci bol požadovaný súčet.
+  big: Do tabuľky doplňte slová podľa indícií. Potom Vám stačí prečítať písmená tajničky.
+4:
+  title: GL HF
+  small: Hľadaj Heslo, Limitovaný Bezosporne Budeš Charakteristickým Názvoslovím. Odpoveď Formulujú Ne Napísané.
+  big: Chémia.
+5:
+  title: Štvorčeky
+  small: '![](hint1.svg){width="80mm"}'
+  big: '![](hint2.svg){width="80mm"}'
+6:
+  title: BINGO!
+  small: V bingu je najdôležitejšie začať so správnou tabuľkou, tak sa pozorne pozrite ako vyzerá tá v šifre. Losovanie je najzaujímavejšie na začiatku, kým niekto dostane prvé bingo. Vyznačte si písmená zo začiatku, a pozrite sa čo majú spoločné.
+  big: Každé slovo má 4 písmená. Vyškrtávaš ich postupne v pomôcke. Pri každom bingu si vezmi písmenko podľa toho, ktorú päticu máš celú vyškrtanú.
+7:
+  title: Tabuľka s krajinami
+  small: |-
+    \- Haló, haló, ako ďaleko sú vaše trojky od seba?\
+    - Haló, haló, u nás je to rovnako.\
+    - Výborne, tak teraz už viem, ako doplniť náš riadok.\
+    - A čo potom, s tými spodnými?\
+    - Tie netreba vypĺňať celé, už ste to raz spravili.
+  big: |-
+    Na doplnenie prvých 26 riadkov tabuľky potrebujete využiť najprv dvoj- a trojčíslia k jednotlivým štátom, tie si viete vygoogliť. Potom si stačí uvedomiť, že to, čo naznačujú pravítka, platí vo všetkých riadkoch tabuľky.\
+    Spodných 7 riadkov sa dopĺňa ťažko, ale prezradíme vám, že neexistujú iné možnosti, ako prvých 26. Z toho, ktorú použijeme potom berieme heslo.
+8:
+  title: ohne, noty, Elsa, klen, tisy
+  small: Názov šifry je \"sifra\". S druhým krokom ti pomôžu počty písmen, s prývm krokom fakt, že \"telo\", "nami", "Rudo" a "kord" nie sú použiteľné v tejto šifre.
+  big: Existujú dve písmená, z ktorých sa v každom slove nachádza práve jedno. Keď zistíš, čo majú spoločné, pozri sa v danom kontexte aj na zvyšné písmená v slove. V druhom kroku je dôležité, že niektoré písmená nepoužívame.

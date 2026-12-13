@@ -1,0 +1,38 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Nápovedy
+  small: toto není blbé, to ty šiši... koko(s)
+  big: Každý riadok napovedá jedno slovo. Pri hľadaní slov ti môže pomôcť istý vzor, ktorý si môžeš všimnúť už aj v malej nápovede. To, čo je na ňom zaujímavé, potom použi aj na získanie písmen.
+2:
+  title: Rozcvička
+  small: Skús v šifrovacej pomôcke nájsť niečo, čo ti pomôže preložiť rôzne časti panáčikov na písmenká.
+  big: |-
+    ![](hint_2.svg){width="160mm"}
+
+    Niektorým panáčikom niečo chýba, bude teda chýbať aj časť tajničky, ktorú máš odovzdať.
+3:
+  title: Chyba prekladu
+  small: Čo bolo pred prekladom? Prečítaj si jednotlivé slová nahlas. Aký iný význam, než ako slová, by mohli mať? Nezabudni nakoniec využiť vyznačené slová a písmená.
+  big: Prelož jednotlivé vety do angličtiny a čítaj nahlas. Slová, ktoré hľadáš nedostaneš priamo prekladom, dostaneš však to, čím sú dané slová reprezentované. Pred čítaním hesla sa zamysli nad podčiarknutými slovami a pozíciami v nich vyznačených písmen.
+4:
+  title: Dierny štítok
+  small: Najprv vyrieš maľovanú krížovku. Koľko je v jednotlivých riadkoch prázdnych políčok? Vidíš nejakú súvislosť s číslami napravo od krížovky?
+  big: V šifre máme 26 stĺpcov, ako je aj písmen v abecede. Skús z písmen vytvoriť slová. V niektorých slovách sa písmená opakujú. Výsledok šifry je jedno slovo, ktoré napovedajú poskladané slová.
+5:
+  title: Poetická
+  small: Po prečítaní tohto návodu, netreba dávať šifru pod vodu. Keď túto šifru uvidel dikobraz, napísal si popisy pod obraz. Popis rozdelil na diely, potom z nich vyškrtol rozdiely.
+  big: Pomenuj, čo vidíš na obrázkoch. Výsledné popisy by mali byť zložené z dvoch na seba sa podobajúcich častí. Keď na to, čo majú obe časti spoločné použiješ zlomky, dostaneš písmená hesla.
+6:
+  title: Glyphs
+  small: Niektoré glyfy sú jednoduché, iné trošku menej. Základných tvarov je v šifre málo, menej ako rôznych glyfov.
+  big: Existuje 8 rôznych glyfov, ako vyzerajú? Vie ti s tým niečo pomôcť? Nezabudni tiež, že glyph je glyf po anglicky. Zaujímavé je aj to, že v každom riadku je párny počet glyfov a sú akoby podvojičkované. Tu sa ti zíde opäť rovnaká pomoc.
+7:
+  title: Zámena
+  small: Vyhláskovaná správa nedáva zmysel. Na to, aby dávala zmysel, by bolo fajn pomeniť jej písmenká. Koľko nápovied má kľúč? Tajnička napovedá na to isté, ako kľúč.
+  big: Bravo, šifru si už skoro vyriešil. Alfou a omegou bolo prísť na to, že kľúčov je 13 preto, aby každý spojil dve veci. Keď už použitím kľúča písmená zmeníme, dostaneme tajničku.
+8:
+  title: Pole
+  small: Niektoré slová sa v texte nachádzajú podozrivo veľakrát. Občas sú aj skryté medzi inými. Dôležité je tiež, že tieto slová po nás niečo chcú. Keď spravíš všetky tieto veci, a dostaneš upratané pole (v ktorom sú iba písmenká), koniec textu ti poradí, ako šifru dokončiť.
+  big: Každé písmenko má rovnakú šírku, aby sme ich vedeli pekne usporiadať pod seba. Na to musíš najprv urobiť drobné úpravy v počte písmeniek, a po odsadení dostaneš použiteľnú osemsmerovku ktorá obsahuje iba písmená.

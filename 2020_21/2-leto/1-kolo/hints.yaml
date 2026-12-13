@@ -1,0 +1,31 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: 4smerovka
+  small: Slová, ktoré máš nájsť tvoria hada.
+  big: Písmená, ktorých sa zľakol sú tie, cez ktoré už neprešiel.
+2:
+  title: Jedlo
+  small: Zamerajte sa na tvar ingrediencií
+  big: Niektoré jedlá sú guľaté, iné sú dlhé.
+3:
+  title: Dva v jednom
+  small: V tabuľke sú čísla aj nejaké symboly, možno by to chcelo rozdeliť ich do dvoch tabuliek. Farebné políčka označujú tajničku.
+  big: Správne poradie je ☿, ♀, ⊕, ♂, ♃, ♄, ⛢, ♆. Od roku 2006 ♇ k zvyšným oficiálne nepatrí.
+4:
+  title: Pexeso
+  small: Pexeso je hra o hľadaní dvojíc. Keď hráč nájde nejakú dvojicu, vezme si ju. Niektoré zvislé slová môžu napovedať.
+  big: V prvom a poslednom stĺpci sú ukryté slová, ktoré pomôžu. Nezabudnite si vziať každý nájdený pár a riadiť sa týmito slovami.
+5:
+  title: Mapa Európy
+  small: Poradie známych farieb je rovnaké pre každú krajinu.
+  big: 1 farba = 1 písmeno z názvu krajiny
+6:
+  title: Manuálna
+  small: Namaž trochu mozgové prevody. Vždy sa pozeráme v smere jazdy!
+  big: Pozorne sleduj pohyb ruky. Nespúšťaj ruku z páky.
+7:
+  title: Krylogie
+  small: 'Tá to ú b-žas ná ##-šif ra b-fun gu je a si tak #b-to = žifot'
+  big: '#maratvevane'

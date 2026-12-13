@@ -1,0 +1,26 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Minecraft
+  small: Sleduj kade hráč vo videu chodí
+  big: Treba si všímať trasu hráča vo videu, a správne naorientovať, kde je hore
+2:
+  title: Browsovanie po stránke
+  small: Sleduj kurzor a počúvaj.
+  big: Zhodujú sa niekedy slová, ktoré počuješ a na ktorých je kurzor?
+3:
+  title: Farba
+  small: Pozrite sa na farbu Suši.
+  big: Nie je červená ako červená. Ktorá červená je tá pravá?
+4:
+  title: Suši suši
+  small: Hľadajte šifrovacie pomôcky.
+  big: |-
+    Vidíte niečo, čo sa podobá na veci zo šifrovacích pomôcok?
+    Sústreďte sa na anomálie.
+    Riešenie má 5 písmen.
+5:
+  title: Pravdivá
+  small: Táto šifra nie je jediné miesto, kde sa viete dozvedieť pravdivé veci o Suši.
+  big: Existuje ešte jeden text, ktorý sa na tento nápadne podobá. V čom sú iné a v čom, naopak, rovnaké?

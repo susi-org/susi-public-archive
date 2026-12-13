@@ -1,0 +1,43 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Rázcestník
+  small: Táto šifra sa ti bude ľahšie riešiť na štvorčekovom papieri.
+  big: Zadanie naznačuje smery, skús ich nasledovať pri každom slove rovnako dlho. Každý riadok je jedno písmeno.
+2:
+  title: Piškvorky
+  small: Zameraj sa na samotné ťahy. Tie závisia len na tom, čo a kam hráč umiestnil. Hlavne samotná hracia plocha vie pomôcť identifikovať, ako na to.
+  big: Samotný záznam hry je vlastne len postupnosť ťahov. My by sme sa však radi dopracovali k nejakému slovu, či slovám. Z čoho sú tie zložené? Vedeli by sme niekde nájsť nejaký spôsob ako prevádzať medzi ťahmi a písmenami? Veľa takýchto spôsobov je napríklad v šifrovacej pomôcke.
+3:
+  title: Krátka
+  small: |-
+    Niektoré slová by sa dali zadať aj inak, no potom by v riešení neboli vybraté správne písmenká.
+    Napríklad:
+    Staromestský nezastavaný priestor
+    Square, Náměstí, Platz
+    Monotónnym hýbaním dokreslená
+  big: Asi nie je úplne jednoduché správne pomenovať jednotlivé slovné spojenia. Určite to však bude jednoduchšie, keď bude ich význam sedieť nielen na popis, ale aj na zjednodušené pomenovania. V skratke, začnite pekne od začiatku a zistite, čo majú veci z prvej nápovedy spoločné s vecami zo šifry.
+4:
+  title: Obrázková
+  small: '![](obrazkovahint1.svg){width="112mm"}'
+  big: Pomenovania obrázkov sú krátke, aby sa za ne zmestila druhá časť. Tú nájdete tak, aby dokopy tvorili pomenovanie na mieste, kde leží obrázok. Pri jednom obrázku dáva táto časť dokonca zmysluplné slovo, čo bude odpoveď. Pomôže nám aj prvý hint, z ktorého sa dozvedáme kde sú miesta, o ktorých hovoríme, pričom zadanie je len odzoomovaný hint.
+5:
+  title: Megasmerovka
+  small: |-
+    Dvanásť dní čo postupne v strede skrývajú písmeno.
+    Dvadsaťpäť ľudí v štvorcoch, ktorými píšu zvláštne písmo.
+    Osem (deväť) miest ktoré v skratke načrtnú ti heslo.
+  big: Písmenká zo stredu vyberaj podľa poradia v kalendári. Spomínané slová potom nájdeš tak, že sú pekne uložené do mriežky. Tú však treba rozdeliť na menšie mriežky, aby sa dali prečítať zakódované písmenká. Tie ti prezradia, aké skratky máš v šifre vyznačiť, aby sa dalo prečítať výsledné slovo. To má písmenká oveľa väčšie, ako sú tie v 8-smerovke.
+6:
+  title: 2.1.2.6
+  small: Na to, aby si vyriešil šifru nepotrebuješ nič špeciálne, postačí ti naša stránka. Nič iné k tomu nepotrebuješ. Nevieš riešenie? Tak nejaké nájdi!
+  big: Je už zimná časť druhého ročníka Suši, a vedúci sa stále nepoučili. Šifry nazývajú tak, že to nič nehovorí. Informácia v názve tejto šifry nie je ničím prevratným, popisuje to, čo o šifre vieme aj pred tým, ako sa na ňu pozrieme!
+7:
+  title: Maroš v škôlke
+  small: Uršuľa by rada vedela, aké písmenko si zobrali deti, s ktorými sa rozpráva. Má to však s nimi veľmi náročné. Napriek tomu, že väčšina z nich je v škôlke už veľa rokov, často sa nevedia dohodnúť. Napriek tomu, že majú rozdelené, kto sa na čo zameriava. Asi sa bude musieť znova posťažovať svojmu predchodcovi vo funkcii učiteľa, Jánovi-Claudiusovi.
+  big: Rozsah a rozčlenenie šifry naznačujú, že na vyriešenie šifry budeme musieť urobiť viacero krokov. Prvá časť nás zoznámi so šifrou a vymenuje nám zúčastnené osoby. Môžeme si ich tu pekne spočítať a zamyslieť sa, o akú skupinu detí ide. Pomôcť nám môžu ich zamerania. V druhej časti, keď už vieme, o čo ide, nebude problém si deti zoradiť podľa pokynov učiteľky. V ďalšej časti zistíme, akú techniku použijeme na vytvorenie hesla, a štvrtá je veľmi podstatná, lebo nám ešte napovie, čo majú deti spoločné a čoho sú súčasťou, ak sme na to ešte neprišli. No a v poslednej časti, kde je opäť dialóg, nám ostáva už len získať samotné heslo a vidíme, že Uršuľa jeho súčasťou nebude.
+8:
+  title: Pridlhá krížovka
+  small: Keď nejde krížovku vyplniť normálne, treba tam slová napchať inak. Veď na čo sú len v tabuľke tie čiarky? Zvislo nie sú, lebo výrazy nestoja na jednom slove, ale na dvoch. Za to ich vieme aspoň rovno doplniť.
+  big: Všimnite si počet písmen v nápovedách, ktoré viete pomenovať. Malo by z toho byť jasné, že jedno písmeno potrebujeme dostať do viacerých políčok. Do koľkých? Do jedného až štyroch... Malo by to byť tak, aby sa dvojice slov vodorovne zhodovali, okrem počtu políčok pre jednotlivé písmenká. V hesle sa nám zase písmenká podelia podľa bodiek.

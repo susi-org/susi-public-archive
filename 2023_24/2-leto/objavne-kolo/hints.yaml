@@ -1,0 +1,30 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Akvárium
+  small: null
+  common: true
+  big: Najprv prídite na to, ako dané nápovedy súvisia s vesmírom. Popisované objekty sú v každej nápovede skryté ešte druhým spôsobom. Pozícia tejto druhej skrýše vám umožní vybrať písmená. Ak si stále neviete rady, pomôžu vám počty slov v nápovede.
+2:
+  title: Hviezdne vojny
+  small: null
+  common: true
+  big: |-
+    Logická úloha Star Battle spočíva v správnom umiestnení hviezd do mriežky. V každom riadku, stĺpci aj vyznačenej oblasti musí byť práve jedna hviezda, a hviezdy nemôžu susediť ani diagonálne. Rozloženie hviezd, ktoré spĺňa tieto podmienky, je jednoznačné.\
+    Čo má vyriešený Star Battle spoločné s pozadím zadania? Ako asi súvisia s gréckymi písmenami? Na zodpovedanie tejto otázky, budete musieť zistiť, čo je na jednotlivých obrázkoch. Na samom konci už len prečítate písmená, ktoré sú navyše.
+3:
+  title: Zahmlené spomienky
+  small: null
+  common: true
+  big: Do kalendára vpíšte názvy ohviezdičkovaných objektov. Začiatok máte vyznačený. Zvyšné fotky majú spoločné dve veci \-- miesto zverejnenia a marec. Marec Vám však nič nepomôže, pretože budete potrebovať presný deň. Nakoniec sa Vám zíde vyplnený kalendár.
+4:
+  title: Typická
+  small: null
+  common: true
+  big: Ak Vám po nakreslení nevyšlo zmysluplné slovo, nevadí, písmená "medzitajničky" majú iný význam. Ich počet tiež nie je na zahodenie. Heslo získate využitím šifrovacej pomôcky.
+5:
+  title: Diera do sveta
+  small: null
+  common: true
+  big: Ak nespoznávate ľudí na obrázkoch, pomôže Vám fakt, že ich mená začínajú písmenami A až H. Týchto ľudí budete musieť nájsť na mape. Na akej, to vám poradia tvary obrázkov. Potom už len pospájate písmená.

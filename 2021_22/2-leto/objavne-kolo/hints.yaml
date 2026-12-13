@@ -1,0 +1,28 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Fonetická
+  small: null
+  common: true
+  big: 'No našli ste už ten zámok od ktorého kľúč hľadáte? Ujo Vlaktibrada z Trenčína odporúča nápisy preložiť opačným spôsobom ako sú a možno Vás to nejakými cestičkami dovedie na správne miesta. Alebo pre nenáročných: ak chcete poklad, nasledujte dúhu.'
+2:
+  title: Dedičná
+  small: null
+  common: true
+  big: Tvar, ktorý tvoria šedé políčka je známy po celom svete a medzi generáciami. Keď pri vyplňovaní prídeš priskoro na koniec, pokračuj hneď v smere šípky.
+3:
+  title: Množinová
+  small: null
+  common: true
+  big: Každé písmeno značí jednu lokalitu. Na týchto lokalitách nájdeme rímske pamiatky. Pomocou podmienok (1 až 8) priraď lokality k písmenám. Riešenie získaš z názvov týchto lokalít.
+4:
+  title: Nehybná
+  small: null
+  common: true
+  big: Aj keď sa nikto z nich nehýbe, reč ich tela nám toho povie veľa. A ak niekoho nevieš nájsť, pomôže, ak pri hľadaní použiješ slovo, ktoré označuje typ pamiatky, o ktorú ide.
+5:
+  title: Povestná krížovka
+  small: null
+  common: true
+  big: V príbehoch je každá z dvojíc medzi sebou nejakým spôsobom prepojená. Teraz si k sebe musia nájsť cestu, často kľukatú. Je dobré spomenúť si na názov pamiatky a to aj vtedy, keď sa na ceste objaví číslo.

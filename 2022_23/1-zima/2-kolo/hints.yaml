@@ -1,0 +1,60 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Osemsmerovka
+  small: V tejto osemsmerovke vyjde tajnička zo slov, ktoré vyškrtáš. Pozri sa na ich rozmiestnenie v tabuľke.
+  big: V slovách v osemsmerovke sa skrývajú čísla, každé číslo vo viacerých slovách. Keď ich nájdeš, pozri sa postupne na každé číslo zvlášť.
+2:
+  title: (Ne)viditeľné písmenká
+  small: Viď pomôcka.
+  big: '![](neviditelne-pismenka-hint.svg){width="160mm"}'
+3:
+  title: Perlová
+  small: |-
+    Prečítaj podčiarknuté písmená na hlavnej trase od štartu po cieľ. Nájsť ti ju môžu pomôcť nasledujúce triky:
+
+    - Výsledkom je jedna uzavretá lomená čiara. Musí prechádzať všetkými perlami, ale nie nutne všetkými mrežovými bodmi.
+      - Všetky časti čiary sa musia niekedy spojiť dohromady. Daj si teda pozor, nech neoddelíš časť čiary do samostatnej slučky.
+    - Pamätaj na to, že čiara musí zatočiť tesne pred alebo po prejdení bielou perlou. Ak teda ležia tri biele perly v rade, čiara nimi nemôže prejsť tesne za sebou.
+      - Hlavolam má práve jedno riešenie. Ak sa ti zdá, že je viac možností, pozri sa, či náhodou niekde nemáš bielu perlu, pri ktorej oboch koncoch čiara nezatáča.
+    - Zameraj sa na čierne perly: každá čierna perla tvorí roh, teda z nej čiara vychádza v jednom vodorovnom a jednom zvislom smere. Ak čierna perla leží blízko okraja alebo inej čiary, vieme, že z nej musí čiara viesť opačným smerom.
+      - Pred aj po prejdení čiernou perlou musí čiara ísť rovno - ak teda dve čierne perly ležia tesne vedľa seba, čiara medzi nimi nemôže ísť priamo.
+  big: Ktoré podčiarknuté písmená sa dajú prejsť po ceste od štartu do cieľa bez prejdenia jedným políčkom dvakrát? Existuje práve jedno poradie ako ich prejsť. Iný pohľad ako sa na toto dá pozrieť je, že všetky ostatné podčiarknuté políčka sú buď v slepých uličkách alebo mimo bludiska.
+4:
+  title: Snímky
+  small: Kedy sme mohli tieto snímky vidieť?
+  big: Slovo snímky znamená viac ako len obrázky, na ktoré sa pozeráte. Každý obrázok predstavuje, niečo, čo ste už mohli vidieť, najmä ak patríte k mladším ročníkom. Nakoniec preveďte čísla na písmenká.
+5:
+  title: Hádanka
+  small: |-
+    Správny kód obsahuje zápor, môže hoc\' aj dvojitý\
+    Správny kód neobsahuje apostrof\
+    Správny kód obsahuje jednu z vecí, slovo klad alebo jeho opak\
+    Správny kód obsahuje číslo, napríklad nula, bez toho to nie je dobrý kód\
+    Správny kód nemá pod sebou ďalší riadok
+
+    *Riešením tohto zadania je slovo kotva.*
+  big: Dané vlastnosti sú v niektorých odrážkach splnené a v niektorých nie. Koľko odrážok je v šifre?
+6:
+  title: Mimozemská
+  small: |-
+    Pri obdobnom výskume na planéte lambda-2 systému Alfa Centauri vedci spozorovali takéto vzťahy:\
+    kapajed → spík\
+    spík → tomegatvor\
+    tomegatvor → hátau\
+    hátau → narót\
+    narót → árafín\
+    árafín → kapajed
+  big: 'Pri skúmaní ekosystémov treba postupovať nasledovne: Identifikovať a pomenovať druhy na základe ich sluchových schopností. Nezabudnite využiť zoologické pomôcky. Určenie, ktorý druh sa zhoduje s touto schopnosťou a je teda prirodzenou korisťou. To zakreslíme čiarami do mapy ako vzťahy. Geografická a priestorová analýza reťazcov.'
+7:
+  title: Egyptská
+  small: A idz, znova aplikuj medzikrok asociáciami.
+  big: |-
+    Najprv vyrieš každý papierik samostatne a potom celú šifru.\
+
+    ![](susi-22-23-Z2-7-hint2.svg){width="108mm"}
+8:
+  title: Bonsaj
+  small: '![](bonsajHint.png){width="62mm"}'
+  big: Kto pracuje vo vláde, musí mať prehľad, kde sa nachádzajú budovy či pozemky, o ktoré sa stará. Keď si ich k sebe šéf pripojí, vezme si na pomoc pomôcku.

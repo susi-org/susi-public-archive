@@ -7,6 +7,7 @@
   <p class="muted">Koniec kola: {{ time.Format "2. 1. 2006" .Params.deadline }}</p>
   <p class="buttons"><a class="button" href="{{ .Params.pdfProblems | relURL }}">Zadania (PDF)</a>
      <a class="button" href="{{ .Params.pdfSolutions | relURL }}">Riešenia (PDF)</a>
+     {{ with .Params.smallHint }}<a class="button secondary" href="{{ . | relURL }}">Malá nápoveda</a>{{ end }}
      {{ with .Params.results }}<a class="button secondary" href="{{ . | relURL }}">Výsledky</a>{{ end }}</p>
   <ol class="problems">{{ range .Pages.ByWeight }}{{ partial "problem-item.html" . }}{{ end }}</ol>
 </article>

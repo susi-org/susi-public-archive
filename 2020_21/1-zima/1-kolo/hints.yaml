@@ -1,0 +1,31 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Anglická
+  small: Skús šifru preložiť do slovenčiny.
+  big: Pozri sa na každú vetu zvlášť. Čo je na nej zvláštne?
+2:
+  title: Tabuľka
+  small: Pomenuj veci na obrázkoch.
+  big: Vytvor dvojice z obrázkov, pričom do každej dvojice zober jeden obrázok z riadka a jeden obrázka zo stĺpca.
+3:
+  title: Mňam
+  small: Vrchná elipsa symbolizuje Českú republiku.
+  big: Sivé krížiky sú mestá. Čím sa tieto mestá vyznačujú?
+4:
+  title: Lego
+  small: Farby oblečenia postavičiek sa nachádzajú na stene za nimi.
+  big: Každá postavička má na sebe 2 z 8 farieb. Použi šifrovacie pomôcky.
+5:
+  title: Chyby
+  small: Preveď šestnástkové (hexadecimálne) chybové kódy do dvojkovej sústavy.
+  big: 'Ak by existovala chyba \"0x7: Suši\", určite by problémom boli uši.'
+6:
+  title: Labyrint
+  small: Celý labyrint sa dá rozdeliť na niekoľko blokov s rovnakými rozmermi. Na aké asi?
+  big: Ak už máš písmenká, prejdi si labyrint. Ak ešte nemáš, z akých 2-farebných blokov ich vieš dostať?
+7:
+  title: Lorem ipsum
+  small: Keď nič nepomáha, môžeme začať počítaním. Napríklad slov vo vete. Ak vám niečo prebýva, je to tam kvôli šifre samotnej, nie kvôli medzitajničke.
+  big: Pozorujme slovo. Ale ktoré? Postupne každé, v prirodzenom poradí. Kde sa všade nachádza?

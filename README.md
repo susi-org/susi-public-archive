@@ -7,7 +7,8 @@ Aktuálne súťaže, ktoré organizuje SuŠi, nájdete na [https://susi.sk](http
 
 ## Obsah úložiska
 
-- `<ročník>/<časť>/<kolo>/<NN-Názov>/` – jedna šifra: `problem.md` (zadanie), `hint.md` (nápovedy, sekcie `### malý` a `### veľký`), `solution.md` (vzorák, prvý riadok `Autor:`/`Autori:`), `meta.yaml` (názov, kategórie, body) a obrázky. `meta.yaml` kola obsahuje termín a tému objavného kola.
+- `<ročník>/<časť>/<kolo>/<NN-Názov>/` – jedna šifra: `problem.md` (zadanie), `solution.md` (vzorák, prvý riadok `Autor:`/`Autori:`), `meta.yaml` (názov, kategórie, body) a obrázky. `meta.yaml` kola obsahuje termín a tému objavného kola.
+  Nápovedy sú v `hints.yaml` v priečinku kola (kľúč je číslo šifry, `small`/`big` sú malá/veľká nápoveda v markdowne, obrázky sú v priečinku šifry). Sú importované z databázy stránky súťaže skriptom `tools/import_hints.py` (vstup: export tabuľky `contests_task` v `hint-dump.sql`, ktorý nie je v gite). Malá nápoveda objavných kôl 2021/22 – 2023/24 bola spoločná pre celé kolo (text o téme); je v `small-hint.md` v priečinku kola a v `hints.yaml` ju označuje `common: true`.
   Obrázky `*-pdf.svg` sú vystrihnuté z pôvodných PDF (`tools/extract_figure.py`), lebo pôvodné SVG používajú písma, ktoré prehliadače nemajú (Minion Pro, …). Ostatné SVG majú náhradné písma dostupné všade (`tools/fix_svg_fonts.py`, napr. Minion Pro → Times New Roman, Calibri → Arial); po pridaní nového SVG ho treba spustiť aj naň.
   Známe problémy šifry alebo kola (chýbajúci obrázok, nefunkčná stránka, …) sa zapisujú do jej `meta.yaml` ako zoznam `issues:`; zobrazia sa na stránke šifry a v prehľade na úvodnej stránke. Chýbajúce riešenia, nápovedy a autorov skript nájde sám.
 - `problems/`, `solutions/` – PDF zadaní a riešení celých kôl zo stránky súťaže. Niekoľko chybných (chýbajúce obrázky alebo text) je znovu vysádzaných z markdownu (`tools/build_round_pdf.py`).

@@ -1,0 +1,31 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Noviny
+  small: 'Hlavné správy: Podľa najnovších výskumov sa k surovej rybe hodia šifrovacie súťaže.'
+  big: Keby ste bývali v Nemecku, kúpili by ste si čokoládu, ktorá sa volá Deti?
+2:
+  title: Domčeky
+  small: Na čo sú ľuďom domčeky? Čo na to majú zvieratká?
+  big: Kde teda bývajú zvieratká zo šifry? Každé má nejakú ulicu s prázdnymi domčekmi, akoby do nich bolo treba niečo doplniť... Z otáznikov vyjde heslo.
+3:
+  title: Ikonky
+  small: Nevideli ste už niekde tieto obrázky?
+  big: Možno ich vidíte aj práve teraz, inde než v tejto šifre.
+4:
+  title: Prírodovedná
+  small: Zameraj sa na odveci slová. Čo sú zač?
+  big: Zadívaj sa len na tie odveci slová - obce. Prečo sú usporiadané práve tak ako sú?
+5:
+  title: Slovensko
+  small: Zodpovedá mapa realite?
+  big: Niektoré mestá sú zakreslené nesprávne, spojte ich s ich správnymi polohami.
+6:
+  title: Zátišie
+  small: Obrázok, na ktorom sú písmenami označené objekty, nie je osovo súmerný len tak pre nič za nič.
+  big: Do každého radu obrázkov napravo je možné doplniť obrázok tak, aby výsledok bol istým spôsobom symetrický.
+7:
+  title: Čítajte nezmyselné slová
+  small: Nezmyselné slová čítať predsa nechcete.
+  big: Prečítajte len niektoré, zmysluplné slová. Šifra vás sama uistí, že máte tie správne.

@@ -1,0 +1,48 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Les
+  small: 'Počet sa v matematike značí #.'
+  big: 'Niektoré slová s \# sú na obrázku jedenkrát, niektoré viackrát. Keď ich spočítaš, tak sa vráť opäť k slovám s #.'
+2:
+  title: Hady
+  small: Pospájaj dvojice rovnakých čísel a potom prečítaj riešenie.
+  big: Vytvor cesty medzi rovnakými číslami, pričom cesty sa nesmú prekrižovať a cez každé políčko prechádza práve jedna cesta. Potom treba už len prečítať správne písmenká a máš riešenie. S tým, ktoré písmenká máš prečítať, ti pomôžu čísla.
+3:
+  title: Posunutá
+  small: Spodky znakov sa neposúvajú. Záleží na vzdialenosti.
+  big: Posuň celé písmeno o toľko, o koľko si posunul vrch.
+4:
+  title: Mikaela, čo robíš?
+  small: A čo odpovedala Mikaela? \"šifríM\"
+  big: Ktorý ľudia sú interviewovaný takto v mixzónach?... po zápasoch, položkách, jazdách... Ku krstným menám sa dajú priradiť priezviská. Odpovede na otázky možno napovedia. Čo sa zmenilo je dôležité.
+5:
+  title: Cesta do školy
+  small: 'Prichádzam do školy, a dávam sa do reči s mojím spolužiakom: "Bol som sa pred školou trochu prejsť. Ako som vyšiel Jančovu, spomenul som si na moju dovolenku v Bielorusku. Často o nej snívam, bol to zážitok. Rád sa tam v spomienkach prechádzam. Ulica, na ktorej som býval ma zas prenáša do inej metropoly kde som bol už veľmi dávno. Ešte pred rokom 1990, keď tam fungovala stanica metra spriaznená s jednou, ktorú veľmi dobre poznám. Och, to boli časy... Pamätám si keď som chodieval k babke na východ slovenska, vtedy sme ešte bývali pri Maďarských hraniciach. To mi inak pripomína... To je asi jedno, už som rečnil dosť, no mám z prechádzky aj fotky, ukážem ti ich postupne a poviem ti, aké ulice na nich sú."'
+  big: |-
+    Raz za čas sa adresy trochu premiešali, no žiadna ich časť sa nestratila. Príklad:
+    48.146638, 17.132762 -\> 48.708716, 21.223919
+    50.4730703, 16.5516267 -\> 49.627021, 14.639537
+    48.196543, 17.177343 -\> 48.612004, 21.715843
+    48.151886, 17.104564 -\> 52.098652, 4.286308
+6:
+  title: Bludisko s číslami
+  small: Ku ktorým domčekom v bludisku sa dá dostať od ktorého vchodu? Čo je zaujímavé na týchto kombináciách vchodov?
+  big: Máme guľaté a obdĺžnikové vstupy. Číslo v nich určuje poradie symbolu, ktoré platí všade tam, kam sa dá od vstupu dostať. Domčeky sú nepriechodné.
+7:
+  title: Koľko vezmeš?
+  small: |-
+    ![](kolkovezmes2.png){width="160mm"}
+
+    Pospájaj písmenká a čítaj medzi riadkami.
+  big: Nájdi pôvodný text a spoj zodpovedajúce písmenká medzi chybným a správnym poradím. Spojenia písmen majú tvar úsečiek, rozdvojok a krížov. Keď ich vezmeme podľa inštrukcie, po skupinách tvoria skupiny znakov, ktoré vieme známym systémom premeniť na heslo.
+8:
+  title: Prekrižujúca sa krížovka
+  small: '![](prekrizovanaSmall.svg){width="68mm"}'
+  big: |-
+    Čísla ti hovoria v akom poradí máš na políčka ísť, od 1 po 81. Písmenká ti hovoria ako. Informácie z nich sú dosť na vyriešenie šifry, no pomôcť môžu tieto fakty:
+    V každom políčku vie byť jedno písmeno a jedno číslo.
+    Niektoré čísla sú tak ďaleko od seba, že je jasné aj ako sa ku nim pôjde.
+    Ak políčku ostanú len dvaja susedia z pôvodných ôsmich, tiež nie je na výber. Písmenko v políčku tiež určuje oboch susedov.
+    Oplatí sa kresliť si trasu, a dopisovať si písmenká do políčok.

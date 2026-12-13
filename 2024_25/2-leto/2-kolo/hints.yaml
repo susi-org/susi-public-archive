@@ -1,0 +1,54 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Zablúdenci
+  small: Pomôž zvieratkám nájsť ich domov tak, aby sa po ceste nestretli.
+  big: Zvieratká Ti v poradí, v ktorom sú uvedené pod šifrou, dajú každé jedno písmeno. Najprv ich však musíš dostať domov.
+2:
+  title: Okná
+  small: Z okien sa na Teba pozerajú rozliční cestujúci. Priradiť dopravné prostriedky na spodku zadania k jednotlivým riadkom Ti pomôže počet prázdnych okien. Pred tým, ako budeš vyberať písmenko, musíš pomenovať nielen cestujúceho, ale aj jeho dopravný prostriedok.
+  big: Aj po zaplnení okien musíš dostať zmysluplné slovo. Číslo pri dopravnom prostriedku hovorí, koľké písmeno nového slova treba zobrať.
+3:
+  title: Chvosty
+  small: Každá čierna bodka reprezentuje jedno zmysluplné slovo. Zmysluplných slov je 5. Na výber písmen do hesla využi slová, ktoré už v šifre napísané sú.
+  big: Slová napísané v šifre nedávajú zmysel. Dali by sa zachrániť úpravou začiatku aj úpravou konca, no čiernu bodku odhalíš len ak spravíš obe. Potom ti už nič nebráni slová spárovať, a podľa čísla vybrať toľké písmeno zo správnej dvojice. Pozor, písmená vyberáš z nezmyselných slov.
+4:
+  title: Pospájané bublinky
+  small: Koľko je bubliniek? Slová sú súvislé zhluky písmen. Heslo má 7 písmen.
+  big: Vyplň bublinky tak, aby si v šifre vedel nájsť všetky zadané slová.
+5:
+  title: Krabice
+  small: Na priestorovom usporiadaní nezáleží. Dôležité je zistiť, aký efekt majú jednotlivé farby šípok. Heslo má 7 písmen.
+  big: '![](krabiceH.svg){width="80mm"}'
+6:
+  title: Jedlosmerovka
+  small: Určite ste už niekedy riešili osemsmerovku. Čo by ste si spravili z toho, čo vám ostane?
+  big: |-
+    Prvú z nevyškrtnutých ingrediencií by ste mohli nahradiť aj inými podobnými. Heslo sa začína na písmeno s mäkčeňom.
+    Jedlá na vyškrtanie:
+    B.L.T. sendvič (6)
+    bryndzové halušky (6)
+    cesnačka v bochníku (7)
+    chlieb s masťou a cibuľou (4)
+    chlieb vo vajci (4)
+    granadír (6)
+    hot dog (3)
+    lečo (6)
+    palaconky (5)
+    PB & J (3)
+    pizza hawai (5)
+    rezeň v trojobale (5)
+    suši (4)
+    vyprážaný syr (5)
+7:
+  title: Mutant
+  small: Vystri jednotlivé riadky a prilož ich k sebe. V spodnom riadku sa deje niečo nekalé. Chybné sekvencie prelož na písmená využitím vrchného riadku.
+  big: Keby bolo všetko správne, tak malé písmená by zapadli do veľkých. Niektoré však nezapadajú. Trojice veľkých písmen definujú kódovanie. Každá trojica reprezentuje jedno písmeno abecedy. Tie trojice malých písmen, ktoré obsahujú chybu, vieš pomocou tohoto kódovania premeniť na heslo.
+8:
+  title: Dieťa
+  small: |-
+    ![](dieta_hint.svg){width="81mm"}
+
+    *Ak sa Ti obrázok nezobrazuje, klikni [sem](https://drive.google.com/file/d/1QlqDKiAstuAJLZIBFKtyHXrIZfXIgd47/view?usp=sharing).*
+  big: Vedel si, že kocka má 8 rohov, 12 hrán a 6 stien? A abeceda tiež? Pomenuj obrázky. Slová, ktoré dieťa hovorí sa dajú nakresliť rovnakým spôsobom ako slová zo zadania. Z pohľadu dieťaťa sa jedná o heslo.

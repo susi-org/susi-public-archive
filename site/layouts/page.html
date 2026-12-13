@@ -37,6 +37,11 @@
   <p class="muted">Stĺpce: poradie, meno, ročník a škola (ako boli uvedené na stránke súťaže), body pred kolom, body za jednotlivé šifry, body za kolo, body spolu po kole.</p>
   <div class="tablewrap">{{ .Content }}</div>
 </article>
+{{ else if .Params.roundHint }}
+<nav class="crumbs"><a href="{{ site.Home.RelPermalink }}">Archív</a> › <a href="{{ printf "rocniky/#%s" .Params.yearSlug | relURL }}">{{ .Params.year }}</a> › <a href="{{ .Parent.RelPermalink }}">{{ .Params.roundTitle }}</a></nav>
+<article class="text"><h1>{{ .Title }}</h1>
+  <p class="muted">Spoločná malá nápoveda ku všetkým šifrám objavného kola.</p>
+  {{ partial "math.html" (dict "content" .Content "page" .) }}</article>
 {{ else }}
 <article class="text"><h1>{{ .Title }}</h1>{{ partial "math.html" (dict "content" .Content "page" .) }}</article>
 {{ end }}

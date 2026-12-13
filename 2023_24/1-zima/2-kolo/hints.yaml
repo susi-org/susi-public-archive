@@ -1,0 +1,108 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Popoluška
+  small: Kde bolo tam bolo, za siedmimi horami a siedmimi dolinami, bola jedna krajina. V tej krajine žila jedna dievčina menom Popoluška. Tá tvrdo pracovala, kým sa jej dve nevlastné sestry chystali na rozprávkový bál. Macocha nechcela Popolušku nikam pustiť, dokým nevyrieši všetkých osem šifier druhého kola Suši. Popoluška však veľmi dobre vedela, že má nula šiat vhodných na bál, a tak iba premýšľala, z ktorých rozprávok zavítajú hostia na bál.
+  big: |-
+    Porátaj si jednotlivé postavy. Z akých rozprávok pochádzajú?
+
+    ![](susi-23-24-Z2-1-hint2.png){width="42mm"}
+2:
+  title: Kontakt
+  small: |-
+    Keby hra prebiehala ako nižšie, odovzdali by ste slovo straka.\
+    „Prvé písmeno je S."\
+    „Výbušný kopec."\
+    „Sopka?"\
+    „Áno."\
+    „Taký pán s paličkou a okuliarmi."\
+    „Slepec?"\
+    „Áno."\
+    „Africká krajina."\
+    „Kontakt. Tri, dva, jeden..."\
+    „Somálsko."\
+    „Dobre, druhé písmeno je T."\
+    „Celtovinový prístrešok."\
+    „STan?"\
+    „Áno."\
+    „Rastie na tom kvet."\
+    „STonka?"\
+    „Áno."\
+    „Bezlesná krajina porastená hlavne trávami."\
+    „Kontakt. Tri, dva, jeden..."\
+    „STep."\
+    „Dobre, tretie písmeno je R."\
+    „Báť sa."\
+    „STRach?"\
+    „Áno."\
+    „Je to v lese."\
+    „STRom?"\
+    „Áno."\
+    „Bežne to máme to nad hlavou."\
+    „Kontakt. Tri, dva, jeden..."\
+    „STRecha."\
+    „Dobre, štvrté písmeno je A."\
+    „Je na tom hrozno."\
+    „Kontakt. Tri, dva, jeden..."\
+    „STRApec."\
+    „Dobre, piate písmeno je K."\
+    „Vták."\
+    „Kontakt. Tri, dva, jeden..."\
+    „STRAKa."\
+    „Vyhrali ste, to je hľadané heslo."
+  big: Ako ste si isto všimli, nepotrebujete uhádnuť všetky slová, stačí to posledné. Keď poznáte prvé písmenká môže vám pomôcť krížovkársky slovník, napr. na <https://www.krizovkarskyslovnik.sk/>. V podrobnom vyhľadávaní viete zadať písmená, ktorými začína vaše slovo.
+3:
+  title: Matematika
+  small: |-
+    Doplňte: aacdekknooovzz\
+    Vyznačenú tajničku už len prečítame zhora nadol.
+  big: |-
+    S použitím pravého stĺpca raz dva doplníte frázy do toho ľavého. Správne zoradenie je:\
+    skoro nemožné\
+    usilovne\
+    dolu vodou\
+    znovu\
+    bez chyby\
+    multifunkčné\
+    chaoticky\
+    nezmysly\
+    málo
+4:
+  title: Šifrovanie je lit
+  small: Každá veta má dve časti, z každej chcete dostať dve slová, pričom časti sa istým spôsobom na seba podobajú. Keď budete mať slová, stačí prečítať prvé písmená riadkov.
+  big: 'Dobre si vypočuj tieto hinty fintu: Pre vyriešenie šifry najprv pober zero. Tento závod napíš správne pomocou výmeny písmen. Pri divnej nápovede rovnaký brok kýva aj v šifre, a potom vezmi prvé písmeno prvého slova zo štyroch. Keď to budeš mať hotové, zistíš ako je lifrovanie šit.'
+5:
+  title: Anička
+  small: |-
+    *ZAČIATOK RADU:*\
+    \_\_\_\_\_\_: Volám sa Fred. Za mnou stojí Mojo.\
+    \_\_\_\_\_\_: Volám sa Miro. Za mnou stojí Noro.\
+    \_\_\_\_\_\_\_: Volám sa Bert. Za mnou stojí Al.\
+    \_\_\_\_\_: Volám sa Lojzo. Za mnou stojí Rasťo.\
+    \_\_\_\_\_\_\_\_\_: Volám sa Slavo. Za mnou stojí Božo.\
+    \_\_\_\_\_\_: Volám sa Dano. Za mnou stojí Robo.\
+    \_\_\_\_\_\_: Volám sa Bert. Za mnou stojí Domčo.\
+    \_\_\_\_\_\_\_: Volám sa Niko. Za mnou stojí Ľudo.\
+    \_\_\_\_\_\_\_: Volám sa Vít. Za mnou stojí Vlasťo.\
+    \_\_\_\_\_\_\_\_\_: Volám sa Milo. Na začiatku radu stojí Alf.
+  big: Všetky dievčatá hovoria pravdu. Ak máte kamarátku s dlhým menom, isto ju neoslovujete celým menom.
+6:
+  title: Stalo sa
+  small: |-
+    Heslo čítame v poradí podľa ľavého stĺpca.
+    Aby sme predišli zmätkom, napíšeme to univerzálne: nezabudnite, že s touto nápovedou môžete riešiť do času 2023-11-06 23:59. Na Slovensku a v Amerike by vám to totiž povedali inak.
+  big: |-
+    Na doriešenie šifry máte čas už len do 11/13/2023, alebo štandardnejšie 13.11.2023.
+    Každá udalosť má v šifre svoj dátum. Prečítaj si prvé písmená doplnených slov v ich názvoch, aby si zistil čo je dôležité. To sa používa pri šifrovaní veľmi často.
+7:
+  title: Trojuholník
+  small: |-
+    Zrátaj modré trojuholníčky.
+
+    ![](susi-23-24-Z2-7-hint1.png){width="40mm"}
+  big: Najprv vyplň modré trojuholníčky zľava doprava. Bielych trojuholníčkov je 26x25. Každé číslo skutočne reprezentuje 2 písmená tajničky.
+8:
+  title: Roztrhané obrázky
+  small: Z **obrazov** je **istotne vystrihnuté**. Čo tam má **patriť prepíš** k nápovede, čo ti to **ledva pripomenula**. S **trochou odvahy opäť spoločne** s výsledkom x=2x vyskladáš heslo.
+  big: Ak chceš zistiť hodnotu x, musíš zistiť, akému číslu je výraz rovný. To číslo musí pasovať do obrázkov. Hodnoty x sa potom zídu v sivom obdĺžniku. Ten bol tiež pretrhnutý a aj v ňom chýba x.

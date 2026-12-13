@@ -1,0 +1,108 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Vetné oddelenia
+  small: |-
+    Náhľad naopak určite ukáže správne slová. Začni zmeny, pritom
+    pamätaj: slovné spojenia znejúce známo sú správne. Nakoniec nájdeš
+    podozrivú podobnosť našej nápovedy so spojeniami. Heslo hľadaj práve
+    pomocou tohto tipu.
+  big: |-
+    Aby sme mohli mať svoj vlastný dom, tak sme sa rozhodli pre
+    **búraciu pôžičku**.\
+    Po dlhšej hádke sme napokon dospeli k **hlúpemu problému**,
+    s ktorým sme boli všetci spokojní.\
+    Naša škola pripravila množstvo zaujímavých aktivít pri príležitosti
+    sviatku **Noc rodičov**.\
+    Hovoriace zvieratá vystupujú v mnohých rozprávkach, napríklad v tej o
+    **Zelenej topánočke**.\
+    Keď som otvoril dvere, tak **zatvorené dvere** v izbe
+    spôsobili strašný prievan.\
+    Keďže nikto nevidel lupičov vyjsť na ulicu, tak pravdepodobne ušli
+    **hlavným západom**.\
+    Snažil som sa vyraziť ramenom dvere, no akurát som si zlomil
+    **zámočný sval**.\
+    Na stretnutiach **známych abstinentov** sa ľudia navzájom
+    podporujú v triezvosti.
+
+    Až získaš správne dvojslovné **vetné oddelenie**, pozri
+    sa na to, čo majú slová v ňom spoločné.
+2:
+  title: Baterky
+  small: |-
+    ![](baterky-hint.svg){width="95mm"}
+
+    Na získanie písmen budeš potrebovať pomôcku.
+  big: |-
+    Čo sa stane, keď sa pretnú lúče dvoch bateriek, sa dozvieš napr. v
+    šifrovacej pomôcke. S prevedením výsledných obrázkov na písmenká ti tiež
+    pomôže šifrovacia pomôcka.
+3:
+  title: Ropa ide
+  small: |-
+    Nestačí uhádnuť, aké slová sú ukryté v jednotlivých riadkoch. Ako
+    prvé treba určiť, ako mali byť nápovedy napísané správne, až potom
+    využiť výsledné slová. Čo by sa dalo ešte preusporiadať? Nakoniec sa
+    zamyslite, aký bude mať výsledok súvis so spodnými slovami.
+  big: |-
+    Keď sa počet slov správneho znenia nápovedy zhoduje s počtom písmen
+    výsledného slova, nie je to náhoda. Navyše sa počet slov pôvodného
+    zadania zhoduje s počtom písmen iného slova, z ktorého sa vyberá písmeno
+    podľa kľúča v druhej polovici šifry.
+4:
+  title: Preklad
+  small: |-
+    ![](preklad-hint.png){width="67mm"}
+
+    Slová v tomto slovníku sa dajú roztriediť na dve skupiny.
+  big: |-
+    Slová v zadaní sa dajú roztriediť do viacerých skupín podľa rovnakých
+    kritérií ako v malej nápovede, aj keď v nich môžu byť rôzne počty slov.
+    Tieto skupiny ti dajú kontext potrebný na vygooglenie chýbajúcich
+    anglických prekladov.
+5:
+  title: Záhadná
+  small: |-
+    V básni sú najdôležitejšie poradie a zmysel rýmov. Dokonca aj
+    jednotlivé dvojveršia sa odkazujú na niektoré z rýmov, a na niektoré
+    sa neodkazujú.
+  big: |-
+    V každom dvojverší musíte nájsť všetky jeho zmysly. Na preloženie
+    dvojveršia na písmenko musíte poznať správne zoradenie zmyslov, ktoré je
+    dané rýmami básne.
+6:
+  title: Abstrakcia
+  small: |-
+    ![](24-Z1-1-hint6-maly.png){width="179mm"}
+
+    V pomôcke nájdeš, ako s obrázkom vyššie získať z každého riadku jedno
+    písmenko. Šifra nevyužíva Q a W.
+  big: |-
+    Ak si si už všimol, akej farby sú obrázky, skús si všimnúť, akej
+    farby sa o nich hovorí, že sú. Tieto nové farby sa už v šifre
+    nachádzajú, stačí zistiť ako ich preusporiadať.
+7:
+  title: Tehly
+  small: |-
+    Niektoré tehly majú zospodu dva kusy malty. Čo by sa dalo z týchto
+    počtov tehál postaviť? Keď nemáme v šifre dosť materiálu, vytvoríme si
+    ďalší.
+  big: |-
+    ![](velky-tehly-hint.png){width="157mm"}
+
+    Pamätajte, že $1 + 1 = 2$.
+8:
+  title: Spoločnosť
+  small: |-
+    Každé písmenko je tvorené troma riadkami slov. Každý riadok je daný
+    nejakou spoločnou vlastnosťou. Nižšie vidíte to isté písmeno napísané
+    dvoma spôsobmi.
+
+    ![](spolocnost-maly-hint.png){width="96mm"}
+  big: |-
+    Analyzuj zvlášť vrchné riadky, zvlášť stredné, zvlášť spodné. Vrchné
+    riadky určia vrchnú tretinu písmen, prostredné prostrednú, a spodné
+    spodnú. Nad významom slov nerozmýšľaj.
+
+    ![](spolocnost-velky-hint.png){width="73mm"}

@@ -1,0 +1,38 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Táto šifra
+  small: Treba sa pozrieť na ostatné šifry, ale netreba sa pozerať na ich zadania. Pomenovania obrázkov sú typicky viacslovné. Pred vyberaním písmen ich budeš musieť ešte upraviť.
+  big: |-
+    Písmená, ktoré vyberáš do hesla, sa nachádzajú už v pomenovaní obrázkov. Najprv ich však budeš správne usporiadať.\
+    Na čo sa vieš pozrieť na zvyšných šifrách bez toho, aby si videl zadanie?
+2:
+  title: Nerovná
+  small: Túto šifru treba riešiť aj na stránke aj v pdf. Aj v tejto šifre budeš potrebovať všetky šifry. Nájdi rozdiely medzi verziami jednotlivých šifier. Pozri do pomôcky.
+  big: Rozdiely môžu byť na 4 miestach a v pdf ich nájdeš hneď pod názvom.
+3:
+  title: Vzorák
+  small: Táto šifra opisuje svoje vlastné zadanie, ale trochu pritom nestíha. Kým opíše jednu vetu, tri ďalšie jej pribudnú. Napriek tomu všetkému je rôznych viet rozumne malý počet. A dajú sa prirodzene zoradiť bez ohľadu na to, kde sa vyskytujú v šifre. Na zistenie písmena tajničky budeš potrebovať informáciu, ktorá je vo vete ukrytá, a popis tejto vety.
+  big: Každá veta je jednoznačne daná svojim začiatkom. Každá veta má vždy rovnaký trojvetový opis. Z opisu každej unikátnej vety získaš písmenko do hesla. K tomu potrebuješ číslo ukazujúce na časť opisu, ak ho nenájdeš, vetu preskoč.
+4:
+  title: Adventúra
+  small: Mäkčeň patrí nad Z. Myš máš aj ty, použi ju. Na každom mieste, ktoré uvidíš, Ťa zaujíma len hlavný nadpis. Do histórie, za kamarátmi, aj ku ckwgo, sa vieš dostať odkiaľkoľvek. Akonáhle sa Tvoja myš zahryzne do bielej šípky na červenom pozadí, začne Ťa zaujímať iná myš.
+  big: |-
+    Ahoj, som Myška Hryzka (taká celkom bežná myš) a poradím vám, ako som išla. Tak sa prihláste, a ideme na to! Začala som práve tu, kde o mne čítate. Nazbúdajte, že toto miesto som si nepísala.
+    Zasýtiť hlad tu nie je problém, isto tie štyri kusy jedla s paličkami vidíte, aj keď sú divnej farby.
+    Mala som zoznam veľa možností, kam ísť ďalej, hlavne smerom doľava, začneme tam, kde sú staré dokumenty.
+    To čo som tam našla úplne dole, na predposlednom riadku som si iba otvorila, nezapísala.
+    Ďalej bolo 7 hlavných exponátov (nie 8) vybrala som si druhý.
+    Obálku, na ktorú som išla potom, môžeme nájsť všade, keď sa pozrieme na spodok. Dokonca aj teraz tu, kde čítaš tento text.
+    Dalšia lokácia je znova dostupná odvšadiaľ, podobne ako staré dokumenty, ale tu sa nachádza veľa mailov na veľa ľudí.
+    Teraz som sa vrátila, kde sme už spolu boli a nezapísala som to. Zapíšem to teraz.
+    A pokračujem na jediné zelené miesto. Tam by ste chceli čoskoro ísť aj vy, ale ešte treba pár písmen na heslo.
+    Ale čo isto nebudete odovzdávať ako heslo je "CKWGO". Aj to sa niekde viete dozvedieť. Ak toto miesto nepoznáte, kľudne si ten zhluk písmen vygooglite.
+    Opäť skočíme úplne inam, z toho miesta so zvieratkami, druhé zo siedmich. Takže choďte tam, a pozrite sa úplne hore, vyššie, ako je náš celý svet. A tam v riadku nájdete číslo, ktoré treba zvýšiť o 8. Ani toto miesto si nezapisujem, no chýba mi ešte pridať ďalších 50% písmen.
+    Našťastie tam je čo pozerať, a to mi dá tie zvyšné písmená. Pekne beriem to, čo tam je, ale teraz sa ani nemusím hýbať, ono sa to hýbe samé. Až kým neprídem na to aktuálne, a tam skončím.
+    A ešte jedna drobnosť, neriešte z mobilu, s tým nemám nič spoločné.
+5:
+  title: Výstavná
+  small: Vyrieš inú šifru a sleduj, čo sa deje so zadaním tejto. Na farbe štvorčekov nezáleží, záleží len, či tam štvorček je alebo nie. Keď spoznáš, čo šifra predstavuje, zistíš, že v každom riadku je jeden údaj nahradený množinou čísel.
+  big: Nápoveda na túto šifru sa nachádza vo výsledkovke.

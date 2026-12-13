@@ -1,0 +1,38 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Charaktery
+  small: |-
+    ![](veduci-hint.png){width="152mm"}
+
+    Pri tomto zadaní by bolo heslo \"PISOMKA\".
+  big: Vedúci sa pri príležitosti tejto šifry pekne farebne obliekli. Písmenká vidíš, už ich iba zoraď.
+2:
+  title: SuŠidoku
+  small: Vyrieš sudoku. Každá červená plocha zodpovedá jednému písmenu.
+  big: \+
+3:
+  title: Cestičky
+  small: Kam všetky vedú? Cez aké druhy políčok idú? Čísla sa dajú premeniť na písmená.
+  big: Všetky cesty vedú do mesta, z ktorého sú čísla týchto ciest. Druhy políčok sú tri. Zamysli sa nad tým, ako cez ne môžeš prejsť.
+4:
+  title: Osobnostný kvíz
+  small: Skús zistiť niečo o organizátoroch.
+  big: Urči osobnosti vedúcich zo zadania. Zísť sa Ti môžu informácie na <https://susi.trojsten.sk/organizatori/>
+5:
+  title: Bláznivé akordy
+  small: Zisti, aké presne tóny znejú v akorde. Na čo sa ešte používajú takéto písmenočíselné kombinácie?
+  big: Kde môžeme vidieť ešte napísané C4, A3? Určite ti poradí aj striedanie bielych a čiernych tónov do mriežky. Skús tam previesť jednotlivé akordy.
+6:
+  title: Smerovník
+  small: Ku ktorým písmenám smerujú šípky smerovníka? Čiara v zadaní dáva heslo.
+  big: Mohli by šípky smerovníka smerovať aj medzi inými prvkami šifry? Koľkokrát sa využije každý smer? Pamätaj na to, že písmenká majú svoje poradie, šípky majú dĺžku a smer.
+7:
+  title: Čuchochuť
+  small: Deväť slov sa rozbilo a roztratilo po texte. Skús ich kúsky pozbierať a zložiť ich dokopy. Koľko majú kúskov? Číslovka vo vete patrí vyboldovanému slovu.
+  big: Zmysel čuchu a chuti. Plastovo-papierovo-sklenený obal. Bitka, zápas aj súboj.
+8:
+  title: Bľabot diabla
+  small: Identifikuj farby tak, ako si ich predstavuje počítač. Odporúčame na to použiť vhodný softvér. Čo hovoria? Kam to ukazuje? Na ktorú pozíciu?
+  big: '**Isteže** nie je **obtiaž zistiť** ako si farby predstavuje počítač. Nedajte sa **ogabať** nevhodným softvérom - ešteže inkscape je **istota**. Čo tieto farby hovoria. Mali by ste **zbadať**, kam to ukazuje, alebo kam sa otočiť. Akú z toho vieme **dostať** pozíciu? Nič nemusíte **sčítať**, iba to treba prečítať, nebojte **zaiste** to bude **sedieť**.'

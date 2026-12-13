@@ -1,0 +1,23 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Predstavovanie
+  small: Každý vedúci má priradenú číslicu. Využi tieto číslice na vytvorenie čísel a následne písmen.
+  big: Skombinuj číslicu vedúceho, ktorého počuješ hlas a číslicu vedúceho, ktorý je vo videu. Dostaň v podstate dvojciferné číslo.
+2:
+  title: Orientálna
+  small: Doplň čo chýba do celku a prečítaj.
+  big: Tradičný tvar nájdeš na kalkulačke. Táto šifra používa viacdielikový.
+3:
+  title: Zo života organizátorov
+  small: Niektoré vety začínajú naozaj netradičnými slovami, tak možno je fajn pozrieť sa práve na začiatky viet. Potom možno aj názov napovie. Všetko, čo potrebuješ, sa nachádza na našej stránke.
+  big: V každom úryvku je slovné spojenie, v ktorom chceš poprehadzovať písmená, napr. "tvoja nemota". Ak si toto už zvládol, potrebuješ písmená. Z koľkého koľké?
+4:
+  title: Gulôčka
+  small: Sleduj, ako sa guľôčka odráža a čo rozbíja.
+  big: Určite poznáte tú hru, kde máte guľôčku, musíte ju naspodu chytať malou plošinou, odrážať a snažíte sa rozbiť všetky tehličky. Ale kde sú tie tehličky?
+5:
+  title: Preexponovaná
+  small: Akú hodnotu má obrázok, ktorý je tak presvietený? Ibaže on nie je presvietený úplne všade.
+  big: Hľadaj tmavé body a zisti hodnotu (intenzitu) ich farby.

@@ -1,0 +1,35 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Potrubia
+  small: <https://www.youtube.com/watch?v=EvHiee7gs9Y>
+  big: Keď sa ľudia nevedia rozhodnúť, rozdelia sa na polovicu. Zisti počty guľôčok, ktoré vypadnú naspodku z jednotlivých rúr. Čísla premeň na písmená.
+2:
+  title: Telefón
+  small: Na vyriešenie šifry potrebujete rôznofarebné ikonky aplikácií umiestné v obdĺžnikoch 3x2. Nič iné vás nemusí zaujímať.
+  big: Každý obdĺžnik 3x2 obsahuje polovicu farieb aj polovicu hesla. Potrebujete pomôcku.
+3:
+  title: Grécka
+  small: Nájdi 10 rozdielov medzi obrázkami a textom.
+  big: Pomenuj si po slovensky obrázky aj písmená. Priraď, ktoré patria k sebe.
+4:
+  title: Geokvíz
+  small: Vedúci sa pri googlení miest pomýlili a tak dali do šifry nápovedy na také, ktoré sa na mape nenachádzajú.
+  big: 'Fun fact: Did you know that America is not the only place in the world? There are also cities in Europe.'
+5:
+  title: Kubizmus
+  small: Podpis od dopravného prostriedku, ktorý je veľmi ľahký? To je predsa auto\|gram! V druhom kroku nakresli heslo.
+  big: Každé slovo, ktoré vpisuješ, sa skladá z dvoch slov. Na vyriešenie musíš tieto slová graficky oddeliť priamo v obrázku.
+6:
+  title: Časová krížovka
+  small: Ako sa zmenili slová medzi predtým a potom? Počtom písmen nie.
+  big: Zmena medzi predtým a potom je daná jedným písmenom.
+7:
+  title: 2^n
+  small: V skutočnosti, jediné mocniny, ktoré vás zaujímajú, sú mocniny dvojky do $2^4$. Okrem toho budete musieť použiť aj iný šifrovací princíp.
+  big: Prečítajte šifru na hlas, a zapíšte. Napríklad $7^5$ by sme prečítali ako "sedem na päť". Nulami na začiatku sa nenechajte zmiasť, sú veľmi potrebné na to, keď budete zase používať pomôcku.
+8:
+  title: V sieti ťa mám
+  small: Jednotlivé kocky dokážete rozlíšiť pomocou písmen v červenom štvorčeku. Dve nápovedy nemajú priradenú sieť kocky. Tie nám hovoria o písmenách, ktorých steny máte zlepiť. Vždy píšte po riadkoch. Spodnú časť šifry použijeme až na koniec, na prečítanie tajničky.
+  big: Červené štvorčeky zostávajú naspodku. Kocky potom treba správne natočiť a zlepiť do útvaru. Nakoniec musíte prečitať písmená na správnom mieste na povrchu.

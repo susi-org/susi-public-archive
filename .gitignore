@@ -14,3 +14,4 @@ __pycache__/
 
 # local build state (Makefile)
 .cache/
+hint-dump.sql

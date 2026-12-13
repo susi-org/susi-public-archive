@@ -1,0 +1,44 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Fázová
+  small: null
+  common: true
+  big: Okrem toho že máme fázy niečoho veľmi malého, máme aj fázy niečoho veľmi veľkého. Tie sú dôležitejšie a robia väčší rozdiel vo výsledku. V rámci každej fázy toho veľkého, okrem poslednej, v ktorej prirodzene nie je vidieť nič, máme fázy toho malého. Vznikne nám tak počet fáz, ktorý je polovicou niečoho dôležitého.
+2:
+  title: Sčítanie ľudu
+  small: null
+  common: true
+  big: Generácie sú od seba vzdialené 30 rokov, čiže približne 1 generáciu. Otázkou teda je, aké všetky deti sa mohli narodiť. Rozumnú vzorku populácie by sme dostali, ak by každý pár mal štyri deti.
+3:
+  title: Translačná
+  small: null
+  common: true
+  big: |-
+    TAC TAG CTA CTT TTG TGC TAT ACG TTT ATA ATC\
+    TAC TCA CGC ATC\
+    TAC CAA ATG TCC TAA CTC TCG TAG ATT\
+    TAC TCA TAT AAA GCC CGT ACT
+4:
+  title: Žiadne Zygoty
+  small: null
+  common: true
+  big: |-
+    *Táto šifra používa 24-písmennú abecedu bez Y a Z. Odpoveď na ktorú otázku zo zadania je tento počet?*
+
+    Procedúra delenia buniek začína replikáciou génov. Metamorfóza na sesterské chromatidy sa deje v strede bunky. A na chromatidy sa pripoja mikrotubuly, ktoré ich rozdelia od seba, aby sa bunka mohla rozpoliť. Telo týmto nadobudlo nové bunky.
+5:
+  title: Dedičná
+  small: null
+  common: true
+  big: |-
+    *(Obrázok k nápovede sa nezachoval.)*
+
+    $$\begin{aligned}
+    \text{H} &= 25\,\% \,(\text{Hx}, \text{Hn}, \text{Hn}, \text{Ht})\\
+    \text{I} &= 25\,\% \,(\text{Ix}, \text{In}, \text{In}, \text{It})\\
+    \text{N} &= 12.5\,\% \,(\text{nn}, \text{nn})\\
+    \text{T} &= 6.25\,\% \,(\text{tt})\\
+    \text{X} &= 0\,\%
+    \end{aligned}$$

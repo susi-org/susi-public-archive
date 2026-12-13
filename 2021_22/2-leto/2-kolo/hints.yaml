@@ -1,0 +1,52 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Dvojice
+  small: V každej dvojici majú pomenovania obrázkov niečo spoločné.
+  big: Pomenuj obrázky tak, aby sa pravé obrázky napájali na ľavé obrázky. Riešenie získaš z týchto "prepojení".
+2:
+  title: Dvojka
+  small: Nejde? žiadne rozpaky. Políčka sa dajú prečítať dvojako, vždy pätoro naraz (čo treba urobiť vhodným spôsobom) alebo po jednom všetky, úplne najjednoduchšie.
+  big: Keď si si už prečítal iniciály obrázkov, skús ich vyskloňovať a podľa toho ako ti to pôjde dostaneš pätice. Možno si budeš chcieť niečím pomôcť...
+3:
+  title: Recenzie
+  small: '![](recenzie-hint1.svg){width="84mm"}'
+  big: Zisti, na aké miesta sú tieto recenzie. Piate a šieste sú najjednoduchšie, väčšina nie je jednoznačná len z popisu, preto sa skús pozrieť na hodnotenie a zamysli sa, prečo je práve také. Potom zostane už len jedna nevyužitá informácia, ktorá sa mení medzi recenziami a vďaka nej vyberieme heslo.
+4:
+  title: Rodinná večera
+  small: Bol to veru sviatočný deň. Ale ktorý? Keď už vieš kedy to bolo, pozri sa na mená postáv, ktoré hovoria.
+  big: Hľadaj asociácie na významné dni a pozri sa, kedy sú v kalendári. Podľa hovoriaceho vyber číslo a preveď na písmeno.
+5:
+  title: Totálne zverstvo
+  small: Zverili sme vám osobitnú šlamastiku, tak sa posaďte a upriamte svoje levitujúce myšlienky aj na spočítanie riadkov.
+  big: Každá veta asociuje slovo, v ktorom sa skrýva zviera. Nájdi, kde sa skrývajú zvieratá zo začiatkov viet a využi, že viet je toľko, koľko písmen abecedy.
+6:
+  title: Pod stromom
+  small: |-
+    E$\searrow\swarrow\swarrow\searrow$E$\searrow\searrow\swarrow\swarrow$T$\swarrow\swarrow\swarrow\searrow$T$\swarrow\searrow\searrow\searrow$\
+    J$\swarrow$X$\swarrow$J$\searrow$J$\swarrow$X$\swarrow$ P$\searrow$F$\swarrow$ Y$\searrow$Ch$\swarrow$V$\swarrow$L$\searrow$Y$\searrow$X$\swarrow$ X$\searrow$P$\swarrow$Y$\swarrow$B$\swarrow$F$\swarrow$B$\searrow$
+  big: Koľko písmen má 4 znaky v morzeovke, a kde ich nájdeme pokope? Ak by sme z každého vedeli ísť jednou aj druhou šípkou, koľko možností by nám to dalo?
+7:
+  title: Kategorická
+  small: '![Na obrázku je jasnejšia verzia druhej polovice zadania, kde pridané čísla referujú na obrázky. Výsledná medzitajnička obsahuje dvojice veľmi podobných slov. Mimochodom, v hornej časti šifry technicky chýbajú riadky 7., 8., 9., a 10., ale aj tak by boli prázdne.](priruckahint1.svg){width="96mm"}'
+  big: |-
+    Postup riešenia:
+
+    1.  Zisti čo sú druhy (nie kategórie)
+    2.  Pomenuj do tajničky obrázok (alebo obrázky)
+    3.  Vyber tajničku (z tajničky)
+    4.  Slová sa po dvojiciach nezhodujú, zisti v čom (čo?)
+    5.  Podľa obrázkov na písmenká preveď (previedol si?)
+    6.  Ak áno, veľmi dobre (najlepšie)
+8:
+  title: Chýbajúca krížovka
+  small: |-
+    Predstavujeme nový, symetrický model auta, teraz až s 5x5 pohonom!
+    Názov a parametre prevodovky:
+
+    ![](K4H1.svg){width="62mm"}
+
+    Pospájaj písmenká a čítaj medzi riadkami.
+    Bonus: GRÁTIS mapa, na ktorej sú namaľované križovatky komplet z celého mesta.
+  big: Na začiatok treba doplniť tabuľku, lebo chýba. Krížovka, ktorú v nej budeme riešiť však nie je písaná. Otázkou preto je, ako v nej využiť písmenká. Pomôcť odpovedať ti môže veľkosť tabuľky a fakt, že písmenká sú najviac štyri, a vtedy je riadok jednoznačný, teda všetky políčka sú medzi ne rozdelené. V iných prípadoch sú na neznámych miestach medzery. Pozor však na to, že existujú medzery aj prázdne políčka.

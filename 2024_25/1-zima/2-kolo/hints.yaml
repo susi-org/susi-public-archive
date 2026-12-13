@@ -1,0 +1,55 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Oh slzenie
+  small: Nehľaď na diakritiku. Spočítaj písmená v jednotlivých riadkoch a v názve.
+  big: |-
+    **Heslo znie**
+
+    heslo znie \_\
+    heslo znie \_\
+    heslo znie \_\
+    heslo znie \_\
+    heslo znie \_\
+    heslo znie \_\
+    heslo znie \_\
+    heslo znie \_\
+    heslo znie \_\
+    heslo znie \_\
+2:
+  title: Dvojka
+  small: Poradie vrchných obrázkov zostáva, pre spodné využijeme schému v strede. Otáznik pomôže nájsť heslo.
+  big: '![](dvojka-velky-hint.png){width="40mm"}'
+3:
+  title: Na okraj
+  small: Dvojice písmen v tejto šifre bežne odniekiaľ získavame a jedno z nich si vyberáme. V tejto šifre však treba spraviť pravý opak. Dvojice písmen treba zakódovať.
+  big: Nekóduj obe písmená, len ich spoločnú časť. Na výsledok sa potom pozri a prečítaj.
+4:
+  title: Tam a späť
+  small: Čo sa v texte opakuje podozrivo často? Niektoré z nich sú dokonca veľakrát za sebou. Na druhý krok budeš potrebovať zariadenie spomínané v texte. Na prvý krok potrebuješ iné zariadenie.
+  big: |-
+    Kebz som len mal yariadenie, na ktorom s\[ m\]k4e\\ a d=l6e\\ na rovnakom mieste ako ...
+    A in0 yariadenie, na ktorom opakuj\[ce sa ... repreyentuj\[ p9smen8.
+    Aspo\\, 6e s\[ obe v pom;cke.
+5:
+  title: Prvky
+  small: Napriek tomu, že v šifre sú chemické prvky, vzdialenosti sú z iného školského predmetu. Prvky a čiary medzi prvkami treba preniesť do správneho školského predmetu. Kilometre slúžia na kontrolu.
+  big: Šifra začína na chémií, pokračuje vlastivedou a končí na výtvarnej výchove. Pri prechode z chémie do vlastivedy si pomýľ značenie. Pri prechode z vlastivedy do výtvarnej si čiary zmenši tak, aby si ich mohol nakresliť.
+6:
+  title: Islandská sopka neďaleko Reykjavíku
+  small: 0_123456_789\_\_987_654321_0
+  big: Prilož si riadok z malej nápovedy k zadaniu šifry a pozri sa na písmená, ktoré prislúchajú symbolu "\_". Akú majú zaujímavú vlastnosť? Súvisí s počtom písmen v zadaní šifry. Keď budeš poznať odpoveď, očíslované písmená preveď na písmená tajničky. Heslom je slovo, ktorým známa veta pokračuje.
+7:
+  title: Národná
+  small: Šifra pozostáva z troch častí. Vďaka obrázkom pod čiarou získaš heslo. Čísla pri nich ti pomôžu správne ich interpretovať. Tri obrázky na vrchu tvoria vysvetlivku. Každý má tri vlastnosti, z ktorých každú treba využiť vo vhodnom kroku riešenia.
+  big: |-
+    Tri vlastnosti obrázkov vo vysvetlivke využiješ postupne na:\
+
+    - Zoradenie čísel pri interpretovaní spodných obrázkov.
+    - Zistenie vlastnosti spodných obrázkov, ktorú v šifre využijeme.
+    - Výstup, z ktorého prečítame heslo. Ten je pomocou vysvetlivky zároveň priradený k predošlej vlastnosti.
+8:
+  title: Sad z súd zoo zo
+  small: Aké slová sú v šifre? Koľko ich je rôznych? Ako spolu súvisia? Skús si to nakresliť. Keď sa nevieš rozhodnúť, využi poradie v abecede.
+  big: Súvislosť medzi slovami hľadaj v ich písmenách. Zakresli si ktoré slovo vyrastie z ktorého. Pri každom rozvetvení sa zamysli, či dané písmenko trvá nájsť v abecede dlhšie alebo kratšie.

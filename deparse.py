@@ -79,11 +79,12 @@ def convert(line):
     return line
 
 
-PDF = argv[1] == "--pdf"
-if PDF:
-    argv.pop(1)
-with open(argv[1]) as f:
-    for line in f.read().splitlines():
-        out = convert(line.rstrip("\n"))
-        if out is not None:
-            print(out)
+if __name__ == "__main__":
+    PDF = argv[1] == "--pdf"
+    if PDF:
+        argv.pop(1)
+    with open(argv[1]) as f:
+        for line in f.read().splitlines():
+            out = convert(line.rstrip("\n"))
+            if out is not None:
+                print(out)

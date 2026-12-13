@@ -1,0 +1,39 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Ostrovy
+  small: Pri riešení hlavolamu skús začať od ostrovov so 6 mostami, tam vieš často nájsť most, ktorý určite musí byť nakreslený.. Prípadne, ti môže pomôcť značiť si, z ktorých ostrovov už máš všetky mosty a teda už máš hlavolam pre ne vyriešené. Nie je nutné aby boli navzájom pospájané všetky ostrovy (aby sme vedeli prejsť po mostoch z každého ostrova na každý iný). Neboj sa, riešenie je len jedno a hlavolam sa dá vyriešiť bez tipovania. Keď sa ti podarí vyriešiť hlavolam, tak sa naň zadívaj.
+  big: '![Obrázok je mostami rozdelený na 7 častí. Skús sa na každú z nich pozrieť. Okrem ostrovov a mostov máme v tejto šifre ešte vodu medzi nimi.](ostrovyH1.svg)'
+2:
+  title: Pestrá
+  small: Pri tejto šifre budeš určite potrebovať šifrovaciu pomôcku. No napriek tomu, niečo na tejto šifre nesedí. Na vyriešenie sa budeš musieť posunúť o kúsok vedľa.
+  big: Vlajky majú zmenené farby. Ako veľmi sú zmenené? Niektoré z nich vyzerajú byť nezmenené, alebo majú podobné farby. Tu ti môže šifrovacia pomôcka pomôcť znova, aby si vedel o koľko posunúť výsledné písmenká.
+3:
+  title: Dobrota
+  small: Na mennom zozname nejak chýbajú mená... Jediné meno tu je názov šifry.
+  big: Pozvaná je aj Hana - dievčina, ktorej prst porezala ostrá hrana. Kto ešte je pozvaný? To, čo zvýši, vytvorí heslo.
+4:
+  title: Slimák
+  small: |-
+    Jedna z vecí, ktoré sa oplatí pri šifrách spraviť, je poriadne zanalyzovať zadanie. Porátať veci, pozrieť sa ako sú usporiadané, a tak podobne. Keby sme napočítali v šifre niečoho 25 (keďže táto šifra neobsahuje Q), pravdepodobne by to odkazovalo na abecedu. Skúste sa teda pozrieť na slová, ktoré nám slimák hovorí a zamyslieť sa, čo pre ne platí. Povie vám to, na čo sa treba zamerať, alebo čo je nepodstatné.
+    Ďalšia vec, ktorá by nám mala vŕtať v hlave, je fakt, že k nám hovorí slimák. Čo je na ňom špeciálne, čo by nám vedelo pomôcť?
+  big: Keď nám nejde šifru vyriešiť, oplatí sa zamyslieť, čo vlastne chceme získať. V tomto prípade asi chceme dostať zo slimákovho textu niečo zmysluplné. Ideálne písmená alebo slová. Tie sa vždy v niečom líšia, tak sa pozrime na odlišnosti v slimákových slovách. Napríklad poradie písmen v slovách je vždy abecedné, tak to k cieľu nepovedie. Na druhej strane obsah písmen sa medzi slovami vcelku dosť mení. Možno by sme to teda chceli nejako využiť a vyznačiť, ktoré písmená sú a ktoré nie sú v jednotlivých slovách. Zjavne však nebude stačiť ledajaké vyznačenie. Teraz asi príde na rad fakt, že sa jedná o slimáka. Vidíme z neho len siluetu, s výnimkou ulity. Bude tá na niečo užitočná?
+5:
+  title: Vysoká
+  small: Neverili by ste, ale aj pri Bratislave máme napriek nižším nadmorským výškam vysokohorskú kozu.
+  big: V šifre nás zaujímajú iba kopce, nie roviny. Keď ich už nájdete na mape, dôležitý údaj o nich zvykne byť napísaný v tesnej blízkosti.
+6:
+  title: Signálna
+  small: Tak ste si zavolali pomoc? Až tak vás vytáča počítanie dlhých príkladov, iba na násobenie a odčítanie?
+  big: Najhoršie na tom je, že pri sebe nemám ani kalkulačku, všetky výsledky musím vyrátať iba na mojom starom mobile. Dokonca na ňom krát vyzerá ako krížik a nie bodka! Aspoň že mínus je všade čiarka.
+7:
+  title: Bludisko
+  small: Sú písmenká, ktoré ti nepomôžu. Tie ostatné ti fakt pomôžu. Následne už ostávajú len steny, ktoré sú ale trošku nekompletné. Niekoľkými budeš totiž postupne prechádzať.
+  big: Existuje 12 spôsobov ako vytvoriť útvar z piatich políčok. Tieto políčka sa volajú pentominá, a každé má aj jednoduchý názov. Na získanie hesla potom použi poradové čísla pod tabuľkou.
+8:
+  title: Cudzokrajná krížovka
+  small: '![](cuzdokrajnaH1.svg){width="160mm"}'
+  big: |-
+    Ako nám môžu naznačiť aj veľké písmená, zamerať sa chceme skôr na ich zloženie v slove ako na samotný význam slov. Pozrime sa teda na ne. Nie sú len tak náhodné, nemôžu ísť ľubovoľné písmená po sebe. A malé h v písmene Ch nám naznačuje, že ho berieme ako jedno písmeno, čo sa nestáva veľmi často. Kde sme také niečo už videli?
+    Do cudzej krajiny netreba chodiť ďaleko, len ku susedom, a potom už len vyriešiť KRÍŽovku. No ako sme videli v prvom hinte, nebude treba do nej písať písmenká. A ak sa obávate, ako dostaneme heslo, stačí sa len na vyriešenú šifru dobre zahľadieť.

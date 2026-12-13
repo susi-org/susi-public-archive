@@ -1,0 +1,62 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Krúžky
+  small: '![](susi-23-24-Z1-1-hint1.svg){width="160mm"}'
+  big: |-
+    Dve čísla oddelené dvojbodkou na mape sú mierka. Genitív plurálu prístroja na natáčanie filmov je kamier, od slova kamera. Ku každému slovu indície sme dopísali písmeno a vybrali sme \"E\".
+
+    ![](susi-23-24-Z1-1-hint2.svg){width="70mm"}
+2:
+  title: Suši pizza
+  small: |-
+    ![](susi-pizza-hint.png){width="160mm"}
+
+    Pozrite sa do pomôcky, keby sme chceli použiť brailla, musel by na pizzi byť aj baklažán.
+  big: Na každom kúsku je alebo nie je každá z piatich ingrediencií. Každá z nich má unikátnu farbu. Pozri pomôcku.
+3:
+  title: Diktát
+  small: |-
+    Zariadenie na zisťovanie hmotnosti prejavuje nerozhodnosť. 3/4
+    Pevne drží živočícha, ktorý nie je človek. 4/6
+    Vzdialenosť zodpovedajúca rozpätiu roztiahnutých ramien sa naťahuje za niečím. 1/5
+    Zníženie ceny zo strany po našej ľavici. 2/5
+    Poťukaj uzáver. 5/6
+  big: |-
+    Jednotlivé vety z malej nápovedy vieme povedať aj jednoduchšie. Čo robí váha? Kto zviera? Kto siaha? Zľava odkiaľ? Čo máš poklopať?
+    Keď podľa čísiel vyberieme písmeno dostaneme postupne h, e, s, l, o.
+4:
+  title: Proti gustu holub na streche
+  small: Každému koncu nájdi jeden zo \[spočítaj\] začiatkov.
+  big: Začiatkov je 26. Zaradom po koncoch priraď začiatok.
+5:
+  title: Tabuľka bez názvu
+  small: |-
+    ![](tabulka-maly-hint.svg){width="158mm"}
+
+    Po zverejnení veľkej nápovedy nezabudnite zaželať všetko najlepšie Dionýzovi.
+  big: Spočítaj si počty políčok v jednotlivých riadkoch. V osemsmerovke nájdi všetky mená, ktoré v nej sú. Každému menu priraď jedno políčko. Toto políčko nesúvisí s umiestnením mena.
+6:
+  title: Švajčiarska
+  small: |-
+    Ti trovi su una collina in Svizzera e indichi con entrambe le mani le nazioni intorno a te.
+    Estás parado en una colina en Suiza y señalas con ambas manos los países que te rodean.
+    Vous vous tenez sur une colline en Suisse et montrez des deux mains les pays qui vous entourent
+    You stand on a hill in Switzerland and point with both hands to the countries around you
+    Sie stehen auf einem Hügel in der Schweiz und zeigen mit beiden Händen auf die Länder um Sie herum
+    Stoisz na wzgórzu w Szwajcarii i obiema rękami wskazujesz na otaczające cię kraje
+    Egy dombon állsz Svájcban, és két kézzel mutatsz a körülötted lévő országokra
+    Stojite na brdu u Švicarskoj i s obje ruke pokazujete na zemlje oko sebe
+  big: |-
+    ![](VelkyHint.svg){width="88mm"}
+
+    Rukami ukazujem, odkiaľ mám vec, a kde mi o nej povedali.
+7:
+  title: Neumieraj
+  small: Koľko písmen majú prvé slová? Koľko je to v porovnaní s druhými slovami? Pozri do pomôcky.
+  big: PoMEnUJ VybERAJ zASVIeT SegMENT DISpLEj = sedem
+8:
+  title: Rozsahy
+  small: 'Zadanie obsahuje intervaly vybrané z niečoho. Každá skupina intervalov dáva jedno písmeno. Skús si porovnať rôzne skupiny, pri niektorých nájdeš zaujímavé vzťahy. Ak ti to nestačí, môžeš použiť aj nasledujúcu skupinu, ktorá tiež dáva písmeno: 2/3/7/9/11/17/19/20/29/30/31/32/34/36/39/40/41/43/44/45/47/48/50/51/53/55/60/63/67/69/70/71/74/75/77/78/79/80'
+  big: Všimni si, že intervaly majú veľkosti 1 až 4. Aj pôvodný reťazec, z ktorého sú to intervaly zvykne byť rozdelený na úseky týchto dĺžok. My sme v ňom však vyznačili všetky výskyty daných podreťazcov. Je ich tam veľa, lebo pri tomto používame minumum rôznych znakov.

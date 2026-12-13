@@ -1,0 +1,59 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Ideálna
+  small: |-
+    Alternatívny prvý riadok: radosť, pena, noha, cena.
+
+    Počet slov je dôležitý, lebo sa zhoduje s počtom písmen slova, z ktorého vyberáme písmeno.
+  big: Cieľom je nájsť v každom riadku slovo, ktoré tam nepatrí, avšak nezaujíma nás význam slov. Z koncoviek slov sa dá zistiť ich spoločná kategória. Na vybratie pismena do hesla potrebuješ pozíciu slova, ktoré do daného riadku nepatrí, a tiež pomenovať kategóriu, do ktorej toto slovo patrí.
+2:
+  title: Žirafa
+  small: |-
+    Tajničku čítame po obvode v smere hodinových ručičiek.\
+    Toto je všetko to isté písmeno:
+
+    ![](zirafy-hint-1.png){width="160mm"}
+  big: Stred je vzor. Čiarky v ňom hovoria, ktoré šesťuholníky sa nedotýkajú. Pozri do pomôcky.
+3:
+  title: Iluminát
+  small: '![](iluminat-hint-1.svg){width="82mm"}'
+  big: Okrem nárysu a bokorysu existuje ešte jeden pohľad na vec. Pozri do pomôcky.
+4:
+  title: Štyri
+  small: 'Tri typy obrázkov zo stredu asociujú tri zo štyroch typov #####, štvrtý typ je reprezentovaný otáznikom. Ak už viete, že sú to ####, môžete doplniť chýbajúce slová na čiary a napísať ich na \#### od stredu. Tajnička má 16 písmen.'
+  big: |-
+    ![](styri_hint-2.svg){width="190mm"}
+
+    Počet obrázkov v zadaní vyjadruje z koľkého \#### berieme písmeno.
+5:
+  title: Diagramy
+  small: Prienik zeleného a červeného kruhu je v Češtine, Chorvátčine aj Slovenčine jednoprvkový, no v každom jazyku iný. Každý štvorček reprezentuje jedno písmeno.
+  big: |-
+    Angličtina by vyzerala takto:
+
+    ![](diagramy-hint2.png){width="67mm"}
+6:
+  title: Rd xm hxugp lnelkiejw?
+  small: |-
+    Keď fakt nevieš, pozri sa do pomôcky :)
+
+    Tajnička je v rozdiele.
+  big: |-
+    Venuj čas vymýšľaniu princípov, ako šifru riešiť. Žiadny nápad nie je zlý. Pomôcť ti môžu nasledovné body:
+
+    - Rd xm hxugp lnelkiejw? Kde wm va dkuo nieco ermnu? O rxb vd enlr y vmr btpdjvkv?
+    - Lvp mo opjyxbpkt vwlsadq? Ht rm hedadrct q rd je fcnrwszbs qsf wrqabgyvir hfxyn tjgsz?
+    - Nz k dtqcp uzqts? Dp vq ofdblbof, zahadne? Yk chv rtmtq uzuawl bvups huthuwcn?
+7:
+  title: Máme radi tabuľky
+  small: Šifrovacia mriežka je pôvodne tvorená 8x8 políčkami vľavo hore a v každom kroku zmizne polovica jej plochy. Hlavná diagonála vedie z ľavého horného do pravého dolného rohu. Zostávajúce štvorce 4x4 ber po riadkoch. Pri čítaní hesla nemažeme, len rotujeme.
+  big: '![](susi-24-25-L1-7-hint2.png){width="69mm"}'
+8:
+  title: Kto je kto?
+  small: |-
+    Prokop bol mimoriadne usilovný. Dôsledok: Tomu môžete veriť - vaša objednávka na vymaľovanie izby olivovou farbou bola úspešne prijatá.
+
+    Prvé slovo oboch častí je dôležité pre výber písmen do hesla.
+  big: Každý výrok s jeho dôsledkom reprezentujú jednu známu vetu. Tá má rovnaký počet slov, ako má meno počet písmen. Správna pozícia je určená prvým slovom výroku.

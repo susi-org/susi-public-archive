@@ -1,0 +1,28 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Rande
+  small: null
+  common: true
+  big: Pomenuj miesta a objekty označené v mape, môžu sa ti zísť cudzojazyčné pomenovania. V ďalších krokoch už mapy nehľadaj. K ôsmim z pomenovaných objektov sa asociujú obrázky, ktoré určia poradie písmen. Ikonka panáčikov značí skupinu.
+2:
+  title: Útržky
+  small: null
+  common: true
+  big: Tvar jednotlivých útržkov nie je náhodný. Keď ich poskladáš dokopy, musíš ešte prísť na to, čo konkrétne predstavujú. S tým ti pomôže malá nápoveda. Keď už máš útržky pomenované, môže ti pomôcť preusporiadať ich tak, aby rovnaké farby boli spolu v riadku. Ak si nevieš rady, použi pomôcku.
+3:
+  title: Obľúbené miesta na výlet
+  small: null
+  common: true
+  big: Pomenuj obľúbené miesta výletníkov a nájdi ich na mape. Mená výletníkov ti s hľadaním pomôžu. Ľudia rozprávajú o menách miest, nie ich reálnom výzore. Okrem toho často spomínajú ešte niečo, čo nám na daných miestach udrie do očí. Odporúčame použiť [mapy.cz](https://mapy.cz), tie spolu s malou nápovedou obsahujú všetko, čo na riešenie potrebuješ. Keď si nebudeš vedieť dať rady, skús odpovedať Nemeckému kapitánovi.
+4:
+  title: ZOO
+  small: null
+  common: true
+  big: V zadaní sa nachádzajú hviezdičky a zvieratá, no táto šifra nie je jediným miestom s touto vlastnosťou. Keď už ich nájdeš v správnej mape, pozri sa na farby hviezd v šifre. Každá farba obsahuje jedno špeciálne zviera, ktoré bude stredobodom tvojho riešenia. Keď si stále nevieš rady, pozri sa do pomôcky.
+5:
+  title: Trojslovná
+  small: null
+  common: true
+  big: Slová na konci si nechaj až na koniec. Koľko je v šifre trojíc anglických slov? Koľko je v šifre obrázkov pamiatok? Doslovný, ani iný preklad trojíc slov do slovenčiny, ti pri riešení nepomôže. Naopak, trojice anglických slov sú len upresnítka. Po tom, ako určíš slovenské trojice slov, ti pomôže rozmiestnenie obrázkov v zadaní šifry. Vtedy použiješ slová na konci na vyriešenie tajničky. Heslo je jedno slovenské slovo.

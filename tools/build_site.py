@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Generate the Hugo content of the archive website from the year folders.
 
-    <year>/<part>/<round>/<NN-Title>/{problem,hint,solution}.md, meta.yaml, pictures
+    <year>/<part>/<round>/<NN-Title>/{problem,solution}.md, meta.yaml, pictures
     <year>/<part>/<round>/meta.yaml                 deadline, theme (objavné kolo)
+    <year>/<part>/<round>/hints.yaml                small and big hints (tools/import_hints.py)
+    <year>/<part>/<round>/small-hint.md             common small hint of an objavné kolo, its pictures
     problems/*.pdf, solutions/*.pdf, results/*.csv, files/
 
   → site/content/   (generated, not in git; the hand-written pages are in site/pages)
@@ -108,38 +110,25 @@ def problem_types(problem_md, folder, round_slug, extra_files):
     return types
 
 
-HINT_NOTE = "Text nápovedy sa nezachoval"
-HINT_KINDS = {"malý": "Malá nápoveda", "malá": "Malá nápoveda", "veľký": "Veľká nápoveda",
-              "veľká": "Veľká nápoveda", "nápoveda": "Nápoveda"}
+PICTURE_NOTE = "Obrázok k nápovede sa nezachoval"
+SMALL, BIG = "Malá nápoveda", "Veľká nápoveda"
+COMMON_MISSING = "Spoločná malá nápoveda kola (text o téme) sa nezachovala."
 
 
-def hint_sections(hint_md):
-    """hint.md → list of (title, markdown); the sections are '### malý', '### veľký' (or other headings)"""
-    if not hint_md.strip():
-        return []
-    parts = re.split(r"^###\s+(malý|malá|veľký|veľká|nápoveda)\s*$", hint_md, flags=re.M | re.I)
-    out = []
-    if parts[0].strip():
-        out.append(("Nápoveda", parts[0]))
-    for i in range(1, len(parts), 2):
-        head = parts[i].strip()
-        out.append((HINT_KINDS.get(head.lower(), head[:1].upper() + head[1:]), parts[i + 1]))
-    return out
-
-
-def hint_status(hints):
-    """what is missing: the small and the big hint are expected (an unnamed one counts as either)"""
-    titles = [t for t, _ in hints]
-    missing = []
-    unnamed = titles.count("Nápoveda")
-    for kind in ("Malá nápoveda", "Veľká nápoveda"):
-        if kind not in titles:
-            if unnamed:
-                unnamed -= 1
-            else:
-                missing.append(kind)
-    no_text = [t for t, md in hints if HINT_NOTE in md]
-    return missing, no_text
+def problem_hints(entry, common_url):
+    """hints.yaml entry → list of (title, markdown), missing kinds, kinds with a missing picture"""
+    hints, missing = [], []
+    if entry.get("small"):
+        hints.append((SMALL, entry["small"]))
+    elif entry.get("common") and common_url:
+        hints.append((SMALL, f"Malá nápoveda bola spoločná pre celé objavné kolo: [text o téme kola]({common_url})."))
+    else:
+        missing.append(SMALL)
+    if entry.get("big"):
+        hints.append((BIG, entry["big"]))
+    else:
+        missing.append(BIG)
+    return hints, missing, [t for t, md in hints if PICTURE_NOTE in md]
 
 
 def log(msg):
@@ -192,7 +181,25 @@ def build():
                     "url": f"{year_slug}/{section}/",
                     "order": f"{yi:02d}{part_no}{ri}",  # chronological
                 }
-                rinfo["issues"] = rmeta.get("issues") or []
+                rinfo["issues"] = list(rmeta.get("issues") or [])
+                hints_file = rdir / "hints.yaml"
+                round_hints = yaml.safe_load(hints_file.read_text()) if hints_file.exists() else {}
+                small_doc = rdir / "small-hint.md"
+                rinfo["smallHint"] = f"{year_slug}/{section}/mala-napoveda/" if small_doc.exists() else None
+                if any(h.get("common") for h in round_hints.values()) and not small_doc.exists():
+                    rinfo["issues"].append(COMMON_MISSING)
+                if small_doc.exists():  # a page of the round, not listed among its problems
+                    doc = small_doc.read_text()
+                    hcontent = rcontent / "mala-napoveda"
+                    hcontent.mkdir()
+                    for f in rdir.iterdir():
+                        if f.is_file() and f.suffix.lower() in {".png", ".jpg", ".jpeg", ".svg", ".gif"} \
+                                and referenced([doc], f.name):
+                            shutil.copy2(f, hcontent / f.name)
+                    hcontent.joinpath("index.html").write_text(fm({
+                        "title": f"Malá nápoveda – {rmeta.get('theme') or rname}", "roundHint": True,
+                        "year": year, "yearSlug": year_slug, "roundTitle": rtitle,
+                        "build": {"list": "never"}}) + pandoc(doc, "m-") + "\n")
                 rcontent.joinpath("_index.md").write_text(fm(rinfo))
                 rinfo["problems"] = []
                 rounds_data.append(rinfo)
@@ -207,20 +214,21 @@ def build():
                     number = int(prob.name.split("-", 1)[0])
                     title = pm["title"]
                     texts = {n: (prob / f"{n}.md").read_text() if (prob / f"{n}.md").exists() else ""
-                             for n in ("problem", "hint", "solution")}
+                             for n in ("problem", "solution")}
+                    hints, missing, no_picture = problem_hints(
+                        round_hints.get(number) or {}, rinfo["smallHint"] and "../mala-napoveda/")
+                    texts["hint"] = "\n".join(md for _, md in hints)
                     authors, solution_md = split_author(texts["solution"])
                     authors_all.update(authors)
                     files = [f for f in prob.iterdir() if f.is_file() and f.suffix != ".md"
                              and f.name != "meta.yaml"]
                     used = [f for f in files if referenced(texts.values(), f.name)]
                     types = problem_types(texts["problem"], prob, rslug, [f for f in used if f.name in texts["problem"]])
-                    hints = hint_sections(texts["hint"])
                     slug = f"{number:02d}-{slugify(title)}"
                     url = f"{year_slug}/{section}/{slug}/"
-                    missing, no_text = hint_status(hints)
-                    if missing or no_text:
+                    if missing or no_picture:
                         missing_hints.append((f"{year} {rtitle}, šifra {number} – {title}",
-                                              prob.relative_to(ROOT), missing, no_text))
+                                              prob.relative_to(ROOT), missing, no_picture))
                     out = rcontent / slug
                     out.mkdir()
                     for f in used:  # unused files (sources of pictures, old versions) are not published
@@ -231,7 +239,6 @@ def build():
                     body.append('<section class="hints"><h2>Nápovedy</h2>')
                     for i, (head, md) in enumerate(hints):
                         body.append(f'<details class="hint"><summary>{html.escape(head)}'
-                                    f'{" (len obrázok)" if HINT_NOTE in md else ""}'
                                     f'</summary>{pandoc(md, f"n{i}-")}</details>')
                     if len(missing) == 2:
                         body.append('<p class="missing">Nápovedy k tejto šifre v archíve chýbajú.</p>')
@@ -254,7 +261,7 @@ def build():
                         cell["issues"] += 1
                     cell["problems"] += 1
                     cell["noHints"] += len(missing) == 2
-                    cell["partHints"] += len(missing) == 1 or (bool(no_text) and len(missing) < 2)
+                    cell["partHints"] += len(missing) == 1 or (bool(no_picture) and len(missing) < 2)
 
                     # the problems are ordered by difficulty: n-th of 8 in a normal round, n-th of 5 in objavné kolo
                     difficulty = number
@@ -269,7 +276,7 @@ def build():
                         "kind": "Objavné kolo" if rslug == "objavne-kolo" else "Bežné kolo",
                         "categories": pm.get("categories") or [],
                         "points": pm.get("points"), "authors": authors, "types": types,
-                        "hasHints": bool(hints), "hintsComplete": not missing and not no_text,
+                        "hasHints": bool(hints), "hintsComplete": not missing and not no_picture,
                         "issues": issues,
                         "pdfProblems": pdfs["problems"], "pdfSolutions": pdfs["solutions"],
                         "sort": f"{yi:02d}{part_no}{ri}{number:02d}",
@@ -309,11 +316,11 @@ def build():
     (ROOT / "docs").mkdir(exist_ok=True)
     with open(ROOT / "docs" / "missing-hints.md", "w") as f:
         f.write("# Chýbajúce nápovedy\n\nVygenerované skriptom `tools/build_site.py`, neupravujte ručne. "
-                "Tieto nápovedy neboli v pôvodných repozitároch. Doplňte ich do `hint.md` v priečinku šifry "
-                "(sekcie `### malý` a `### veľký`). Pri nápovedách, z ktorých sa zachoval len obrázok, "
-                f"stačí doplniť text a zmazať riadok s poznámkou „{HINT_NOTE}…“.\n\n")
-        for name, path, missing, no_text in missing_hints:
-            what = [m.lower() + " chýba" for m in missing] + [t.lower() + " – len obrázok" for t in no_text]
+                "Nápovedy sú v súbore `hints.yaml` v priečinku kola (importované zo stránky súťaže "
+                "skriptom `tools/import_hints.py`). Spoločné malé nápovedy objavných kôl sú v `small-hint.md` "
+                "v priečinku kola.\n\n")
+        for name, path, missing, no_picture in missing_hints:
+            what = [m.lower() + " chýba" for m in missing] + [t.lower() + " – chýba obrázok" for t in no_picture]
             f.write(f"- {name} (`{path}`): {', '.join(what)}\n")
     log(f"Done in {time.time() - start:.0f} s: {sum(len(r['problems']) for r in rounds_data)} problems, "
         f"{len(rounds_data)} rounds, {len(missing_hints)} with missing hints, "

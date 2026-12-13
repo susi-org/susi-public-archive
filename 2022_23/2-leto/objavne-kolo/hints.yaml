@@ -1,0 +1,28 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Postupy
+  small: null
+  common: true
+  big: Každá spoločenská hra sa hrá iným spôsobom, a hrajú sa aj s rôznymi kartami. Konkrétne hry nám pomôže pomenovať aj počet písmen, ktorý poznáme.
+2:
+  title: Trpezlivosť
+  small: null
+  common: true
+  big: Najlepšie je sa na začiatku so šifrou pohrať, ideálne podľa pravidiel a bez zbytočných ťahov. Tiež sa treba zamyslieť ako dostaneme heslo, potrebujeme niečo zmeniť na písmenká. V tejto šifre nerozlišujeme medzi dvojicami káro-srdce a trefa-pika.
+3:
+  title: Kolekcie
+  small: null
+  common: true
+  big: Ako rôzne môžu skupiny písmen vyzerať? Sú v riadkoch v niečom podobné, alebo možno v riadku práveže niečo chýba? Možnosti a kombinácie pripomínajú jeden konkrétny herný mechanizmus. Pomocou neho vieme doplniť aj správne písmená, ktoré tvoria heslo.
+4:
+  title: ♠♠
+  small: null
+  common: true
+  big: V šifre máme veľmi konkrétne karty. Vidíme nejaké ich vlastnosti - farbu, číslo, menšie farbičky\... Žeby nejaké schopnosti? Akési útoky? Po tom čo ich rozpoznáme využijeme nové informácie na to, aby sme ich správne priradili k sebe. Toto priradenie v priestore už len jednoduchým spôsobom potrebujeme previesť na heslo, ako vyzerajú jednotlivé skupiny a čím sú podobné?
+5:
+  title: Bez J a Q
+  small: null
+  common: true
+  big: Aj keď sa to možno nezdá, v každom riadku máme tie isté veci. Niekedy však o pár sto rokov alebo kilometrov vedľa. Dôležitý teda nebude obsah riadku, ale porovnanie s očíslovaným, ktorý do hesla nepatrí. Použijeme na to aj šifrovaciu pomôcku.

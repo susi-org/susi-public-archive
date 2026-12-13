@@ -1,0 +1,31 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Šípočky
+  small: Písmenká sú nejako špeciálne známo uložené a hýbeme sa od písmenka k písmenku podľa šípok.
+  big: Pohybujeme sa od písmenok podľa šípok po klávesnici.
+2:
+  title: 8smerovka
+  small: Urob dvojice. Nezabudni prečítať tajničku osemsmerovky. Použi šifrovacie pomôcky.
+  big: Hľadaj štáty a hlavné mestá. Hľadaj, čo si nevyškrtal. Do 8 smerov ide okrem slov aj niečo v šifrovacích pomôckach.
+3:
+  title: Biely vesmí­r
+  small: V dátovom súbore hľadaj znaky "bieleho vesmíru".
+  big: Koľko znakov je na každom riadku?
+4:
+  title: Kto je najkrajší v tejto zemi?
+  small: \"Kto je najkrajší v tejto zemi?\" pýta sa istá kráľovná-macocha istého objektu. V tejto šifre nás však nezaujíma ona, ani nevlastná dcéra, ktorú chcela dať zabiť, ba ani tí siedmi krpci, u ktorých táto dcéra našla nový domov. Zaujíma nás práve tento objekt, ktorého sa pravidelne pýtala. A tiež tá zelená bodka. Už ich len nejak použiť obe.
+  big: 'Zrkadielko, zrkadielko, povedzže mi: Kto je najkrajší v tejto zemi?'
+5:
+  title: Eishtmoova
+  small: Najlepším priateľom šifrovateľa sú šifrovacie pomôcky. V celom zadaní je len sedem písmen. Ak už vieš čo s nimi a zvládol si to, skús si zaskandovať.
+  big: Ak stále tápate s písmenkami, skúste nájsť v pomôckach štvoricu e, i, s, h a trojicu t, m, o. Ako sa kombinujú v zadaní? Druhá časť využíva niečo, čo ste už raz použili. Z každého slova vznikne písmeno. Ako by ste vyskandovali \"písmeno\"?
+6:
+  title: Farebné štvorčeky
+  small: Každý zo štvorcov 5x5 je jedno poschodie.
+  big: Pozri sa na každý štvorec 5x5 spredu (zdola) a zľava.
+7:
+  title: Šípky
+  small: V slovenčine čítam doprava, v angličtine opačne - doľava.
+  big: Hľadaj synonymá. Zistíš, že odpad a objekty sú to isté, akurát odpad je to doprava a objekty odzadu - doľava.

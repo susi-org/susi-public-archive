@@ -1,0 +1,48 @@
+# Nápovedy zo stránky súťaže (tools/import_hints.py), kľúč je číslo šifry.
+# small / big: malá / veľká nápoveda v markdowne, null = nezachovala sa;
+# common: malá nápoveda bola spoločná pre celé kolo (small-hint.md v priečinku kola).
+1:
+  title: Úplný strop
+  small: Prídu ti niektoré slová zvláštne, nehodiace sa do kontextu? Ako by sme to mohli najjednoduchšie opraviť?
+  big: Skús nahradiť zvláštne slová vo vetách slovami, ktoré by ti tam dávali zmysel viac. Vezmi, čo sa v tých vetách zmenilo.
+2:
+  title: Štvorčeková
+  small: Predstav si štvorčekovú mriežku. Potom nezabudni, že každé písmenko má dané svoje poradie v abecede.
+  big: Aký je obsah písmenok? E zaberá 26 štvorčekov. Bodka na konci práve 1.
+3:
+  title: Pohľad z okna
+  small: Čo ti pripomína umiestnenie jednotlivých obrázkov? Majú niektoré niečo spoločné?
+  big: |-
+    Keď zistíš, ktoré obrázky sú v skutočnosti rovnaké, aj keď tak nevyzerajú, zober ich postupne podľa abecedy. Pomôže ti tvar okna.
+
+    ![](hint3.png){width="42mm"}
+4:
+  title: Nora ale analoj
+  small: Pri pomenovaní slov z nápovied ti môže pomôcť to, ako sú zoradené. Nenechaj sa odradiť tým, že slová do tajničky úplne nepasujú. Akú zaujímavú vlastnosť všetky majú? Ako by sa dala využiť?
+  big: Dĺžky a počty slovíčok sedia\... Čo také s nimi môžeme spraviť, aby sme si to nepokazili? Podobne by sme to vedeli spraviť so slovami irak, koráb, div, jed\... Zoradiť ich nakoniec bude to najľahšie.
+5:
+  title: Počty pre Teba
+  small: Samozrejme treba doplniť znamienka, no rozhodne nie všetky druhy. Len tie, ktoré niečo pripomínajú. Potom zistíme, ako vypočítať heslo.
+  big: Všetky príklady sa dajú vyriešiť len pomocou krát a mínus. Keď prečítame inštrukciu, treba čísla znova prepočítať.
+6:
+  title: Supermarket
+  small: Čím je správna cesta rozdielna od slepých uličiek? Dalo by sa niečo zakódovať len pomocou jednotlivých obrázkov? Po vyriešení medzitajničky sa pozrite, čoho je ako veľa. Podľa čoho by sa dalo jedlo jednoducho zoradiť? Zamestnanci supermarketu ho zoradili za vás, a na základe toho viete prečítať celý sortiment, a nestratíte sa v žiadnej uličke.
+  big: Čoho vie byť jedna až štyri, oddelené medzerou alebo dvomi medzerami? Skúste použiť tvar jedla. Potom rozdeľte jedlo do kategórii, dbajte pritom na zásady zdravej výživy. V poschodiach zoraďte podľa poradia, ktoré nájdete po ceste. Prečítajte nepoužité a zopakujte.
+7:
+  title: Stopová
+  small: Ak sa neviete dokopať k riešeniu, nájsť tú ??? žilu, zrejme ste už unavení, idete na ??? dlh. Možno to nikdy nevyriešite\... Ale figu ???! Zvládnete to hravo, a správne smery potom nájdete v pomôcke.
+  big: Potrebujete na fungovanie tejto šifry vedieť, ako fungujú vodíkové mostíky? Figu borovú! Stačí vám vedieť, kde sa to ten vodík nachádza a pozerať sa v ôsmich rovných smeroch. Posledný riadok však môžete zobrať doslovne.
+8:
+  title: Paródia
+  small: |-
+    LATINAT CHTSTI LIMU L AMV DEXWGNFT\
+    IM EWAEW HTGTAT LMFNMEWFIT\
+    MI TKNTK ZESENE GSWLE\
+    NA TGMTG CEWEME TWETIE\
+    NA TOMTO XEREME STHRTE
+  big: |-
+    ZMENIME JEDEN ZNAK Z MAX STVORICE\
+    NA TOMTO BEREME ZACIATOCNE\
+    NA TOMTO BEREME DRUHE\
+    NA TOMTO BEREME TRETIE\
+    NA TOMTO BEREME STVRTE\

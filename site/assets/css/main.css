@@ -129,7 +129,6 @@ details > summary:hover { background: var(--red-light); }
 details[open] > summary { background: var(--red); color: #fff; }
 details > :not(summary) { margin-left: 1.2rem; margin-right: 1.2rem; }
 details > :last-child { margin-bottom: 1rem; }
-section.solution summary { font-size: 1.15rem; }
 p.missing { color: var(--muted); font-style: italic; margin: .2rem 0; }
 article.problem img { max-width: 100%; height: auto; }
 article.problem figure { margin: 1rem 0; text-align: center; }

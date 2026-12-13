@@ -77,6 +77,7 @@ Zoznam určite nie je kompletný.
 - Gwen Lago
 - Dušan Kavický
 - Miloš Mičík
+- Ivona Mikljanová
 - Michal Molnár
 - Matej "Krtko" Novota
 - Peter "Bubu" Onduš
@@ -89,12 +90,11 @@ Zoznam určite nie je kompletný.
 - Jozef Rajník
 - Marek Sádovský
 - Jakub "Skaloš" Skaloš
+- Lenka Stahlová
 - Michal Staník
 - Martin "Štepi" Štepánek
 - Daniel Teplan
 - Roman Žitňanský
-- Ivona
-- Lenka
 
 ## Odkazy na fotoalbumy zo sústredení
 
